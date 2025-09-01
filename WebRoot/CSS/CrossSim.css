@@ -1,0 +1,271 @@
+.crosssim {
+	background-image: url(../Image/detector_map_bg400.jpg);
+	height: 400px;
+	width: 400px;
+	display: block;
+	
+}
+.black_n_light{
+	background-image: url(../Image/light/back.png);
+	height: 45px;
+	width: 20px;
+	display: block;
+	background-repeat:no-repeat;
+}
+.black_w_light{
+	background-image: url(../Image/light/l_back.png);
+	height: 20px;
+	width: 45px;
+	display: block;
+	background-repeat:no-repeat;
+}
+.black_e_light{
+	background-image: url(../Image/light/r_back.png);
+	height: 20px;
+	width: 45px;
+	display: block;
+	background-repeat:no-repeat;
+}
+.black_s_light{
+	background-image: url(../Image/light/d_back.png);
+	height: 45px;
+	width: 20px;
+	display: block;
+	background-repeat:no-repeat;
+}
+.red_light{
+	background-image: url(../Image/light/red.png);
+	background-repeat:no-repeat;
+	align:center;
+}
+.yellow_light{
+	background-image: url(../Image/light/yellow.png);
+	background-repeat:no-repeat;
+	align:center;
+}
+.green_light{
+	background-image: url(../Image/light/green.png);
+	background-repeat:no-repeat;
+	align:center;
+}
+/*************¸÷¸ö·½ÏòµÄ¼ýÍ·*****************/
+.direction_west_turn {
+	background-image:
+		url(../Image/direction/direction_west_turn_green.png);
+	height: 12px;
+	width: 12px;
+	display: block;
+	cursor:pointer;
+	background-repeat:no-repeat;
+	vertical-align:middle;
+}
+.direction_west_left {
+	background-image:
+		url(../../Image/direction/direction_west_left_green.png);
+	height: 6px;
+	width: 12px;
+	display: block;
+	position: relative;
+	cursor:pointer;
+}
+.direction_west_straight {
+	background-image:
+		url(../../Image/direction/direction_west_straight_green.png);
+	height: 6px;
+	width: 12px;
+	display: block;
+	position: relative;
+	cursor:pointer;
+}
+.direction_west_non_motor {
+	background-image:
+		url(../../Image/direction/direction_west_non-motorized_green.png);
+	height: 6px;
+	width: 12px;
+	display: block;
+	position: relative;
+	cursor:pointer;
+}
+.direction_west_footman {
+	background-image:
+		url(../../Image/direction/direction_west_footman_green.png);
+	height: 6px;
+	width: 28px;
+	display: block;
+	position: relative;
+	cursor:pointer;
+}
+.direction_west_right {
+	background-image:
+		url(../../Image/direction/direction_west_right_green.png);
+	height: 6px;
+	width: 12px;
+	display: block;
+	position: relative;
+	cursor:pointer;
+}
+/****ï¿½ï¿½ï¿½ï¿½****/
+.direction_north_turn {
+	background-image:
+		url(../../Image/direction/direction_north_turn_green.png);
+	height: 12px;
+	width: 12px;
+	display: block;
+	position: relative;
+	cursor:pointer;
+}
+.direction_north_left {
+	background-image:
+		url(../../Image/direction/direction_north_left_green.png);
+	height: 12px;
+	width: 6px;
+	display: block;
+	position: relative;
+	cursor:pointer;
+}
+.direction_north_stright {
+	background-image:
+		url(../../Image/direction/direction_north_straight_green.png);
+	height: 12px;
+	width: 6px;
+	display: block;
+	position: relative;
+	cursor:pointer;
+}
+.direction_north_non_motor {
+	background-image:
+		url(../../Image/direction/direction_north_non-motorized_green.png);
+	height: 12px;
+	width: 6px;
+	display: block;
+	position: relative;
+	cursor:pointer;
+}
+.direction_north_footman {
+	background-image:
+		url(../../Image/direction/direction_north_footman_green.png);
+	height: 28px;
+	width: 6px;
+	display: block;
+	position: relative;
+	cursor:pointer;
+}
+.direction_north_right {
+	background-image:
+		url(../../Image/direction/direction_north_right_green.png);
+	height: 12px;
+	width: 6px;
+	display: block;
+	position: relative;
+	cursor:pointer;
+}
+/*****ï¿½ï¿½ï¿½ï¿½*****/
+.direction_east_turn {
+	background-image:
+		url(../../Image/direction/direction_east_turn_green.png);
+	height: 12px;
+	width: 12px;
+	display: block;
+	position: relative;
+	cursor:pointer;
+}
+.direction_east_left {
+	background-image:
+		url(../../Image/direction/direction_east_left_green.png);
+	height: 6px;
+	width: 12px;
+	display: block;
+	position: relative;
+	cursor:pointer;
+}
+.direction_east_straight {
+	background-image:
+		url(../../Image/direction/direction_east_straight_green.png);
+	height: 6px;
+	width: 12px;
+	display: block;
+	position: relative;
+	cursor:pointer;
+}
+.direction_east_non_motor {
+	background-image:
+		url(../../Image/direction/direction_east_non-motorized_green.png);
+	height: 6px;
+	width: 12px;
+	display: block;
+	position: relative;
+	cursor:pointer;
+}
+.direction_east_footman {
+	background-image:
+		url(../../Image/direction/direction_east_footman_green.png);
+	height: 6px;
+	width: 28px;
+	display: block;
+	position: relative;
+	cursor:pointer;
+}
+.direction_east_right {
+	background-image:
+		url(../../Image/direction/direction_east_right_green.png);
+	height: 6px;
+	width: 12px;
+	display: block;
+	position: relative;
+	cursor:pointer;
+}
+/****ï¿½ï¿½ï¿½ï¿½****/
+.direction_south_turn {
+	background-image:
+		url(../../Image/direction/direction_south_turn_green.png);
+	height: 12px;
+	width: 12px;
+	display: block;
+	position: relative;
+	cursor:pointer;
+}
+.direction_south_left {
+	background-image:
+		url(../../Image/direction/direction_south_left_green.png);
+	height: 12px;
+	width: 6px;
+	display: block;
+	position: relative;
+	cursor:pointer;
+}
+.direction_south_stright {
+	background-image:
+		url(../../Image/direction/direction_south_straight_green.png);
+	height: 12px;
+	width: 6px;
+	display: block;
+	position: relative;
+	cursor:pointer;
+}
+.direction_south_non_motor {
+	background-image:
+		url(../../Image/direction/direction_south_non-motorized_green.png);
+	height: 12px;
+	width: 6px;
+	display: block;
+	position: relative;
+	cursor:pointer;
+}
+.direction_south_footman {
+	background-image:
+		url(../../Image/direction/direction_south_footman_green.png);
+	height: 28px;
+	width: 6px;
+	display: block;
+	position: relative;
+	cursor:pointer;
+}
+.direction_south_right {
+	background-image:
+		url(../../Image/direction/direction_south_right_green.png);
+	height: 12px;
+	width: 6px;
+	display: block;
+	position: relative;
+	cursor:pointer;
+}

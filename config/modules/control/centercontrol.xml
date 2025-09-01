@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE struts PUBLIC
+        "-//Apache Software Foundation//DTD Struts Configuration 2.0//EN"
+        "http://struts.apache.org/dtds/struts-2.5.dtd">
+   <struts> 
+    <package name="centercontrol" extends="noAuthDdefault" >     
+       	  		
+			<action name="centercontrol" class="com.smp.sysSet.action.CenterControlAction" >
+				 <result name="listpage">xxxx.jsp</result>				 
+				 
+				 <result name="signalinfo" type="json" >
+				         <param name="root">resultObj</param>
+				 </result> 				 
+				 <result name="signaldynainfo" type="json" >
+				         <param name="root">resultObj</param>
+				 </result> 	
+				 <result name="signaloutinfo" type="json" >
+				         <param name="root">resultObj</param>
+				 </result>			 
+				 
+				 <result name="insert" type="json" ><param name="root"></param>				       
+				 </result>  			 
+				
+				 		 	
+			</action>
+			
+			
+			<action name="SignalWorkBeanch" class="com.smp.sysSet.action.SignalAction">
+			<result name="jsonbusiness" type="json">
+				<param name="root">resultObj</param>
+			</result>
+			<result name="selectsignal" type="json">
+				<param name="root">resultObj</param>
+			</result>
+			
+		</action>
+		
+		<action name="crossWorkBeanch" class="com.smp.sysSet.action.BasCrossAction">
+				 <result name="jsonloadlist" type="json">
+				         <param name="root">resultObj</param>
+				 </result>
+			</action>
+			
+			<action name="signallightsWorkBeanch" class="com.smp.sysSet.action.SignallightsAction"> 			
+ 			<result name="jsonloadlist" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 			
+		</action>						
+						
+    </package>    
+</struts>

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://www.hibernate.org/dtd/hibernate-mapping-3.0.dtd">
+<hibernate-mapping >
+    <class name="com.smp.sysSet.domain.BasRoute" table="BAS_ROUTE">
+        <id name="routeid" type="integer">
+            <column name="ROUTEID" precision="6" scale="0" />
+              <generator class="sequence">
+             <param name="sequence">bas_route_seq</param>
+            </generator>
+        </id>
+        <many-to-one name="basCrossByOutcrossid" class="com.smp.sysSet.domain.BasCross"   fetch="select" lazy="false">
+            <column name="OUTCROSSID" precision="6" scale="0" />
+        </many-to-one>
+        <many-to-one name="basCrossByIncrossid" class="com.smp.sysSet.domain.BasCross"   fetch="select" lazy="false">
+            <column name="INCROSSID" precision="6" scale="0" />
+        </many-to-one>
+        <property name="name" type="string">
+            <column name="NAME" length="60" not-null="true">
+                <comment>路口名称</comment>
+            </column>
+        </property>
+        <property name="code" type="string">
+            <column name="CODE" length="20" not-null="true">
+                <comment>编号</comment>
+            </column>
+        </property>
+        <property name="lanenum" type="integer">
+            <column name="LANENUM" precision="22" scale="0" not-null="true">
+                <comment>从内侧车道开始，最内侧车道号为1</comment>
+            </column>
+        </property>
+        <property name="length" type="integer">
+            <column name="LENGTH" precision="22" scale="0" not-null="true">
+                <comment>长度单位为米</comment>
+            </column>
+        </property>
+        
+        <property name="limitspeed" type="float">
+            <column name="LIMITSPEED" precision="22" scale="0">
+                <comment>限速</comment>
+            </column>
+        </property>
+        
+        <property name="indirection" type="string">
+            <column name="INDIRECTION" length="1" >
+                <comment>1：北； 2：东； 3：南； 4：西。</comment>
+            </column>
+        </property>
+        <property name="outdirection" type="string">
+            <column name="OUTDIRECTION" length="1" >
+                <comment>1：北； 2：东； 3：南； 4：西。</comment>
+            </column>
+        </property>
+        <property name="isvalid" type="string">
+            <column name="ISVALID" length="1" not-null="true" />
+        </property>
+        <property name="isactive" type="string">
+            <column name="ISACTIVE"  length="1"  not-null="true">
+                <comment>是否有效</comment>
+            </column>
+        </property>
+        <!-- kangyf add -->
+        <property name="isonewaystreet" type="string">
+            <column name="ISONEWAYSTREET" length="1" not-null="true" />
+        </property>
+        <property name="isboundary" type="string">
+            <column name="ISBOUNDARY" length="1" not-null="true" />
+        </property>
+        <!-- end -->
+        <set name="basRoutegeographs" inverse="true" cascade="all" lazy="false" fetch="select" order-by="seq asc">
+            <key>
+                <column name="ROUTEID" precision="6" scale="0" not-null="true" />
+            </key>
+            <one-to-many class="com.smp.sysSet.domain.BasRoutegeograph" />
+        </set>
+        <set name="basRoutemaps" inverse="true" cascade="all" lazy="false">
+            <key>
+                <column name="ROUTEID" precision="6" scale="0" not-null="true" />
+            </key>
+            <one-to-many class="com.smp.sysSet.domain.BasRoutemap" />
+        </set>
+        <set name="basChannelizations" inverse="true" cascade="all" fetch="select" lazy="false">
+            <key>
+                <column name="ROUTEID" precision="6" scale="0" not-null="true" />
+            </key>
+            <one-to-many class="com.smp.sysSet.domain.BasChannelization" />
+        </set>
+    </class>
+</hibernate-mapping>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<maps>
+<map>
+ <url>http://192.168.0.115:8399/arcgis/rest/services/peking/MapServer</url>
+</map>
+</maps>

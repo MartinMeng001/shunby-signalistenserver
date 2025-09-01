@@ -1,0 +1,18 @@
+<root>
+	<node>
+		<title>level</title>
+		<content>VMS1:</content>
+	</node>
+	<node>
+		<title>Template2</title>
+		<content>VMS2:</content>
+	</node>
+	<node>
+		<title>Template3</title>
+		<content>VMS3:</content>
+	</node>
+	<node>
+		<title>Template4</title>
+		<content>VMS4:</content>
+	</node>
+</root>

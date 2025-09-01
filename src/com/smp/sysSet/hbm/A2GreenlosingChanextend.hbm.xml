@@ -1,0 +1,64 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://www.hibernate.org/dtd/hibernate-mapping-3.0.dtd" >
+    
+<hibernate-mapping>
+<!-- 
+    Created by the Middlegen Hibernate plugin 2.1
+
+    http://boss.bekk.no/boss/middlegen/
+    http://www.hibernate.org/
+-->
+
+<class 
+    name="com.smp.sysSet.domain.A2GreenlosingChanextend" 
+    table="A2_GREENLOSING_CHANEXTEND"
+>
+
+    <id
+        name="id"
+        type="java.lang.Long"
+        column="ID"
+    >
+    <generator class="sequence">
+        <param name="sequence">GLosingChanExtend_SEQ</param>
+    </generator>
+    </id>
+
+    <property
+        name="ctrlmode"
+        type="string"
+        column="CTRLMODE"
+        length="150"
+    />
+    <property
+        name="schemeid"
+        type="java.lang.Integer"
+        column="SCHEMEID"
+        length="3"
+    />
+    <property
+        name="phaseid"
+        type="java.lang.Integer"
+        column="PHASEID"
+        length="2"
+    />
+    <property
+        name="scheduleid"
+        type="string"
+        column="SCHEDULEID"
+        length="150"
+    />
+    <property
+        name="dayplanid"
+        type="java.lang.Integer"
+        column="DAYPLANID"
+        length="2"
+    />
+
+    <!-- Associations -->
+  
+
+</class>
+</hibernate-mapping>

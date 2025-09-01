@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tree id="0">   
+    <item text="方案决策" id="scheme" open="1" call="1" select="1">   
+        <item text="西直门路口XX情景" id="left1" open="1">   
+            <item text="推荐方案1" id="fangan" ></item>
+        </item>  
+        <item text="知春路XX情景" id="left2" open="1">   
+            <item text="推荐方案2" id="fangan" ></item>
+            <item text="推荐方案3" id="fangan" ></item>
+        </item>  
+         <item text="黄庄路口XX情景" id="left3" open="1">   
+            <item text="推荐方案4" id="fangan" ></item>
+        </item> 
+    </item>       
+</tree>
+
+

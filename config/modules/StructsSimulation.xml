@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE struts PUBLIC
+        "-//Apache Software Foundation//DTD Struts Configuration 2.0//EN"
+        "http://struts.apache.org/dtds/struts-2.5.dtd">
+   <struts>     
+    <package name="csimulation" extends="default">    
+			 <action name="baseSimulation" class="com.smp.control.action.Simulation" method="SimulationBase">
+			 <result name="success" type="json">
+			         <param name="root">resultObj</param>
+			 </result> 
+			 </action>
+			  <action name="BeatSimulationBase" class="com.smp.control.action.Simulation" method="BeatSimulationBase">
+			 <result name="success" type="json">
+			         <param name="root">resultObj</param>
+			 </result> 
+			 </action>
+			 <action name="ResetSimulation" class="com.smp.control.action.Simulation" method="Reset">
+			 <result name="success" type="json">
+			         <param name="root">resultObj</param>
+			 </result> 
+			 </action>
+    </package> 
+</struts>

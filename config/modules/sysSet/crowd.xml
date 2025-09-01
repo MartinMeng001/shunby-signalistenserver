@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE struts PUBLIC
+        "-//Apache Software Foundation//DTD Struts Configuration 2.0//EN"
+        "http://struts.apache.org/dtds/struts-2.5.dtd">
+   <struts> 
+    <package name="crowd" extends="default" >     
+       	    <action name="Jams" class="com.smp.sysSet.action.BasTrafficjamsAction">
+				 <result name="addpage" type="json" ><param name="root">resultObj</param></result>          			 
+				 <result name="success">crowdSet.jsp</result>				 
+				 <result name="insert">crowdSet.jsp</result>			        
+				 <result name="init">crowdSet.jsp</result>
+				  <result name="input">crowdSet.jsp</result>	      
+			</action>			
+    </package>    
+</struts>
+

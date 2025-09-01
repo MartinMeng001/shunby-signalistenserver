@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE struts PUBLIC
+        "-//Apache Software Foundation//DTD Struts Configuration 2.0//EN"
+        "http://struts.apache.org/dtds/struts-2.5.dtd">
+   <struts> 
+    <package name="userGroup" extends="default">    
+			<action name="*userGroup" class="com.smp.userGroup.action.UserGroupAction" method="{1}">
+				<result type="json"><param name="root"></param></result>	
+			</action>
+			 <action name="ModelList" class="com.smp.userGroup.action.UserGroupAction" method="ModelList">
+			 <result name="success" type="json">
+			         <param name="root">resultObj</param>
+			 </result> 
+			 </action>
+			 <action name="JsonList" class="com.smp.userGroup.action.UserGroupAction" method="JsonList">
+			 <result name="success" type="json">
+			         <param name="root">resultArray</param>
+			 </result> 
+			 </action>
+			 
+			 <action name="ModelSigAreaList" class="com.smp.sysSet.action.BasRegionAction" method="ModelList">
+			 <result name="success" type="json">
+			         <param name="root">resultArray</param>
+			 </result> 
+			 </action>
+			 <action name="ModuleeventList" class="com.smp.userGroup.action.ModuleeventAction" method="ModelList">
+			 <result name="success" type="json">
+			         <param name="root">resultArray</param>
+			 </result> 
+			 </action>
+			 <action name="ModuleModellList" class="com.smp.userGroup.action.ModuleModelAction" method="ModelList">
+			 <result name="success" type="json">
+			         <param name="root">resultArray</param>
+			 </result> 
+			 </action>
+
+           <action name="*Authority" class="com.smp.userGroup.action.AuthorityAction" method="{1}">
+				<result type="json"></result>
+				 <result name="success" type="json">
+			         <param name="root">resultObj</param>
+			     </result> 
+			</action>
+			 
+			 <action name="*User" class="com.smp.userGroup.action.UserAction" method="{1}">
+				<result type="json"><param name="root"></param></result>	
+			</action> 
+			 <action name="ModelUserList" class="com.smp.userGroup.action.UserAction" method="ModelList">
+			 <result name="success" type="json">
+			         <param name="root">resultObj</param>
+			 </result> 	
+			</action>
+			
+			 <action name="HavaUserList" class="com.smp.userGroup.action.UserGroupAction" method="HavaUserList">
+			 <result name="success" type="json">
+			         <param name="root">resultArray</param>
+			 </result> 
+			 </action>
+			 
+			 		 <action name="inputUser" class="com.smp.userGroup.action.UserAction" method="inputCheck">
+			 <result name="success" type="json">
+			         <param name="root">list</param>
+			 </result> 	
+			 
+			</action>
+    </package>
+    
+</struts>

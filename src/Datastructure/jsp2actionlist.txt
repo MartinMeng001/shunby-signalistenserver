@@ -1,0 +1,32 @@
+function test()
+	{
+	   var jsonvar = '{ "route": "demo","path": [{"crossid": 123, "name": 1234 },{ "crossid": 123, "name": 1234 } ]}';
+	   var url = 'cross!Demo.action';
+       var params = {
+            demoobject:jsonvar
+         };
+       $.post(url, params);
+	}
+
+
+public String Demo() throws Exception {
+	    
+		  System.out.println(getDemoobject());
+		  resultObj = JSONObject.fromObject(getDemoobject());
+		    Map map = new HashMap(); 
+	        for(Iterator iter = resultObj.keys(); iter.hasNext();){ 
+	            String key = (String)iter.next(); 
+	            map.put(key, resultObj.get(key)); 
+	        } 
+	       System.out.println(map.get("path"));
+	      
+	       JSONArray array = JSONArray.fromObject(map.get("path").toString()); 
+	       
+	       List list = new ArrayList(); 
+	       for(Iterator iter = array.iterator(); iter.hasNext();){ 
+	       JSONObject jsonObject = (JSONObject)iter.next(); 
+	       list.add(JSONObject.toBean(jsonObject, BasCross.class)); 
+	       System.out.println();
+	       }
+		  return JSONLOADLISTMESSAGE;
+	  }

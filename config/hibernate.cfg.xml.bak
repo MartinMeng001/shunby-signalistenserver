@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+
+<!DOCTYPE hibernate-configuration PUBLIC
+          "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+          "http://hibernate.sourceforge.net/hibernate-configuration-3.0.dtd">
+<hibernate-configuration>
+
+	<session-factory>
+		<property name="myeclipse.connection.profile">smpdb</property>
+		<property name="connection.url">
+			jdbc:oracle:thin:@//192.168.3.118:1521/itop
+		</property>
+		<property name="connection.username">casia</property>
+		<property name="connection.password">123456</property>
+		<property name="connection.driver_class">
+			oracle.jdbc.driver.OracleDriver
+		</property>
+		<property name="dialect">
+			org.hibernate.dialect.Oracle10gDialect
+		</property>
+		<property name="hibernate.show_sql">true</property>
+		
+		<mapping resource="com/smp/sysSet/hbm/BasChannelization.hbm.xml" />
+		<mapping resource="com/smp/sysSet/hbm/BasMapgeograph.hbm.xml" />
+		<mapping resource="com/smp/sysSet/hbm/BasCrossmap.hbm.xml" />
+		<mapping resource="com/smp/sysSet/hbm/BasCross.hbm.xml" />
+				
+        <mapping resource="com/smp/sysSet/hbm/BasRoutegeograph.hbm.xml" />
+        <mapping resource="com/smp/sysSet/hbm/BasRoad.hbm.xml" />
+        <mapping resource="com/smp/sysSet/hbm/BasRoadcrossroute.hbm.xml" />
+
+		<mapping resource="com/smp/sysSet/hbm/BasRoutemap.hbm.xml" />
+		<mapping resource="com/smp/sysSet/hbm/BasRoute.hbm.xml" />
+
+
+	</session-factory>
+
+</hibernate-configuration>

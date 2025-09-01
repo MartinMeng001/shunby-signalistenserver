@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE struts PUBLIC
+        "-//Apache Software Foundation//DTD Struts Configuration 2.0//EN"
+        "http://struts.apache.org/dtds/struts-2.5.dtd">
+   <struts> 
+    <package name="Signalevent" extends="default" >     
+			<action name="Signalevent" class="com.smp.sysSet.action.signaleventAction">
+			<result name="alertpage">Dynamicstoppage.jsp</result>
+			<result name="historypage">Liststoppage.jsp</result>
+			<result name="signalpage">Dynamicstoppage.jsp</result>
+			<result name="alljsonlist" type="json">
+				<param name="root">resultObj</param>
+			</result>
+			<result name="dayjsonlist" type="json">
+				<param name="root">resultObj</param>
+			</result>
+			<result name="conditionjsonlist" type="json">
+				<param name="root">resultObj</param>
+			</result>
+			<result name="sigjsonlist" type="json"> 
+				<param name="root">resultObj</param>
+			</result>
+			<result name="typejsonlist" type="json">
+				<param name="root">resultObj</param>
+			</result>
+			<result name="actualsigjsonlist" type="json">
+				<param name="root">resultObj</param>
+			</result>
+			<result name="jsonloadeventtype" type="json">
+				<param name="root">resultObj</param>
+			</result>
+			<result name="jsonloadsignal" type="json">
+				<param name="root">resultObj</param>
+			</result>			
+			<result name="actualsigclear" type="json">
+				<param name="root">resultObj</param>
+			</result>
+			<result name="ok" type="json">
+				<param name="root">resultObj</param>
+			</result>
+		</action>	
+    </package>    
+</struts>
+		

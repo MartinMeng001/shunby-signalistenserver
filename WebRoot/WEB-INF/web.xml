@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app version="2.5" xmlns:javaee="http://java.sun.com/xml/ns/javaee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://java.sun.com/xml/ns/javaee   http://java.sun.com/xml/ns/javaee/web-app_2_5.xsd">
+    <!-- 缓存 oscache -->
+    <context-param>
+        <param-name>contextConfigLocation</param-name>
+        <param-value>/WEB-INF/applicationContext.xml</param-value>
+    </context-param>
+    
+    <!-- 确保正确的监听器顺序 -->
+    <listener>
+        <listener-class>com.sun.xml.ws.transport.http.servlet.WSServletContextListener</listener-class>
+    </listener>
+    <listener>
+        <listener-class>org.springframework.web.context.ContextLoaderListener</listener-class>
+    </listener>
+    <listener>
+        <listener-class>com.smp.common.QuartzContextListener</listener-class>
+    </listener>
+    <listener>
+        <listener-class>com.smp.common.JdbcDriverUnregisteringListener</listener-class>
+    </listener>
+    
+    <!-- 暂时注释掉可能有问题的Struts2过滤器 -->
+    <!-- 
+    <filter>
+        <filter-name>struts2</filter-name>
+        <filter-class>org.apache.struts2.dispatcher.FilterDispatcher</filter-class>
+    </filter>
+    <filter-mapping>
+        <filter-name>struts2</filter-name>
+        <url-pattern>/*</url-pattern>
+    </filter-mapping>
+    -->
+    
+    <!-- 暂时注释掉没有映射的过滤器 -->
+    <!-- 
+    <filter>
+        <filter-name>my</filter-name>
+        <filter-class>com.smp.common.TomcatPath</filter-class>
+    </filter>
+    -->
+    
+    <servlet>
+        <description>
+            JAX-WS endpoint - SignalServiceService
+        </description>
+        <display-name>SignalServiceService</display-name>
+        <servlet-name>SignalServiceService</servlet-name>
+        <servlet-class>
+            com.sun.xml.ws.transport.http.servlet.WSServlet
+        </servlet-class>
+        <load-on-startup>1</load-on-startup>
+    </servlet>
+    <servlet>
+        <servlet-name>SignalListenDelegate</servlet-name>
+        <servlet-class>com.sun.xml.ws.transport.http.servlet.WSServlet</servlet-class>
+        <load-on-startup>1</load-on-startup>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>SignalServiceService</servlet-name>
+        <url-pattern>/SignalListenPort</url-pattern>
+    </servlet-mapping>
+    <!-- 
+    <servlet-mapping>
+        <servlet-name>SignalServiceService</servlet-name>
+        <url-pattern>/SignalServicePort</url-pattern>
+    </servlet-mapping>
+    -->
+    <servlet-mapping>
+        <servlet-name>SignalListenDelegate</servlet-name>
+        <url-pattern>/SignalListenDelegate</url-pattern>
+    </servlet-mapping>
+    <welcome-file-list>
+        <welcome-file>/page/frame/frameIndex.jsp</welcome-file>
+    </welcome-file-list>
+</web-app>

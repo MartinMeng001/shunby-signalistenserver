@@ -1,0 +1,20 @@
+绿灯时间 greenTime 	                 y	x	y	y
+绿闪时间 greenFlashTime 	             y	y	y	y
+最小绿灯 minGreen 	                 x	y	x	x
+最大绿灯 maxGreen 	                 x	y	x	x
+感应间隔 senseInterval 	             x	y   x	x
+黄灯时间 yellowTime 	                 y 	y	y	y
+全红时间 allRedTime    	             y	y	y	y
+
+行人迟起 pedDalay 	p	p	p	p
+行人绿灯 pedGreen 	p	p	p	p
+行人绿闪 pedGreenFlash 	p	p	p	p
+行人早断 pedEarlyEnd 	p	p	p	p
+协调相位		                         x x	y	x
+相位差		                         x x	y	x
+	                                                          定时	(感应、自适应)	干线协调	区域协调
+	
+1、判通道有无行人，有则有行人的四个属性设置；  signallights!HasPersonlights   haveperson
+2、只有感应断路口与自适应有最大绿灯、最小绿灯、感应间隔
+3、只有感应与自适应没有绿灯时间
+4、只有干线协调有协调相位与相位差

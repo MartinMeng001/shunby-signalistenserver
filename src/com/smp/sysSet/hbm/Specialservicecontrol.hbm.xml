@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://www.hibernate.org/dtd/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+    <class name="com.smp.sysSet.domain.Specialservicecontrol" table="SPECIALSERVICECONTROL"  >
+        <composite-id name="id" class="com.smp.sysSet.domain.SpecialservicecontrolId">
+            <key-many-to-one name="specialline" class="com.smp.sysSet.domain.Specialline">
+                <column name="SID" precision="6" scale="0" />
+            </key-many-to-one>
+            <key-many-to-one name="signal" class="com.smp.sysSet.domain.Signal" lazy="false">
+                <column name="SIGID" precision="6" scale="0" />
+            </key-many-to-one>
+        </composite-id> 
+        <property name="prephaseno" type="short">
+            <column name="PREPHASENO" precision="3" scale="0" not-null="true">
+                <comment>预设相位号</comment>
+            </column>
+        </property>
+        <property name="prephasetime" >
+            <column name="PREPHASETIME" length="7" not-null="true" />
+        </property>
+        <property name="prephaseclosetime" >
+            <column name="PREPHASECLOSETIME" length="7" not-null="true" />
+        </property>
+    </class>
+</hibernate-mapping>

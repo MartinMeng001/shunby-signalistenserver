@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE struts PUBLIC
+        "-//Apache Software Foundation//DTD Struts Configuration 2.0//EN"
+        "http://struts.apache.org/dtds/struts-2.5.dtd">
+<struts>
+	<package name="signal" extends="default">
+		<action name="Signal" class="com.smp.sysSet.action.SignalAction">
+			<result name="jsonloadlist" type="json">
+				<param name="root">resultObj</param>
+			</result>		
+			
+			 <result name="insert" type="json"><param name="root">resultObj</param>
+			 </result>
+       	     <result name="update" type="json"><param name="root">resultObj</param></result>
+			<result name="delete" type="json"><param name="root">resultObj</param></result>
+			
+			<result name="business">../../sysSet/Signal/SignalEnter.jsp</result>			
+			<result name="addpage">../../sysSet/Signal/SignalEnter.jsp</result>
+			<result name="editpage">../../sysSet/Signal/SignalEnter.jsp</result>
+			
+			                     
+			<result name="videopage" >../../sysSet/SignalBasic/VideoSettings.jsp</result>
+			<result name="theropage" >../../sysSet/SignalBasic/ThermostatSettings.jsp</result>
+			<result name="detector" >../../sysSet/SignalBasic/Detector.jsp</result> 
+			<result name="expandedoutput">../../sysSet/SignalBasic/ExpandedOutput.jsp</result>	
+			<result name="channel">../../sysSet/SignalBasic/ChannelSettings.jsp</result>	
+			<result name="conflict">../../sysSet/SignalBasic/ConflictRules.jsp</result>	
+			
+			<result name="prephase">../../sysSet/AnnunciatorPreSet/prephase.jsp</result>	
+			<result name="vmspage" >../../sysSet/AnnunciatorPreSet/SignalVMSContent.jsp</result>	
+			 <result name="jsonarray" type="json">
+					<param name="root">resultArray</param>
+				</result>
+			
+			<result name="jsonbusiness" type="json">
+				<param name="root">resultObj</param>
+			</result>
+			<result name="selectsignal" type="json">
+				<param name="root">resultObj</param>
+			</result>
+			<result name="ok" type="json">
+				<param name="root">resultObj</param>
+			</result>
+			<result name="savetemperature"></result>
+			<result name="success">../../sysSet/AnnunciatorPreSet/SigalCopy.jsp</result>
+		</action>
+	</package>
+</struts>
+

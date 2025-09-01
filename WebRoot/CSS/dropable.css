@@ -1,0 +1,28 @@
+#box {
+	position: absolute;
+	right: 0;
+	top: 0;
+	overflow: hidden;
+	margin: 30px 5px 0px 0px;
+	padding: 0;
+}
+
+.arrow {
+	color: #fff;
+	background: #8ec5f6;
+	width: 20px;
+	height: 30px;
+	line-height: 20px;
+	font-size: 12px;
+	text-align: center;
+	font-weight: bold;
+	float: left
+}
+
+#col_box {
+	width: 70px;
+	height: 800px;
+}
+.assigned {
+	border: 1px solid #499B33;
+}

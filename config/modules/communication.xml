@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE struts PUBLIC
+        "-//Apache Software Foundation//DTD Struts Configuration 2.0//EN"
+        "http://struts.apache.org/dtds/struts-2.5.dtd">
+   <struts> 
+    <package name="communication" extends="noAuthDdefault" >     
+       	  		
+			<action name="communication" class="communicate.CommunicateAction" >
+				 <result name="listpage">xxxx.jsp</result>				 
+				 
+				 <result name="connect" type="json" >
+				         <param name="root">resultObj</param>
+				 </result> 				 
+			
+				 <result name="jsonarray" type="json">
+					<param name="root">resultArray</param>
+				 </result>				 
+			</action>
+			
+			<action name="communication2" class="communicate.CommunicateAction2" >
+				 <result name="listpage">xxxx.jsp</result>				 
+				 
+				 <result name="connect" type="json" >
+				         <param name="root">resultObj</param>
+				 </result> 	
+			</action>
+			
+						
+    </package>    
+</struts>

@@ -1,0 +1,73 @@
+ 对原生SQL查询执行的控制是通过SQLQuery接口进行的，通过执行Session.createSQLQuery()获取这个接口。该接口是Query接口的子接口。
+         执行SQL查询步骤如下：
+
+         1、获取Hibernate Session对象
+
+         2、编写SQL语句
+
+         3、通过Session的createSQLQuery方法创建查询对象
+
+         4、调用SQLQuery对象的addScalar()或addEntity()方法将选出的结果与标量值或实体进行关联，分别用于进行标量查询或实体查询
+
+         5、如果SQL语句包含参数，调用Query的setXxxx方法为参数赋值
+
+         6、调用Query的list方法返回查询的结果集
+
+SQL查询 addScalar()或addEntity()
+
+
+1、
+
+Hibernate  SQL查询 
+dao层返回
+List list = session.createSQLQuery(sql)   
+                   .addScalar("person_id",StandardBasicTypes.INTEGER)   
+                   .addScalar("name", StandardBasicTypes.STRING)   
+                   .addScalar("age",StandardBasicTypes.INTEGER)
+                   .list();   
+SQLQuery sqlQuery = session.createSQLQuery("{call P_SavePartToOperatorPopedom(?,?)}");
+sqlQuery.setString(0, adminId);
+sqlQuery.setString(1, partId);
+
+sqlQuery.executeUpdate();
+sqlQuery .addScalar("person_id",StandardBasicTypes.INTEGER)   
+                   .addScalar("name", StandardBasicTypes.STRING)   
+                   .addScalar("age",StandardBasicTypes.INTEGER)
+                   .list();   
+
+service 层返回 
+List<Object[]>  
+
+Action 层将Object[] 转为实体
+
+
+2、假若实体在映射时有一个many-to-one的关联指向另外一个实体，
+在查询时必须也返回那个实体（获取映射的外键列），
+否则会导致发生一个"column not found"的数据库错误。
+
+如果我们在SQL语句中使用了多表连接，则SQL语句可以选出多个数据表的数据。
+Hibernate支持将查询结果转换成多个实体。
+如果要将查询结果转换成多个实体，则SQL字符串中应该为不同数据表指定不同别名，并且调用addEntity()方法将不同数据表转换成不同实体。
+
+
+String sql = "select p.*,e.* from person_inf as p inner join event_inf as e" +   
+                 " on p.person_id=e.person_id";   
+    List list = session.createSQLQuery(sql)   
+                .addEntity("p",Person.class)   
+                .addEntity("e", MyEvent.class)   
+                .list();   
+
+
+service 层返回 
+List<Object[]>  
+
+action层使用
+   //每个集合元素都是Person、MyEvent所组成的数组   
+   List<Object[]> mdllist = service.find();
+			
+	Iterator<Object[]> iterator=mdllist.iterator() ;
+	while(iterator.hasNext())
+	{  
+		Object[] objects = iterator.next();   
+        Person person = (Person) objects[0];   
+        MyEvent event = (MyEvent) objects[1];  

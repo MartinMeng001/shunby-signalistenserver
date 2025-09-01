@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE struts PUBLIC
+        "-//Apache Software Foundation//DTD Struts Configuration 2.0//EN"
+        "http://struts.apache.org/dtds/struts-2.5.dtd">
+   <struts> 
+    <package name="signallights" extends="default" >     
+		<action name="signallights" class="com.smp.sysSet.action.SignallightsAction">
+ 			<result name="listpage">xxxList.jsp</result>
+ 			
+ 			<result name="jsonloadlist" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 
+			<result name="personlight" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 
+			
+			<result name="update"></result>			 
+			  
+			<result name="success">xxxList.jsp</result>
+			<result name="ok" type="json">
+				<param name="root">resultObj</param>
+			</result>
+		</action>			
+    </package>    
+</struts>

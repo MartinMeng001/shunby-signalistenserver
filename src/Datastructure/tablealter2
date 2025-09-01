@@ -1,0 +1,12 @@
+ALTER TABLE CoordinationPeriodControl  MODIFY PRIMARY KEY DISABLE;
+alter table CoordinationPeriodControl  drop constraint pk_CoordinationPeriodControl;
+alter table CoordinationPeriodControl  drop column simno;
+alter table CoordinationPeriodControl  add constraint PK_COORDINATIONPERIODCONTROL primary key (itemid, sigid);
+
+
+ALTER TABLE CoorregionPeriodControl  MODIFY PRIMARY KEY DISABLE;
+alter table CoorregionPeriodControl  drop constraint pk_CoorregionPeriodControl;
+alter table CoorregionPeriodControl  drop column simno;
+alter table CoorregionPeriodControl  add constraint PK_CoorregionPeriodControl primary key (itemid, sigid);
+
+alter table CoordinationLineSim add speed float(3);

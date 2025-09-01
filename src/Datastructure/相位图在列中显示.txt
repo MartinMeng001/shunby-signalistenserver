@@ -1,0 +1,148 @@
+        function PaintHtml(nlight, elight, slight, wlight) {
+                	        
+            var phtml = "";
+            var EWSidewalkimg = "";
+            var NSSidewalkimg = "";
+            var SNSidewalkimg = "";
+            var WESidewalkimg = "";
+
+            var WestNorthhtml = "";
+            var EastNorthhtml = "";
+            var WestSouthhtml = "";
+            var EastSouthhtml = "";
+
+            //N	
+            if ((nlight != "") && (nlight.substring(3, 4) == "1") && (nlight.substring(4, 5) == "1")) {
+                NSSidewalkimg = "background: url(../../../Image/Sidewalk/sidewalk_ns.png) no-repeat center center;";
+            }
+            else if ((nlight != "") && (nlight.substring(3, 4) == "1") && (nlight.substring(4, 5) == "0")) {
+                NSSidewalkimg = "background: url(../../../Image/Sidewalk/bicycle2.png) no-repeat center center;";
+            }
+            else if ((nlight != "") && (nlight.substring(3, 4) == "0") && (nlight.substring(4, 5) == "1")) {
+                NSSidewalkimg = "background: url(../../../Image/Sidewalk/fm.png) no-repeat center center;";
+            }
+
+            if ((nlight != "") && (nlight.substring(5, 6) == "1")) {
+                WestNorthhtml += '<img src="../../../Image/direction/direction_north_right_green.png" alt="" />';
+            }
+            if ((nlight != "") && (nlight.substring(2, 3) == "1")) {
+                WestNorthhtml += '<img src="../../../Image/direction/direction_north_straight_green.png" alt="" />';
+            }
+            if ((nlight != "") && (nlight.substring(1, 2) == "1")) {
+                WestNorthhtml += '<img src="../../../Image/direction/direction_north_left_green.png" alt="" />';
+            }
+            if ((nlight != "") && (nlight.substring(0, 1) == "1")) {
+                WestNorthhtml += '<img src="../../../Image/direction/direction_north_turn_green.png" alt="" />';
+            }
+
+            //E            
+            if ((elight != "") && (elight.substring(3, 4) == "1") && (elight.substring(4, 5) == "1")) {
+                EWSidewalkimg = "background: url(../../../Image/Sidewalk/sidewalk_ew.png) no-repeat center center;";
+            }
+            else if ((elight != "") && (elight.substring(3, 4) == "1") && (elight.substring(4, 5) == "0")) {
+                EWSidewalkimg = "background: url(../../../Image/Sidewalk/bicycle.png) no-repeat center center;";
+            }
+            else if ((elight != "") && (elight.substring(3, 4) == "0") && (elight.substring(4, 5) == "1")) {
+                EWSidewalkimg = "background: url(../../../Image/Sidewalk/fm_ew.png) no-repeat center center;";
+            }
+
+            if ((elight != "") && (elight.substring(5, 6) == "1")) {
+                EastNorthhtml += '<img src="../../../Image/direction/direction_east_right_green.png" alt="" /><div></div>';
+            }
+            if ((elight != "") && (elight.substring(2, 3) == "1")) {
+                EastNorthhtml += '<img src="../../../Image/direction/direction_east_straight_green.png" alt="" /><div></div>';
+            }
+            if ((elight != "") && (elight.substring(1, 2) == "1")) {
+                EastNorthhtml += '<img src="../../../Image/direction/direction_east_left_green.png" alt="" /><div></div>';
+            }
+            if ((elight != "") && (elight.substring(0, 1) == "1")) {
+                EastNorthhtml += '<img src="../../../Image/direction/direction_east_turn_green.png" alt="" />';
+            }
+
+            //S
+            if ((slight != "") && (slight.substring(3, 4) == "1") && (slight.substring(4, 5) == "1")) {
+                SNSidewalkimg = "background: url(../../../Image/Sidewalk/sidewalk_sn.png) no-repeat center center;";
+            }
+            else if ((slight != "") && (slight.substring(3, 4) == "1") && (slight.substring(4, 5) == "0")) {
+                SNSidewalkimg = "background: url(../../../Image/Sidewalk/bicycle2.png) no-repeat center center;";
+            }
+            else if ((slight != "") && (slight.substring(3, 4) == "0") && (slight.substring(4, 5) == "1")) {
+                SNSidewalkimg = "background: url(../../../Image/Sidewalk/fm.png) no-repeat center center;";
+            }
+
+            if ((slight != "") && (slight.substring(0, 1) == "1")) {
+                EastSouthhtml += '<img src="../../../Image/direction/direction_south_turn_green.png" alt="" />';
+            }
+            if ((slight != "") && (slight.substring(1, 2) == "1")) {
+                EastSouthhtml += '<img src="../../../Image/direction/direction_south_left_green.png" alt="" />';
+            }
+            if ((slight != "") && (slight.substring(2, 3) == "1")) {
+                EastSouthhtml += '<img src="../../../Image/direction/direction_south_straight_green.png" alt="" />';
+            }
+            if ((slight != "") && (slight.substring(5, 6) == "1")) {
+                EastSouthhtml += '<img src="../../../Image/direction/direction_south_right_green.png" alt="" />';
+            }
+
+            //W
+            if ((wlight != "") && (wlight.substring(3, 4) == "1") && (wlight.substring(4, 5) == "1")) {
+                WESidewalkimg = "background: url(../../../Image/Sidewalk/sidewalk_we.png) no-repeat center center;";
+            }
+            else if ((wlight != "") && (wlight.substring(3, 4) == "1") && (wlight.substring(4, 5) == "0")) {
+                WESidewalkimg = "background: url(../../../Image/Sidewalk/bicycle.png) no-repeat center center;";
+            }
+            else if ((wlight != "") && (wlight.substring(3, 4) == "0") && (wlight.substring(4, 5) == "1")) {
+                WESidewalkimg = "background: url(../../../Image/Sidewalk/fm_we.png) no-repeat center center;";
+            }
+
+            if ((wlight != "") && (wlight.substring(0, 1) == "1")) {
+                WestSouthhtml += '<img src="../../../Image/direction/direction_west_turn_green.png" alt="" /><div></div>';
+            }
+            if ((wlight != "") && (wlight.substring(1, 2) == "1")) {
+                WestSouthhtml += '<img src="../../../Image/direction/direction_west_left_green.png" alt="" /><div></div>';
+            }
+            if ((wlight != "") && (wlight.substring(2, 3) == "1")) {
+                WestSouthhtml += '<img src="../../../Image/direction/direction_west_straight_green.png" alt="" /><div></div>';
+            }
+            if ((wlight != "") && (wlight.substring(5, 6) == "1")) {
+                WestSouthhtml += '<img src="../../../Image/direction/direction_west_right_green.png" alt="" /><div></div>';
+            }
+
+            phtml = '<table class="noborder" border="0" cellpadding="0" cellspacing="0" ' +
+                  'style="width: 200px; height: 200px;background: url(../../../Image/bg200.png); float: left; margin:4px 4px 4px 4px;">' +
+                  '<tr style="height: 44px;"><td style="width: 43px;">&nbsp;</td>' +
+                  '<td align="center" valign="middle"></td><td style="width: 43px;">&nbsp;</td></tr>' +
+                  '<tr><td align="center" valign="middle"></td><td valign="top" align="center">' +
+                  '<table border="0" cellpadding="0" cellspacing="0" style="width: 100%; height: 113px;">' +
+                  '<tr><td style="width: 10px; height: 10px;"></td>' +
+                  '<td id="EWSidewalk" style="' + EWSidewalkimg + '"></td>' +
+                  '<td style="width: 10px; height: 10px;"></td></tr><tr>' +
+                  '<td id="NSSidewalk" style="' + NSSidewalkimg + '"></td>' +
+                  '<td valign="top" align="center" style="width: 90px; height: 90px;">' +
+                  '<table border="0" cellpadding="0" cellspacing="0" style="width: 100%; height: 90px;"><tr>' +
+                  '<td valign="top" align="center" id="WestNorth" style="width: 45px; height: 45px;">' +
+                  WestNorthhtml +
+                  '</td><td valign="middle" align="right" id="EastNorth" style="width: 45px; height: 45px;">' +
+                  EastNorthhtml +
+                  '</td></tr><tr><td valign="middle" align="left" id="WestSouth">' +
+                  WestSouthhtml +
+		          '</td><td valign="bottom" align="center" id="EastSouth">' +
+                  EastSouthhtml +
+                  '</td></tr></table></td>' +
+                  '<td id="SNSidewalk" style="' + SNSidewalkimg + '">' +
+                  '</td></tr><tr><td style="width: 10px; height: 10px;"></td>' +
+                  '<td id="WESidewalk" style="' + WESidewalkimg + '">' +
+                  '</td><td style="width: 10px; height: 10px;"></td></tr></table>' +
+                  '</td><td align="center" valign="middle"></td></tr><tr style="height: 43px;"><td>&nbsp;</td>' +
+                  '<td align="center" valign="middle"></td><td>&nbsp;</td></tr></table>';
+            return phtml;
+        }
+        
+        
+        调用
+        formatter: function (value, row, index) {
+			        var retvalue = "";
+
+			        retvalue = PaintHtml(row.nlight, row.elight, row.slight, row.wlight);
+
+			        return retvalue;
+			    }

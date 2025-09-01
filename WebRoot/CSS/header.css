@@ -1,0 +1,78 @@
+@CHARSET "UTF-8";
+h4,div,ul,li,span{ padding:0px; margin:0px}
+/* 最外面DIV的样式 */
+#slidingBlock {
+width:1024px;
+over-flow:hidden;
+margin:auto;
+height:60px;
+border:#ccc solid 1px;
+background-image: url(../Image/nav_bg.jpg);
+background-repeat: repeat-x;
+background-position: top;
+}
+#nav_box{
+height:33px;
+width:1024px;
+text-align:center;
+margin-left: 11px;
+}
+#slidingBlock a{ color:#000;
+}
+#slidingBlock h4 {
+float:left;
+width:78px;
+height:33px;
+line-height:33px;
+text-align:center;
+font-size:12px;
+over-flow:hidden;
+float:left;
+background-image: url(../Image/nav_bg.jpg);
+background-repeat: repeat-x;
+}
+#slidingBlock h4.menuNo {
+font-weight:normal;
+color: #fff;
+}
+#slidingBlock h4.menuOn {
+background-image: url(../Image/nav_3.jpg);
+background-repeat: no-repeat;
+background-position: 6px bottom;
+color:#1368c2
+}
+#line{ width:2px; height:33px;
+background-image: url(WebRoot/Image/nav_4.jpg);
+background-repeat: no-repeat;
+ float:left
+}
+#slidingBlock DIV.slidingList_none {
+    display:none
+}
+#slidingBlock DIV.slidingList {
+width:1022px;
+margin:0px;
+padding:0px;
+height:60px;
+clear:both;
+border:1px solid #0077cb;
+background-color:#d2e4fc;
+line-height:40px
+}
+#slidingBlock DIV.slidingList ul {
+    margin:35px 0px 0px  0px;
+	padding:0px; 
+	list-style:none;
+}
+#slidingBlock DIV.slidingList li {
+float:left;
+height:40px;
+line-height:20px;
+font-size:16px;
+text-indent:20px;
+font-weight:bold;
+}
+#slidingBlock DIV.slidingList li a
+{
+	color:#0077cb;
+}

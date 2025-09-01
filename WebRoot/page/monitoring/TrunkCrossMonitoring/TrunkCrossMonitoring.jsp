@@ -1,0 +1,383 @@
+<%@ page language="java" import="java.util.*" pageEncoding="UTF-8"%>
+<%
+	String path = request.getContextPath();
+%>
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+	<head>
+		<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+		<title>干线路口监控</title>
+		<link rel="stylesheet" type="text/css"
+			href="../../../CSS/PublicUI.css">
+		<link href="../../../CSS/nav.css" rel="stylesheet" type="text/css" />
+		<link href="../../../CSS/MasterCss.css" rel="stylesheet"
+			type="text/css" />
+		<link rel="stylesheet" href="../../../CSS/Common.css" type="text/css"></link>
+		<link rel="stylesheet" type="text/css"
+			href="../../../CSS/stylesheets/css3buttons.css">
+		<link rel="stylesheet" href="../../../CSS/commanTable.css"
+			type="text/css"></link>
+		<link rel="stylesheet" href="../../../CSS/dropable.css"
+			type="text/css"></link>
+		<link rel="stylesheet" href="../../../CSS/stylesheets/simulation.css"
+			type="text/css"></link>
+		<link rel="stylesheet" type="text/css" href="../../../js/arcgis/claro.css" />
+		<link rel="stylesheet" href="../../../jeasyui/thems/gray/easyui.css"
+			type="text/css"></link>
+        <link rel="stylesheet"
+			href="../../../jeasyui/thems/default/easyui.css" type="text/css"></link>
+		<link rel="stylesheet" href="../../../jeasyui/thems/icon.css"
+			type="text/css"></link>
+	</head>
+	<body class="claro">
+	<div style="background:white">
+				<div class="contentareafull">
+					
+					<table cellpadding="0" cellspacing="0" border="0" class="listtable">
+						<tr>
+							<td class="mapArea">
+								<div id="map">
+								</div>
+							</td>
+							<td class="operatelistarea" valign="top">
+								<div class="operatelist">
+									<table cellpadding="0" cellspacing="0" border="0"
+										width="100%" >
+										<tr>
+											<td style="width:100%">										
+												 <table id="tt">
+												</table>
+											</td>
+										</tr>
+										<tr>
+										  <td style="padding-left:125px">
+										  <a href="javascript:moniter()" class="button"><span class="StartListen icon"></span>监&nbsp;&nbsp;控</a>
+										  </td>
+										  </tr>
+									</table>
+								</div>
+							</td>
+						</tr>
+					</table>
+				</div>
+		<div id="winEdit">
+		</div>
+		</div>
+	</body>
+	<script type="text/javascript"
+		src="../../../js/MapElement.js"></script>
+	<script type="text/javascript"
+		src="../../../jeasyui/jquery-1.7.2.min.js"></script>
+	<script type="text/javascript" src="../../../js/slide.js"></script>
+	<script type="text/javascript"
+		src="../../../jeasyui/jquery.easyui.min.js"></script>
+     <SCRIPT src="../../../js/common.js" type="text/javascript"></SCRIPT>
+	<script type="text/javascript">
+	var djConfig = {
+		parseOnLoad : true
+	};
+   </script>
+	<script type="text/javascript" src="../../../js/arcgis/arcgis.js"></script>
+	<script type="text/javascript">
+	dojo.require("dijit.layout.BorderContainer");
+	dojo.require("dijit.layout.ContentPane");
+	dojo.require("esri.map");
+	dojo.require("esri.layers.agstiled");
+	dojo.require("esri.toolbars.draw");
+	dojo.require("esri.geometry");
+	dojo.require("esri.dijit.InfoWindow");
+
+	
+	var trunkLines=[];
+	var phaseArr = [];
+	var baseArr=[];
+	var crossids;
+	var isMoiter=0;
+	var timer;
+	function init() {
+		initPageStyle();
+	    $.post("mapgeo!LoadJsonObjByID.action?id="+mapid,function(data)
+         {
+             InitMap(data);
+			dojo.connect(map, "onLoad", showGraphic);
+			dojo.connect(map, "onLoad", showBaseInfo);
+			dojo.connect(map, "onLoad", function(){MayObject.disableMapZoom()});
+			dojo.connect(map, "onLoad", function(){MayObject.setcenter()});
+       	});
+	 }
+
+	function moniter()
+	{
+	   var rows = $('#tt').datagrid('getSelections');
+	   if(rows.length!=0){
+	         $.post("coordinationlinemanage!LoadJsonBusiness.action?LINEID="+rows[0].cid,function(data){
+       					 var clossid='';
+       		 			 for(var i=0;i<data.rows.length;i++)
+       		 			 	{
+       		 			 	    if(data.rows[i].crossid!=""){
+       		 						clossid+=data.rows[i].crossid+",";
+       		 					}
+       		 				}
+	       		 	     clossid = clossid.substring(0,clossid.length-1);
+		   				 crossids = clossid;
+	                  	 LoadBasePic();
+                  });
+	   		 
+	   }else
+	   {
+	      alert("请选择干线进行监控。")
+	   }
+	   
+	 //  map.graphics.clear();
+
+	}
+	
+    function Monitorlinesignalphase()
+    {
+       var phasetype;
+       var corssid;
+       var url="Monitor!Monitorlinesignalphase.action?refresh=0&corssids="+crossids;;
+        $.ajax({  
+				async: false,
+				url: url,
+				success: function(data){//1  
+				            removeGraphics(phaseArr);
+				            for(var i=0;i<data.cross.length;i++)
+				            {
+				                 phasetype = data.cross[i].direction;
+				                 corssid =	data.cross[i].crossid;									
+								 $.ajax({ //2_1 
+										async: false,
+										url: "cross!GetCrossByid.action?id="+data.cross[i].crossid,
+										success: function(data){//2  												
+										    var myPoint;
+						                    var direction;
+										    for(var m=0;m<phasetype.length;m++){
+										      direction =phasetype[m].direction;
+										      switch(phasetype[m].direction)
+										      {
+										         case 0:
+										           myPoint = createPoint(data.longtitude-0.003,data.latitude+0.036);
+										           break;
+										         case 1:
+										           myPoint = createPoint(data.longtitude+0.003,data.latitude+0.036);
+										           break;
+										         case 2:
+										           myPoint = createPoint(data.longtitude+0.008,data.latitude+0.030);
+										           break;
+										         case 3:
+										           myPoint = createPoint(data.longtitude+0.008,data.latitude+0.020);
+										           break;
+										         case 4:
+										           myPoint = createPoint(data.longtitude+0.002,data.latitude+0.015);
+										           break;
+										         case 5:
+										           myPoint = createPoint(data.longtitude-0.004,data.latitude+0.015);
+										           break;
+										         case 6:
+										           myPoint = createPoint(data.longtitude-0.012,data.latitude+0.020);
+										           break;
+										         case 7:
+										           myPoint = createPoint(data.longtitude-0.012,data.latitude+0.030);
+										           break;
+										      }
+										   	   var 	graphic = CreateMapPic("",ShowWindonBase,myPoint,GetPhaseSymbole(direction+"_"+phasetype[m].directionpass));
+													map.graphics.add(graphic);
+													phaseArr.push(graphic);
+											}
+										}//2
+								});//2_1
+				            }//for	
+				}//1
+		});
+    }
+    function  LoadBasePic()
+    {
+         removeGraphics(baseArr);
+         removeGraphics(phaseArr);
+         $.ajax({
+            type: 'POST',
+            url: "Monitor!Monitorlinesignalphase.action?refresh=1&&corssids="+crossids,
+            async: false,
+            success: function (data) {
+	           for(var i=0;i<data.cross.length;i++)
+	           {   
+	                $.ajax({
+					            type: 'POST',
+					            url: "cross!GetCrossByid.action?id="+data.cross[i].crossid,
+					            async: false,
+					            success: function (data){
+						               var myPoint3 = createPoint(data.longtitude,data.latitude+0.025); 
+							           var graphic5 = new esri.Graphic(myPoint3);
+							           if (data.shap=="1"){graphic5.setSymbol(shap1map);}
+							           else if (data.shap=="2"){graphic5.setSymbol(shap2map);}
+							           else if (data.shap=="3"){graphic5.setSymbol(shap3map);}
+							           else if (data.shap=="4"){graphic5.setSymbol(shap4map);}
+							           else if (data.shap=="5"){graphic5.setSymbol(shap5map);}
+							           else if (data.shap=="6"){graphic5.setSymbol(shap6map);}
+							           else if (data.shap=="7"){graphic5.setSymbol(shap7map);}
+							  		   map.graphics.add(graphic5);
+							  	       baseArr.push(graphic5);
+					            },
+					            dataType: 'json'
+					        });
+	  	       }
+            },
+            dataType: 'json'
+        });
+        timer= setInterval(Monitorlinesignalphase,500);//moniter 
+        isMoiter=1;
+    }
+    function formatdirectionInPage(val, row) {
+        if(val==1)
+		  {
+			  return '<span>北  </span>';
+		  }
+		  if(val==4)
+		  {
+			  return '<span>东 </span>';
+		  }
+		  if(val==7)
+		  {
+			  return '<span>南</span>';
+		  }
+		  if(val=='A')
+		  {
+			  return '<span>西 </span>';
+		  }
+    }
+    function SetDefault()
+	{
+	    dojo.forEach(map.graphics.graphics,function(graphic){ 
+             if(graphic.attributes.ptype=="cross"){
+                graphic.setSymbol(GetCommonCrossShap(graphic.attributes.shap)); 
+             }else
+             if(graphic.attributes.ptype=="route"){
+                graphic.setSymbol(routeSymbol); 
+             }
+           });
+	}
+    function showGraphic() {
+	       $.post("coordinationline!LoadJsonList.action",function(data)
+           {
+                $('#tt').datagrid({
+						fitColumns:true,
+						singleSelect:true,
+						columns:[[  
+						            {field:'cid',title:'ID',width:100,hidden:true}, 
+						            {field:'name',title:'名称',width:100},  
+        							{field:'direction',title:'方向',width:100,formatter: formatdirectionInPage}
+        							/*,  
+        							{field:'ck',title:'',width:40,checkbox:true}*/
+    							]],
+    				    onClickRow: function(rowIndex, rowData)
+    				        {
+    				          if(isMoiter==1){
+    				          clearInterval(timer);
+    				          removeGraphics(baseArr);
+         					  removeGraphics(phaseArr);
+         					  }
+    				          SetDefault();
+    				          $.post("coordinationlinemanage!LoadJsonBusiness.action?LINEID="+rowData.cid,function(data)
+       								{
+       		 							  for(var i=0;i<data.rows.length;i++)
+       		 							  {
+       		 							      dojo.forEach(map.graphics.graphics,function(graphic){ 
+              									 if(data.rows[i].crossid==graphic.attributes.crossid)
+       		 							      		{
+       		 							       			graphic.setSymbol(GetHighCrossShap(graphic.attributes.shap)); 
+       		 							     	     }	
+            									  if(data.rows[i].routeid==graphic.attributes.routeid)
+       		 							      		{
+       		 							       			 graphic.setSymbol(highrouteSymbol); 
+       		 							     	     }		
+            								     });
+       		 							  }
+       							    });
+    				        }
+						});
+            
+			    $('#tt').datagrid("loadData",data);
+
+		    });
+     
+	}
+	/********base road info (cross and route)************/
+	function showBaseInfo()
+	{
+	   showRoute();
+	   showCross();
+	}
+	function showRoute()
+	{
+	   $.post("route!LoadJsonList.action",function(data)
+           {
+             for(var i = 0;i < data.rows.length;i++)
+             {     
+                    var pathStr="[[";
+                    for(var j=0; j<data.rows[i].geograph.length;j++)
+                    {
+                         pathStr+="["+data.rows[i].geograph[j].longtitude;
+                         pathStr+=","+data.rows[i].geograph[j].latitude+"],";
+                    }
+                    pathStr=pathStr.substring(0,pathStr.length-1);
+                    pathStr+="]]";
+                    var jsonStr = jQuery.parseJSON(pathStr);
+               		var path = {
+						"geometry" : {
+						"paths" : jsonStr,
+						"spatialReference" : {
+							"wkid" : "WGS84"
+						}
+								}
+						}
+                    
+                    
+                    
+					ShowWindonBase = showRouteInfo(data.rows[i]);
+					
+					
+				    var graphic = CreateMapPic(data.rows[i].name,ShowWindonBase,path,routeSymbol);
+					graphic.setAttributes( {"ptype":"route","ck":"0","routeid":data.rows[i].routeid,"dircetion":"1"});
+					map.graphics.add(graphic);
+					
+				
+		
+             }
+       
+           });
+	}
+	function showCross()
+	{
+	   $.post("cross!LoadJsonList.action",function(data)
+           {
+             for(var i = 0;i < data.rows.length;i++)
+             {
+               		var myPoint = {
+						"geometry" : {
+						"x" : data.rows[i].longtitude,
+						"y" : data.rows[i].latitude,
+						"spatialReference" : {
+							"wkid" : "WGS84"
+										}
+								}
+							}
+
+					ShowWindonBase =showCrossInfo(data.rows[i]);
+                    
+					var  graphic = CreateMapPic(data.rows[i].name,ShowWindonBase,myPoint,GetCommonCrossShap(data.rows[i].shap));
+					graphic.setAttributes( {"ptype":"cross","ck":"0","crossid":data.rows[i].crossid,"shap":data.rows[i].shap});
+					map.graphics.add(graphic);
+		
+             }
+       
+           });
+	}
+	function initPageStyle() {
+	    $("#map").height($(document).height());
+         var tbsigleHeight=$(document).height();
+		$("#tt").datagrid({height:tbsigleHeight-30,width:300});
+	}
+	dojo.addOnLoad(init);
+</script>
+</html>

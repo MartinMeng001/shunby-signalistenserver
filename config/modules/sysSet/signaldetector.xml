@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE struts PUBLIC
+        "-//Apache Software Foundation//DTD Struts Configuration 2.0//EN"
+        "http://struts.apache.org/dtds/struts-2.5.dtd">
+   <struts> 
+    <package name="signaldetector" extends="default" >     
+		<action name="signaldetector" class="com.smp.sysSet.action.SignalDetectorAction">
+ 			<result name="listpage">xxxList.jsp</result>
+ 			
+ 			<result name="jsonloadlist" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 
+			
+			<result name="update"></result>			 
+			  
+			<result name="success"></result>
+			<result name="ok" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 
+		</action>			
+    </package>    
+</struts>

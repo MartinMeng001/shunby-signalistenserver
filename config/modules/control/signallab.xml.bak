@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE struts PUBLIC
+        "-//Apache Software Foundation//DTD Struts Configuration 2.0//EN"
+        "http://struts.apache.org/dtds/struts-2.5.dtd">
+<struts> 
+    <package name="signallab" extends="default" >     
+       	   <action name="signallab" class="com.smp.sysSet.action.SignalLabAction" >
+				 <result name="listpage">xxxx.jsp</result>	
+			</action>
+			
+			<action name="signallabphase" class="com.smp.sysSet.action.SignalLabPhaseAction">
+	 			<result name="addpage">xxxEdit.jsp</result>
+	 			<result name="editpage">xxxEdit.jsp</result>
+	 			
+	 			<result name="jsonloadlist" type="json" >
+				         <param name="root">resultObj</param>
+				</result> 
+				<result name="jsonbusiness" type="json" >
+				         <param name="root">resultObj</param>
+				</result> 	
+									
+				 <result name="update" type="json" >
+				         <param name="root">resultObj</param>
+				 </result>  
+				 
+				 <result name="delete" type="json" >
+				         <param name="root">resultObj</param>
+				 </result>	
+				  <result name="insert" type="json" >
+				         <param name="root">resultObj</param>
+				 </result>	
+				      
+				<result name="success">xxxList.jsp</result>
+				<result name="ok" type="json">
+				<param name="root">resultObj</param>
+			</result>
+			</action>		
+			<action name="stagetablelab" class="com.smp.sysSet.action.StagetableLabAction">
+	 			<result name="addpage">PhaseSequenceLab.jsp</result>
+	 			<result name="editpage">PhaseSequenceLab.jsp</result>
+	 			
+	 			<result name="jsonloadlist" type="json" >
+				         <param name="root">resultObj</param>
+				</result> 
+				<result name="jsonbusiness" type="json" >
+				         <param name="root">resultObj</param>
+				</result> 	
+				<result name="select" type="json" >
+				         <param name="root">resultObj</param>
+				</result> 	
+				<result name="objselect" type="json" >
+				         <param name="root">resultObj</param>
+				</result> 				
+					
+			 <result name="update" type="json" >
+				 </result>  
+				 
+				 <result name="delete" type="json" >
+				 </result>	
+				  <result name="insert" type="json" >
+				 </result>	
+				<result name="ok" type="json">
+					<param name="root">resultObj</param>
+				</result>
+				
+				      
+				<result name="success">xxxList.jsp</result>
+			</action>	
+			<action name="signalschemelab" class="com.smp.sysSet.action.SignalschemeLabAction">
+	 			<result name="addpage">SequenceSchemeLab.jsp</result>
+	 			<result name="editpage">SequenceSchemeLab.jsp</result>
+	 			
+	 			<result name="jsonloadlist" type="json" >
+				         <param name="root">resultObj</param>
+				</result> 
+				<result name="jsonbusiness" type="json" >
+				         <param name="root">resultObj</param>
+				</result> 		
+				<result name="select" type="json" >
+				         <param name="root">resultObj</param>
+				</result> 
+				<result name="objselect" type="json" >
+				         <param name="root">resultObj</param>
+				</result> 					
+					
+			 <result name="update" type="json" >
+				         <param name="root">resultObj</param>
+				 </result>  
+				 
+				 <result name="delete" type="json" >
+				         <param name="root">resultObj</param>
+				 </result>	
+				  <result name="insert" type="json" >
+				         <param name="root">resultObj</param>
+				 </result>	
+				<result name="ok" type="json">
+					<param name="root">resultObj</param>
+				</result>
+				      
+				<result name="success">xxxList.jsp</result>
+			</action>	
+			<action name="signaldayplanlab" class="com.smp.sysSet.action.SignaldayplanLabAction">
+	 			<result name="addpage">xxxEdit.jsp</result>
+	 			<result name="editpage">xxxEdit.jsp</result>
+	 			
+	 			<result name="jsonloadlist" type="json" >
+				         <param name="root">resultObj</param>
+				</result> 
+				<result name="jsonbusiness" type="json" >
+				         <param name="root">resultObj</param>
+				</result> 				
+				<result name="select" type="json" >
+				         <param name="root">resultObj</param>
+				</result> 
+					
+			 <result name="update" type="json" >
+				         <param name="root">resultObj</param>
+				 </result>  
+				 
+				 <result name="delete" type="json" >
+				         <param name="root">resultObj</param>
+				 </result>	
+				  <result name="insert" type="json" >
+				         <param name="root">resultObj</param>
+				 </result>	
+				      
+				<result name="success">xxxList.jsp</result>
+			</action>
+			
+			
+    </package>    
+</struts>
+

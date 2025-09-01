@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE struts PUBLIC
+        "-//Apache Software Foundation//DTD Struts Configuration 2.0//EN"
+        "http://struts.apache.org/dtds/struts-2.5.dtd">
+   <struts> 
+
+    <package name="publog" extends="noAuthDdefault">    
+			<action name="logList" class="com.smp.log.action.LogAction" >
+			 <result name="success" type="json">
+			         <param name="root">resultObj</param>
+			 </result> 	
+			</action>	
+			
+			<action name="DelLog" class="com.smp.log.action.LogAction" method="DelLog">
+			 <result name="success" type="json">
+			 <param name="root"></param>
+			 </result> 	
+			</action>
+    </package>
+    
+</struts>

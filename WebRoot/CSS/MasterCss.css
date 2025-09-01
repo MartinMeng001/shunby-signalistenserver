@@ -1,0 +1,187 @@
+.leftHeaer {
+	background: url(../Image/header/title_bg.jpg) repeat-x
+}
+
+.mainHeader {
+	background: url(../Image/header/title.jpg) no-repeat;
+	width: 1016px;
+	height: 91px
+}
+
+.mainright {
+	background: url(../Image/header/right2.jpg) no-repeat;
+	width: 125px;
+	height: 20px;
+	margin-top: 0px;
+	margin-right: 0px;
+	padding-right: 10px;
+	font: 14px '微软雅黑';
+	font-weight: bold;
+	color: #0a558c;
+}
+
+.navtitlebar {
+	background: url(../Image/header/menu_no.jpg) repeat-x;
+}
+
+.navtitlefont1 {
+	font-size: 14px;
+	font-family: 微软雅黑;
+}
+.navtitlefont2 {
+	font-size: 14px;
+	font-family: 微软雅黑;
+}
+.navtitlefont3 {
+	font-size: 14px;
+	font-family: 微软雅黑;
+}
+
+.searchbutton {
+	background: url(../Image/header/search.jpg) no-repeat;
+	width: 25px;
+	height: 23px;
+	border: 0;
+	cursor: pointer;
+}
+
+.area {
+	background: url(../Image/header/title_button.jpg) no-repeat;
+	font: 18px;
+	font-weight: bold;
+	color: #FFF;
+	width: 87px;
+	height: 23px;
+}
+
+.rightHeader {
+	background: url(../Image/header/title_bg.jpg) repeat-x
+}
+
+.botNavleft {
+	background: url(../Image/header/botNavleft.jpg) repeat-x
+}
+
+.botNav {
+	background: url(../Image/header/botNav.jpg) no-repeat;
+	width: 1016px;
+	height: 48px;
+}
+
+.botNavRight {
+	background: url(../Image/header/botNavRight.jpg) repeat-x
+}
+
+
+.middle {
+	background: url(../Image/header/back.jpg) no-repeat;
+	width: 1016px;
+	height: 511px;
+}
+
+.middle_left {
+	background: url(../Image/header/back_bg.jpg) repeat-x;
+}
+
+.middle_right {
+	background: url(../Image/header/back_bg.jpg) repeat-x;
+}
+
+.middle_bottom {
+	background: white;
+}
+
+.task2f {
+	background: url(../Image/footer/task3f.png) no-repeat;
+	width: 80px;
+	height: 30px;
+	text-align: center;
+	cursor:default;
+	float:left;
+	margin-right:8px;
+}
+.task3f {
+	background: url(../Image/footer/task3f.png) no-repeat;
+	width: 99px;
+	height: 30px;
+	text-align: center;
+	cursor:default;
+	float:left;
+	margin-right:8px;
+}
+.task4f {
+	background: url(../Image/footer/task4f.png) no-repeat;
+	width: 100px;
+	height: 30px;
+	text-align: center;
+	cursor:default;
+	float:left;
+	margin-right:8px;
+}
+.task5f {
+	background: url(../Image/footer/task5f.png) no-repeat;
+	width: 110px;
+	height: 30px;
+	text-align: center;
+	cursor:default;
+	float:left;
+	margin-right:8px;
+}
+.task6f {
+	background: url(../Image/footer/task6f.png) no-repeat;
+	width: 130px;
+	height: 30px;
+	text-align: center;
+	cursor:default;
+	float:left;
+	margin-right:8px;
+}
+.task7f {
+	background: url(../Image/footer/task8f.png) no-repeat;
+	width: 144px;
+	height: 30px;
+	text-align: center;
+	cursor:default;
+	float:left;
+	margin-right:8px;
+}
+.task8f {
+	background: url(../Image/footer/task8f.png) no-repeat;
+	width: 150px;
+	height: 30px;
+	text-align: center;
+	cursor:default;
+	float:left;
+	margin-right:8px;
+}
+.task9f {
+	background: url(../Image/footer/task9f.png) no-repeat;
+	width: 175px;
+	height: 30px;
+	text-align: center;
+	cursor:default;
+	float:left;
+	margin-right:8px;
+}
+
+.task2f a,.task3f a,.task4f a,.task5f a,.task6f a,.task7f a ,.task8f a ,.task9f a {
+	font-size: 12px;
+	line-height: 30px;
+	text-decoration: none;
+	color: #000000;
+}
+
+.taskimg {
+	float: right;
+	margin-top:4px;	
+	margin-left:0px;
+	cursor:pointer;
+}
+
+.homefont {
+	font-size: 14px;
+	font-family: 微软雅黑;
+	color: #0b65a4;
+	font-weight: bold;
+	
+}

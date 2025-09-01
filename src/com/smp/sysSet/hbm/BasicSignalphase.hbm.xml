@@ -1,0 +1,82 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://www.hibernate.org/dtd/hibernate-mapping-3.0.dtd" >
+    
+<hibernate-mapping>
+<!-- 
+    Created by the Middlegen Hibernate plugin 2.1
+
+    http://boss.bekk.no/boss/middlegen/
+    http://www.hibernate.org/
+-->
+
+<class 
+    name="com.smp.sysSet.domain.BasicSignalphase" 
+    table="BASIC_SIGNALPHASE"
+>
+
+    <id
+        name="id"
+        type="java.lang.Long"
+        column="ID"
+    >
+        <generator class="sequence">
+            <param name="sequence">Basic_SIGNALPHASE_SEQ</param>
+        </generator>
+    </id>
+
+    <property
+        name="sigid"
+        type="int"
+        column="SIGID"
+        not-null="true"
+        length="6"
+    />
+    <property
+        name="phaseno"
+        type="int"
+        column="PHASENO"
+        not-null="true"
+        length="3"
+    />
+    <property
+        name="phasename"
+        type="java.lang.String"
+        column="PHASENAME"
+        not-null="true"
+        length="60"
+    />
+    <property
+        name="lanenolst"
+        type="java.lang.String"
+        column="LANENOLST"
+        not-null="true"
+        length="60"
+    />
+    <property
+        name="peddirlst"
+        type="java.lang.String"
+        column="PEDDIRLST"
+        not-null="true"
+        length="20"
+    />
+    <property
+        name="channelno"
+        type="java.lang.Integer"
+        column="CHANNELNO"
+        length="2"
+    />
+    <property
+        name="used"
+        type="int"
+        column="USED"
+        not-null="true"
+        length="1"
+    />
+
+    <!-- Associations -->
+  
+
+</class>
+</hibernate-mapping>

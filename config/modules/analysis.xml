@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE struts PUBLIC
+        "-//Apache Software Foundation//DTD Struts Configuration 2.0//EN"
+        "http://struts.apache.org/dtds/struts-2.5.dtd">
+   <struts> 
+
+      <package name="analysis" extends="default" >     
+       	  		
+			<action name="analysisperiod" class="com.smp.sysSet.action.AnalysisPeriodAction" >
+				 <result name="listpage">TimeFlowList.jsp</result>				 
+				 <result name="addpage">xxxx.jsp</result>		
+				 <result name="analysisperiod" type="json" >
+				         <param name="root">resultObj</param>
+				 </result> 		
+				 <result name="analysisobject" type="json" >
+				         <param name="root">resultObj</param>
+				 </result> 		
+				 			 		 	
+			</action>
+			<action name="analysis" class="com.smp.sysSet.action.AnalysisAction" >
+				 <result name="listpage">TrafficFlowList.jsp</result>				 
+				 <result name="addpage">xxxx.jsp</result>		
+				 <result name="analysis" type="json" >
+				         <param name="root">resultObj</param>
+				 </result> 					 		 	
+			</action>
+			
+			<action name="flowperiod" class="com.smp.sysSet.action.FlowperiodAction" >
+				 <result name="listpage">xxxxList.jsp</result>
+				 <result name="jsonloadlist" type="json" >
+				         <param name="root">resultObj</param>
+				 </result> 					 		 	
+			</action>
+			
+			<action name="detectiondata" class="com.smp.sysSet.action.DetectionDataAction" >
+				 <result name="listpage">xxxxList.jsp</result>
+				 <result name="jsonloadlist" type="json" >
+				         <param name="root">resultObj</param>
+				 </result> 					 		 	
+			</action>
+						
+    </package>  
+    
+</struts>

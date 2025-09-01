@@ -1,0 +1,57 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://www.hibernate.org/dtd/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+
+<class 
+    name="com.smp.sysSet.domain.TrajectoryMain" 
+    table="TRAJECTORY_MAIN"
+>
+    <id
+        name="trajectoryId"
+        type="java.lang.Long"
+        column="TRAJECTORY_ID"
+    >
+        <generator class="sequence">
+            <param name="sequence">SEQ_TRAJECTORY_MAIN</param>
+        </generator>
+    </id>
+
+    <property
+        name="startCrossId"
+        type="string"
+        column="START_CROSS_ID"
+        not-null="true"
+        length="50"
+    />
+    <property
+        name="endCrossId"
+        type="string"
+        column="END_CROSS_ID"
+        not-null="true"
+        length="50"
+    />
+    <property
+        name="updateTime"
+        type="java.util.Date"
+        column="UPDATE_TIME"
+        not-null="true"
+    />
+    <property
+        name="version"
+        type="int"
+        column="VERSION"
+        not-null="true"
+        length="10"
+    />
+    <property
+        name="status"
+        type="int"
+        column="STATUS"
+        not-null="true"
+        length="2"
+    />
+</class>
+</hibernate-mapping>

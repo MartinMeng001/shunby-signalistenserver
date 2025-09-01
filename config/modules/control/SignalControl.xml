@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE struts PUBLIC
+        "-//Apache Software Foundation//DTD Struts Configuration 2.0//EN"
+        "http://struts.apache.org/dtds/struts-2.5.dtd">
+   <struts> 
+    <package name="SignalControl" extends="default" >     
+       	  		
+			<action name="signalcontrol" class="com.smp.sysSet.action.SignalControlAction" >
+				<result name="listpage">xxxx.jsp</result>				 
+				<result name="callphasetable" >../../Control/SignalControl/Signalphase.jsp</result>
+				<result name="callscheme" >../../Control/SignalControl/PhaseSequenceScheme.jsp</result>
+				<result name="calldayplan" >../../Control/SignalControl/DailaySchedulingScheme.jsp</result>				
+				<result name="callspecialplan" >../../Control/SignalControl/SepcialSchedulingScheme.jsp</result>
+				<result name="callsend" ></result>	
+				
+				 		 	
+			</action>
+						
+    </package>    
+</struts>

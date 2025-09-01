@@ -1,0 +1,1073 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"  
+xmlns:util="http://www.springframework.org/schema/util" 
+xmlns:p="http://www.springframework.org/schema/p"  
+xmlns:context="http://www.springframework.org/schema/context" 
+xmlns:tx="http://www.springframework.org/schema/tx" 
+xmlns:aop="http://www.springframework.org/schema/aop" 
+xsi:schemaLocation="http://www.springframework.org/schema/beans 
+           http://www.springframework.org/schema/beans/spring-beans-3.0.xsd 
+           http://www.springframework.org/schema/aop  
+           http://www.springframework.org/schema/aop/spring-aop-3.0.xsd 
+           http://www.springframework.org/schema/util  
+		   http://www.springframework.org/schema/util/spring-util-3.0.xsd  
+		   http://www.springframework.org/schema/tx  
+		   http://www.springframework.org/schema/tx/spring-tx-3.0.xsd  
+           http://www.springframework.org/schema/context 
+           http://www.springframework.org/schema/context/spring-context-3.0.xsd">
+
+  
+   <!--  配置数据源 -->
+<!-- 	<bean id="dataSource"
+		class="org.apache.commons.dbcp.BasicDataSource"
+		destroy-method="close">
+		<property name="driverClassName">
+			<value>oracle.jdbc.driver.OracleDriver</value>
+		</property>
+		<property name="url">
+			<value>jdbc:oracle:thin:@//127.0.0.1:1521/orcl</value>		
+		</property>
+		<property name="username">
+			<value>smp</value>
+		</property>
+		<property name="password">
+			<value>123456</value>
+		</property>
+	    添加以下属性
+	    <property name="removeAbandoned" value="true"/>
+	    <property name="removeAbandonedTimeout" value="300"/>
+	    <property name="logAbandoned" value="true"/> 
+
+	</bean> -->
+	
+	<bean id="dataSource" class="org.apache.commons.dbcp.BasicDataSource" destroy-method="close">
+	    <property name="driverClassName" value="oracle.jdbc.driver.OracleDriver" />
+	    <property name="url" value="jdbc:oracle:thin:@//127.0.0.1:1521/orcl" />
+	    <property name="username" value="smp" />
+	    <property name="password" value="123456" />
+	    
+	    <!-- 废弃连接设置 -->
+	    <property name="removeAbandoned" value="true" />
+	    <property name="removeAbandonedTimeout" value="300" />
+	    <property name="logAbandoned" value="true" />
+	    
+	    <!-- 添加这些连接验证设置 -->
+	    <property name="testOnBorrow" value="true" />
+	    <property name="testWhileIdle" value="true" />
+	    <property name="validationQuery" value="SELECT 1 FROM DUAL" />
+	    <property name="timeBetweenEvictionRunsMillis" value="30000" />
+	    <property name="minEvictableIdleTimeMillis" value="60000" />
+	    
+	    <!-- 可选：设置初始大小和最大大小 -->
+	    <property name="initialSize" value="5" />
+	    <property name="maxActive" value="20" />
+	    <property name="maxIdle" value="10" />
+	    <property name="minIdle" value="5" />
+	</bean>
+   <!--工作的bean -->
+	<bean id="myJob" class="job.QuartzJob" />
+   <!-- job的配置开始--> 
+	<bean id="myJobDetail"
+		class="org.springframework.scheduling.quartz.MethodInvokingJobDetailFactoryBean">
+		<property name="targetObject">
+			<ref bean="myJob" />
+		</property>
+		<property name="targetMethod">
+			<value>work</value>
+		</property>
+	</bean>
+	
+<!-- 	<bean id="myWorkSetTimeJobDetail"
+		class="org.springframework.scheduling.quartz.MethodInvokingJobDetailFactoryBean">
+		<property name="targetObject">
+			<ref bean="myJob" />
+		</property>
+		<property name="targetMethod">
+			<value>WorkSetTime</value>
+		</property>
+	</bean> -->
+	
+	<!--job的配置结束 --> 
+	<!-- 调度的配置开始 --> 
+	<bean id="crontestJobTrigger" class="org.springframework.scheduling.quartz.CronTriggerBean">
+		<property name="jobDetail">
+			<ref bean="myJobDetail" />
+		</property>
+		<property name="cronExpression">
+			<value>30/10 * * * * ?</value>
+		</property>
+	</bean>
+	
+	
+<!-- 	<bean id="crontestWorkSetTimeJobTrigger" class="org.springframework.scheduling.quartz.CronTriggerBean"> -->
+<!-- 		<property name="jobDetail"> -->
+<!-- 			<ref bean="myWorkSetTimeJobDetail" /> -->
+<!-- 		</property> -->
+<!-- 		<property name="cronExpression"> -->
+<!--             <value>0 0/20 0,1,2,3,4 * * ? </value>  -->
+		    
+	    
+<!-- 		     <value>0 0 0 * * ?</value> -->
+<!-- 		    <value>30/10 * * * * ?</value> -->
+	 
+<!-- 		</property> -->
+<!-- 	</bean> -->
+	<!--  调度的配置结束-->  
+	
+	<!--协调区域设置 的bean -->
+	<bean id="RegionalCoordinationJob" class="job.RegionalCoordinationJob" />
+   <!-- 协调区域 job的配置开始--> 
+	<bean id="RegionalCoordinationJobDetail"
+		class="org.springframework.scheduling.quartz.MethodInvokingJobDetailFactoryBean">
+		<property name="targetObject">
+			<ref bean="RegionalCoordinationJob" />
+		</property>
+		<property name="targetMethod">
+			<value>work</value>
+		</property>
+		<property name="concurrent" value="false" /><!-- 单线程 -->
+	</bean>
+	<!--job的配置结束 --> 
+	<!-- 协调区域   调度的配置开始 --> 
+	<bean id="RegionalCoordinationJobTrigger" class="org.springframework.scheduling.quartz.CronTriggerBean">
+		<property name="jobDetail">
+			<ref bean="RegionalCoordinationJobDetail" />
+		</property>
+		<property name="cronExpression">
+			<value>30/300 * * * * ?</value>
+		</property>
+	</bean>
+	<!--  调度的配置结束--> 
+
+	<!--  启动触发器的配置开始 --> 
+	<bean name="startQuertz" lazy-init="false" autowire="no"
+		class="com.smp.common.QuartzSchedulerManager">
+		<!-- 添加以下属性 -->
+	    <property name="waitForJobsToCompleteOnShutdown" value="true"/>
+		<property name="triggers">
+			<list>
+				<ref bean="crontestJobTrigger" />
+				<!-- <ref bean="crontestWorkSetTimeJobTrigger" /> -->
+				<ref bean="RegionalCoordinationJobTrigger" />
+			</list>
+		</property>
+	</bean>
+	 <!-- 启动触发器的配置结束 -->	
+	<!-- 配置 sessionFacy-->
+	<bean id="sessionFactory"
+		class="org.springframework.orm.hibernate3.LocalSessionFactoryBean">
+		<property name="dataSource">
+			<ref bean="dataSource" />
+		</property>
+		<property name="mappingResources">
+			<list>
+			    <value>com/smp/sysSet/hbm/BasChannelization.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/BasCross.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/BasCrossmap.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/BasHoliday.hbm.xml</value>
+			    
+			    <value>com/smp/sysSet/hbm/BasHolidayitem.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/BasMapgeograph.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/BasRegion.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/BasRegionandcross.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/BasRoad.hbm.xml</value>
+			    
+			    <value>com/smp/sysSet/hbm/BasRoadcrossroute.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/BasRoute.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/BasRoutegeograph.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/BasRoutemap.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/BasSpecial.hbm.xml</value>
+			    
+			    <value>com/smp/sysSet/hbm/BasSpecialcross.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/BasSpecialitem.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/BasSpecialitemcontrol.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/BasSpecialperiod.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/BasTrafficjams.hbm.xml</value>
+			    
+			    <value>com/smp/sysSet/hbm/Coordinationarea.hbm.xml</value> 
+
+			    <value>com/smp/sysSet/hbm/Coordinationcorss.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/Coordinationline.hbm.xml</value>
+			    
+			    
+			    <value>com/smp/sysSet/hbm/Coordinationlinesim.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/Coordinationperiod.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/Coordinationperiodcontrol.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/Coorregion.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/Coorregionperiod.hbm.xml</value>
+			    
+			    <value>com/smp/sysSet/hbm/Coorregionperiodcontrol.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/Coorregionsim.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/Detectiondata.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/Eventtype.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/Handcontrol.hbm.xml</value>
+			    
+			    <value>com/smp/sysSet/hbm/Period.hbm.xml</value> 
+			    
+			    <value>com/smp/userGroup/hbm/PubActor.hbm.xml</value> 
+			    <value>com/smp/userGroup/hbm/PubActorandarea.hbm.xml</value> 
+			    <value>com/smp/userGroup/hbm/PubActorandmodule.hbm.xml</value> 
+			    <value>com/smp/log/hbm/PubLog.hbm.xml</value>
+			    
+			    
+			    <value>com/smp/register/hbm/Register.hbm.xml</value> 
+			    <value>com/smp/userGroup/hbm/PubUser.hbm.xml</value> 
+			    <value>com/smp/userGroup/hbm/PubUserandactor.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/Recommendhistory.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/Recommendrec.hbm.xml</value>
+			    
+			    
+			    <value>com/smp/sysSet/hbm/Recommendsig.hbm.xml</value> 
+
+			    <value>com/smp/sysSet/hbm/Signal.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/Signalcontrolseq.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/Signaldayplan.hbm.xml</value>
+			    
+			    
+			    <value>com/smp/sysSet/hbm/Signaldayplanitem.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/Signaldayplanlab.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/Signaldayplanperiod.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/Signaldayschedule.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/Signaldayschedulelab.hbm.xml</value> 
+			    
+			    
+			    <value>com/smp/sysSet/hbm/Signaldetector.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/Signalevent.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/Signalexoutput.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/Signalexoutputtime.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/Signallights.hbm.xml</value> 
+			    
+			    
+			    <value>com/smp/sysSet/hbm/Signallightsrule.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/Signalperiodschedule.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/Signalphase.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/Signalphaselab.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/Signalscheme.hbm.xml</value> 
+			   
+			    <value>com/smp/sysSet/hbm/Signalschemelab.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/Signalstage.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/Signalstagetable.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/Signalstagetableitem.hbm.xml</value> 
+			    <value>com/smp/sysSet/hbm/Signalvideo.hbm.xml</value> 
+			   
+			    <value>com/smp/sysSet/hbm/Signalvmscontent.hbm.xml</value>
+			    <value>com/smp/sysSet/hbm/Specialline.hbm.xml</value>
+			    <value>com/smp/sysSet/hbm/Specialservicecontrol.hbm.xml</value>
+				<value>com/smp/sysSet/hbm/Specialservicecross.hbm.xml</value>				
+				<value>com/smp/sysSet/hbm/Stagetable.hbm.xml</value>
+				
+				<value>com/smp/sysSet/hbm/Stagetableitem.hbm.xml</value>
+				<value>com/smp/sysSet/hbm/Stagetablelab.hbm.xml</value>
+				<value>com/smp/userGroup/hbm/SysModule.hbm.xml</value>
+				<value>com/smp/userGroup/hbm/SysModuleevent.hbm.xml</value>
+				<value>com/smp/sysSet/hbm/Trouble.hbm.xml</value>
+				<value>com/smp/sysSet/hbm/AlphaRemoteGuardParams.hbm.xml</value>
+				<value>com/smp/sysSet/hbm/AlphaRemoteGuardEvent.hbm.xml</value>
+				<value>com/smp/sysSet/hbm/AdGreenlosingChanneltable.hbm.xml</value>
+				<value>com/smp/sysSet/hbm/AdGreenlosingPhasetable.hbm.xml</value>
+				<value>com/smp/sysSet/hbm/AlphaAlarmPhoneNumber.hbm.xml</value>
+				<value>com/smp/sysSet/hbm/AlphaGuardLines.hbm.xml</value>
+				<value>com/smp/sysSet/hbm/AlphaGuardLinesLog.hbm.xml</value>
+				<value>com/smp/sysSet/hbm/AlphaGuardLineCrosses.hbm.xml</value>				
+				<value>com/smp/sysSet/hbm/HkradarvideoDevicetable.hbm.xml</value>
+				<value>com/smp/sysSet/hbm/BaiduyunmapCrosstable.hbm.xml</value>
+				<value>com/smp/sysSet/hbm/Guarddevicestable.hbm.xml</value>
+				<value>com/smp/sysSet/hbm/A2GreenlosingChanbasic.hbm.xml</value>
+				<value>com/smp/sysSet/hbm/A2GreenlosingChanextend.hbm.xml</value>
+				<value>com/smp/sysSet/hbm/A1Ntciptable.hbm.xml</value>
+				<value>com/smp/sysSet/hbm/A1NtciptableTemp.hbm.xml</value>
+				<value>com/smp/sysSet/hbm/BasicCrosslane.hbm.xml</value>
+				<value>com/smp/sysSet/hbm/BasicSignalphase.hbm.xml</value>
+				<value>com/smp/sysSet/hbm/BasicGuardDef.hbm.xml</value>
+				<value>com/smp/sysSet/hbm/TrajectoryMain.hbm.xml</value>
+				<value>com/smp/sysSet/hbm/TrajectoryPoint.hbm.xml</value>
+				<value>com/smp/sysSet/hbm/AlarmTypes.hbm.xml</value>
+			</list>
+		</property>
+		<property name="hibernateProperties">
+			<props>
+				<prop key="hibernate.dialect">
+					org.hibernate.dialect.Oracle10gDialect
+				</prop>
+				<prop key="hibernate.show_sql">false</prop>
+				<prop key="hibernate.connection.autocommit">true</prop> 
+			</props>
+		</property>
+	</bean>
+	<!-- 配置事务 -->
+	<bean id="transactionManager"
+		class="org.springframework.orm.hibernate3.HibernateTransactionManager">
+	    <property name="sessionFactory">
+	      <ref local="sessionFactory"/>
+	    </property>
+	</bean>
+	<!-- 定义DAO代理 -->
+	<bean id="transactionBase"
+	class="org.springframework.transaction.interceptor.TransactionProxyFactoryBean"
+	lazy-init="true" abstract="true">
+	<!-- 配置事务管理器 -->
+	<property name="transactionManager">
+		<ref bean="transactionManager" />
+	</property>
+	<!-- 配置事务属性 -->
+	<property name="transactionAttributes">
+		<props>
+			<prop key="delete*">PROPAGATION_REQUIRED</prop>
+			<prop key="add*">PROPAGATION_REQUIRED</prop>
+			<prop key="insert*">PROPAGATION_REQUIRED</prop>
+			<prop key="update*">PROPAGATION_REQUIRED</prop>
+			<prop key="save*">PROPAGATION_REQUIRED</prop>
+			<prop key="find*">PROPAGATION_REQUIRED,readOnly</prop>
+		</props>
+	</property>
+  </bean> 
+  <!-- 定义BaseDAO -->
+  <bean id="baseDAO"  abstract="true">
+		<property name="sessionFactory">
+			<ref local="sessionFactory"/>
+		</property>
+	</bean>
+  <!-- 定义每一个DAO及相应事务声明 -->
+     <!-- 定义公共DAL及相应事务声明 -->
+    <bean id="CommonDAO" class="com.smp.sysSet.dalImpl.CommonDAO" parent="baseDAO" />
+    <bean id="CommonDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="CommonDAO" />
+	   </property>
+    </bean> 
+
+	<bean id="AlarmTypesDao" class="com.smp.sysSet.dalImpl.AlarmTypesDao" parent="baseDAO" />
+	<bean id="AlarmTypesDaoProxy" parent="transactionBase">
+	    <property name="target">
+	        <ref local="AlarmTypesDao" />
+	    </property>
+	</bean>
+
+    <bean id="GuardDevicesTableDAO" class="com.smp.sysSet.dalImpl.GuardDevicesTableDAO" parent="baseDAO" />
+	<bean id="GuardDevicesTableDAOProxy" parent="transactionBase">
+  	<property name="target">
+  		<ref local="GuardDevicesTableDAO" />
+  	</property>
+    </bean> 
+
+	<!-- TrajectoryMain 相关配置 -->
+	<bean id="TrajectoryMainDAO" class="com.smp.sysSet.dalImpl.TrajectoryMainDAO" parent="baseDAO" />
+	<bean id="TrajectoryMainDAOProxy" parent="transactionBase">
+	    <property name="target">
+	        <ref local="TrajectoryMainDAO" />
+	    </property>
+	</bean>
+	
+	<!-- TrajectoryPoint 相关配置 -->
+	<bean id="TrajectoryPointDAO" class="com.smp.sysSet.dalImpl.TrajectoryPointDAO" parent="baseDAO" />
+	<bean id="TrajectoryPointDAOProxy" parent="transactionBase">
+	    <property name="target">
+	        <ref local="TrajectoryPointDAO" />
+	    </property>
+	</bean>
+
+    <bean id="BasicGuardDefDAO" class="com.smp.sysSet.dalImpl.BasicGuardDefDAO" parent="baseDAO" />
+	<bean id="BasicGuardDefProxy" parent="transactionBase">
+  	<property name="target">
+  		<ref local="BasicGuardDefDAO" />
+  	</property>
+  </bean> 
+  
+    <bean id="BasicCrossLaneDAO" class="com.smp.sysSet.dalImpl.BasicCrossLaneDAO" parent="baseDAO" />
+	<bean id="BasicCrossLaneDAOProxy" parent="transactionBase">
+  	<property name="target">
+  		<ref local="BasicCrossLaneDAO" />
+  	</property>
+  </bean>  
+  
+    <bean id="BasicSignalphaseDAO" class="com.smp.sysSet.dalImpl.BasicSignalphaseDAO" parent="baseDAO" />
+		<bean id="BasicSignalphaseDAOProxy" parent="transactionBase">
+	 	<property name="target">
+	 		<ref local="BasicSignalphaseDAO" />
+	 	</property>
+ 	</bean>
+  
+    <bean id="A1NtciptableDAO" class="com.smp.sysSet.dalImpl.A1NtciptableDAO" parent="baseDAO" />
+	<bean id="A1NtciptableDAOProxy" parent="transactionBase">
+  	<property name="target">
+  		<ref local="A1NtciptableDAO" />
+  	</property>
+  </bean> 
+  
+    <bean id="A1NtciptableTempDAO" class="com.smp.sysSet.dalImpl.A1NtciptableTempDAO" parent="baseDAO" />
+	<bean id="A1NtciptableTempDAOProxy" parent="transactionBase">
+  	<property name="target">
+  		<ref local="A1NtciptableTempDAO" />
+  	</property>
+  </bean>   
+  
+    <bean id="AlphaGuardLineCrossesDAO" class="com.smp.sysSet.dalImpl.AlphaGuardLineCrossesDAO" parent="baseDAO" />
+	<bean id="AlphaGuardLineCrossesDAOProxy" parent="transactionBase">
+  	<property name="target">
+  		<ref local="AlphaGuardLineCrossesDAO" />
+  	</property>
+  </bean>  
+  <bean id="AlphaGuardLinesDAO" class="com.smp.sysSet.dalImpl.AlphaGuardLinesDAO" parent="baseDAO" />
+  <bean id="AlphaGuardLinesDAOProxy" parent="transactionBase">
+  	<property name="target">
+  		<ref local="AlphaGuardLinesDAO" />
+  	</property>
+  </bean>  
+  <bean id="AlphaGuardLinesLogDAO" class="com.smp.sysSet.dalImpl.AlphaGuardLinesLogDAO" parent="baseDAO" />
+  <bean id="AlphaGuardLinesLogDAOProxy" parent="transactionBase">
+  	<property name="target">
+  		<ref local="AlphaGuardLinesLogDAO" />
+  	</property>
+  </bean> 
+  
+  <bean id="BaiduYunMapCrossTableDAO" class="com.smp.sysSet.dalImpl.BaiduYunMapCrossTableDAO" parent="baseDAO" />
+  <bean id="BaiduYunMapCrossTableDAOProxy" parent="transactionBase">
+  	<property name="target">
+  		<ref local="BaiduYunMapCrossTableDAO" />
+  	</property>
+  </bean>      
+    
+  <bean id="HkradarvideoDevicetableDAO" class="com.smp.sysSet.dalImpl.HkradarvideoDevicetableDAO" parent="baseDAO" />
+  <bean id="HkradarvideoDevicetableDAOProxy" parent="transactionBase">
+  	<property name="target">
+  		<ref local="HkradarvideoDevicetableDAO" />
+  	</property>
+  </bean>    
+  <bean id="AlphaAlarmPhoneNumberDAO" class="com.smp.sysSet.dalImpl.AlphaAlarmPhoneNumberDAO" parent="baseDAO" />
+  <bean id="AlphaAlarmPhoneNumberDAOProxy" parent="transactionBase">
+  	<property name="target">
+  		<ref local="AlphaAlarmPhoneNumberDAO" />
+  	</property>
+  </bean>
+  <bean id="AlphaRemoteGuardParamsDAO" class="com.smp.sysSet.dalImpl.AlphaRemoteGuardParamsDAO" parent="baseDAO" />
+  <bean id="AlphaRemoteGuardParamsDAOProxy" parent="transactionBase">
+  	<property name="target">
+  		<ref local="AlphaRemoteGuardParamsDAO" />
+  	</property>
+  </bean>
+  <bean id="AlphaRemoteGuardEventDAO" class="com.smp.sysSet.dalImpl.AlphaRemoteGuardEventDAO" parent="baseDAO" />
+  <bean id="AlphaRemoteGuardEventDAOProxy" parent="transactionBase">
+  	<property name="target">
+  		<ref local="AlphaRemoteGuardEventDAO" />
+  	</property>
+  </bean>   
+  <bean id="AdGreenlosingChanneltableDAO" class="com.smp.sysSet.dalImpl.AdGreenlosingChanneltableDAO" parent="baseDAO" />
+  <bean id="AdGreenlosingChanneltableDAOProxy" parent="transactionBase">
+  	<property name="target">
+  		<ref local="AdGreenlosingChanneltableDAO" />
+  	</property>
+  </bean>
+  <bean id="A2GreenlosingChanbasicDAO" class="com.smp.sysSet.dalImpl.A2GreenlosingChanbasicDAO" parent="baseDAO" />
+  <bean id="A2GreenlosingChanbasicDAOProxy" parent="transactionBase">
+  	<property name="target">
+  		<ref local="A2GreenlosingChanbasicDAO" />
+  	</property>
+  </bean>  
+  <bean id="A2GreenlosingChanextendDAO" class="com.smp.sysSet.dalImpl.A2GreenlosingChanextendDAO" parent="baseDAO" />
+  <bean id="A2GreenlosingChanextendDAOProxy" parent="transactionBase">
+  	<property name="target">
+  		<ref local="A2GreenlosingChanextendDAO" />
+  	</property>
+  </bean>    
+  <bean id="AdGreenlosingPhasetableDAO" class="com.smp.sysSet.dalImpl.AdGreenlosingPhasetableDAO" parent="baseDAO" />
+  <bean id="AdGreenlosingPhasetableDAOProxy" parent="transactionBase">
+  	<property name="target">
+  		<ref local="AdGreenlosingPhasetableDAO" />
+  	</property>
+  </bean>
+    <!-- 定义路口DAO及相应事务声明 -->
+	<bean id="BasCrossDAO" class="com.smp.sysSet.dalImpl.BasCrossDAO" parent="baseDAO" />
+    <bean id="BasCrossDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="BasCrossDAO" />
+	   </property>
+    </bean> 
+     <!-- 定义路段DAO及相应事务声明 -->
+	<bean id="BasRouteDAO" class="com.smp.sysSet.dalImpl.BasRouteDAO" parent="baseDAO" />
+    <bean id="BasRouteDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="BasRouteDAO" />
+	   </property>
+    </bean> 
+     <!-- 定义专属图DAO及相应事务声明 -->
+	<bean id="BasMapgeographDAO" class="com.smp.sysSet.dalImpl.BasMapgeographDAO" parent="baseDAO" />
+    <bean id="BasMapgeographDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="BasMapgeographDAO" />
+	   </property>
+    </bean> 
+       <!-- 定义渠化DAO及相应事务声明 -->
+	<bean id="BasChannelizationDAO" class="com.smp.sysSet.dalImpl.BasChannelizationDAO" parent="baseDAO" />
+    <bean id="BasChannelizationDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="BasChannelizationDAO" />
+	   </property>
+    </bean> 
+      <!-- 定义信号机DAO及相应事务声明 -->
+	<bean id="SignalDAO" class="com.smp.sysSet.dalImpl.SignalDAO" parent="baseDAO" />
+    <bean id="SignalDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="SignalDAO" />
+	   </property>
+    </bean> 
+      <!-- 定义专属图DAO及相应事务声明 -->
+	<bean id="SignalcontrolseqDAO" class="com.smp.sysSet.dalImpl.SignalcontrolseqDAO" parent="baseDAO" />
+    <bean id="SignalcontrolseqDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="SignalcontrolseqDAO" />
+	   </property>
+    </bean> 
+    <bean id="BasCrossmapDAO" class="com.smp.sysSet.dalImpl.BasCrossmapDAO" parent="baseDAO" />
+    <bean id="BasCrossmapDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="BasCrossmapDAO" />
+	   </property>
+    </bean> 
+       
+  <bean id="BasHolidayDAO" class="com.smp.sysSet.dalImpl.BasHolidayDAO" parent="baseDAO" />
+    <bean id="BasHolidayDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="BasHolidayDAO" />
+	   </property>
+    </bean> 
+    
+  <bean id="BasHolidayitemDAO" class="com.smp.sysSet.dalImpl.BasHolidayitemDAO" parent="baseDAO" />
+    <bean id="BasHolidayitemDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="BasHolidayitemDAO" />
+	   </property>
+    </bean>   
+      
+  <bean id="BasRegionandcrossDAO" class="com.smp.sysSet.dalImpl.BasRegionandcrossDAO" parent="baseDAO" />
+    <bean id="BasRegionandcrossDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="BasRegionandcrossDAO" />
+	   </property>
+    </bean>     
+    
+  <bean id="BasRegionDAO" class="com.smp.sysSet.dalImpl.BasRegionDAO" parent="baseDAO" />
+    <bean id="BasRegionDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="BasRegionDAO" />
+	   </property>
+    </bean>   
+    
+  <bean id="BasRoadcrossrouteDAO" class="com.smp.sysSet.dalImpl.BasRoadcrossrouteDAO" parent="baseDAO" />
+    <bean id="BasRoadcrossrouteDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="BasRoadcrossrouteDAO" />
+	   </property>
+    </bean>       
+    
+  <bean id="BasRoadDAO" class="com.smp.sysSet.dalImpl.BasRoadDAO" parent="baseDAO" />
+    <bean id="BasRoadDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="BasRoadDAO" />
+	   </property>
+    </bean>  
+    
+    
+    
+  <bean id="BasRoutegeographDAO" class="com.smp.sysSet.dalImpl.BasRoutegeographDAO" parent="baseDAO" />
+    <bean id="BasRoutegeographDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="BasRoutegeographDAO" />
+	   </property>
+    </bean>           
+    
+  <bean id="BasRoutemapDAO" class="com.smp.sysSet.dalImpl.BasRoutemapDAO" parent="baseDAO" />
+    <bean id="BasRoutemapDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="BasRoutemapDAO" />
+	   </property>
+    </bean>           
+    
+  <bean id="BasSpecialcrossDAO" class="com.smp.sysSet.dalImpl.BasSpecialcrossDAO" parent="baseDAO" />
+    <bean id="BasSpecialcrossDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="BasSpecialcrossDAO" />
+	   </property>
+    </bean>              
+    
+  <bean id="BasSpecialDAO" class="com.smp.sysSet.dalImpl.BasSpecialDAO" parent="baseDAO" />
+    <bean id="BasSpecialDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="BasSpecialDAO" />
+	   </property>
+    </bean>     
+    
+    
+  <bean id="BasSpecialitemcontrolDAO" class="com.smp.sysSet.dalImpl.BasSpecialitemcontrolDAO" parent="baseDAO" />
+    <bean id="BasSpecialitemcontrolDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="BasSpecialitemcontrolDAO" />
+	   </property>
+    </bean>       
+    
+  <bean id="BasSpecialitemDAO" class="com.smp.sysSet.dalImpl.BasSpecialitemDAO" parent="baseDAO" />
+    <bean id="BasSpecialitemDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="BasSpecialitemDAO" />
+	   </property>
+    </bean>     
+    
+  <bean id="BasSpecialperiodDAO" class="com.smp.sysSet.dalImpl.BasSpecialperiodDAO" parent="baseDAO" />
+    <bean id="BasSpecialperiodDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="BasSpecialperiodDAO" />
+	   </property>
+    </bean>     
+    
+  <bean id="BasTrafficjamsDAO" class="com.smp.sysSet.dalImpl.BasTrafficjamsDAO" parent="baseDAO" />
+    <bean id="BasTrafficjamsDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="BasTrafficjamsDAO" />
+	   </property>
+    </bean>       
+  <bean id="CoordinationareaDAO" class="com.smp.sysSet.dalImpl.CoordinationareaDAO" parent="baseDAO" />
+    <bean id="CoordinationareaDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="CoordinationareaDAO" />
+	   </property>
+    </bean>     
+    
+  <bean id="CoordinationarterialcrossDAO" class="com.smp.sysSet.dalImpl.CoordinationarterialcrossDAO" parent="baseDAO" />
+    <bean id="CoordinationarterialcrossDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="CoordinationarterialcrossDAO" />
+	   </property>
+    </bean>     
+    
+  <bean id="CoordinationarterialroadDAO" class="com.smp.sysSet.dalImpl.CoordinationarterialroadDAO" parent="baseDAO" />
+    <bean id="CoordinationarterialroadDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="CoordinationarterialroadDAO" />
+	   </property>
+    </bean>     
+    
+  <bean id="CoordinationcorssDAO" class="com.smp.sysSet.dalImpl.CoordinationcorssDAO" parent="baseDAO" />
+    <bean id="CoordinationcorssDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="CoordinationcorssDAO" />
+	   </property>
+    </bean>     
+    
+  <bean id="CoordinationlineDAO" class="com.smp.sysSet.dalImpl.CoordinationlineDAO" parent="baseDAO" />
+    <bean id="CoordinationlineDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="CoordinationlineDAO" />
+	   </property>
+    </bean>     
+    
+ <bean id="CoordinationlinesimDAO" class="com.smp.sysSet.dalImpl.CoordinationlinesimDAO" parent="baseDAO" />
+    <bean id="CoordinationlinesimDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="CoordinationlinesimDAO" />
+	   </property>
+    </bean>   
+    
+ <bean id="CoordinationperiodcontrolDAO" class="com.smp.sysSet.dalImpl.CoordinationperiodcontrolDAO" parent="baseDAO" />
+    <bean id="CoordinationperiodcontrolDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="CoordinationperiodcontrolDAO" />
+	   </property>
+    </bean>  
+    
+ <bean id="CoordinationperiodDAO" class="com.smp.sysSet.dalImpl.CoordinationperiodDAO" parent="baseDAO" />
+    <bean id="CoordinationperiodDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="CoordinationperiodDAO" />
+	   </property>
+    </bean>  
+    
+ <bean id="CoorregionDAO" class="com.smp.sysSet.dalImpl.CoorregionDAO" parent="baseDAO" />
+    <bean id="CoorregionDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="CoorregionDAO" />
+	   </property>
+    </bean>  
+    
+ <bean id="CoorregionperiodcontrolDAO" class="com.smp.sysSet.dalImpl.CoorregionperiodcontrolDAO" parent="baseDAO" />
+    <bean id="CoorregionperiodcontrolDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="CoorregionperiodcontrolDAO" />
+	   </property>
+    </bean>  
+    
+ <bean id="CoorregionperiodDAO" class="com.smp.sysSet.dalImpl.CoorregionperiodDAO" parent="baseDAO" />
+    <bean id="CoorregionperiodDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="CoorregionperiodDAO" />
+	   </property>
+    </bean>      
+
+ <bean id="CoorregionsimDAO" class="com.smp.sysSet.dalImpl.CoorregionsimDAO" parent="baseDAO" />
+    <bean id="CoorregionsimDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="CoorregionsimDAO" />
+	   </property>
+    </bean>      
+
+ <bean id="DetectiondataDAO" class="com.smp.sysSet.dalImpl.DetectiondataDAO" parent="baseDAO" />
+    <bean id="DetectiondataDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="DetectiondataDAO" />
+	   </property>
+    </bean>      
+
+ <bean id="EventtypeDAO" class="com.smp.sysSet.dalImpl.EventtypeDAO" parent="baseDAO" />
+    <bean id="EventtypeDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="EventtypeDAO" />
+	   </property>
+    </bean>      
+    
+ <bean id="HandcontrolDAO" class="com.smp.sysSet.dalImpl.HandcontrolDAO" parent="baseDAO" />
+    <bean id="HandcontrolDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="HandcontrolDAO" />
+	   </property>
+    </bean>      
+    
+ <bean id="PeriodDAO" class="com.smp.sysSet.dalImpl.PeriodDAO" parent="baseDAO" />
+    <bean id="PeriodDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="PeriodDAO" />
+	   </property>
+    </bean>          
+      
+ <bean id="PubActorandareaDAO" class="com.smp.userGroup.daoImpl.PubActorandareaDAO" parent="baseDAO" />
+    <bean id="PubActorandareaDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="PubActorandareaDAO" />
+	   </property>
+    </bean>          
+    
+ <bean id="PubActorandmoduleDAO" class="com.smp.userGroup.daoImpl.PubActorandmoduleDAO" parent="baseDAO" />
+    <bean id="PubActorandmoduleDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="PubActorandmoduleDAO" />
+	   </property>
+    </bean>    
+    
+ <bean id="PubActorDAO" class="com.smp.userGroup.daoImpl.PubActorDAO" parent="baseDAO" />
+    <bean id="PubActorDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="PubActorDAO" />
+	   </property>
+    </bean>    
+    
+ <bean id="PubLogDAO" class="com.smp.log.dalImpl.PubLogDAO" parent="baseDAO" />
+    <bean id="PubLogDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="PubLogDAO" />
+	   </property>
+    </bean>    
+    
+ <bean id="PubRegisterDAO" class="com.smp.register.dalImpl.PubRegisterDAO" parent="baseDAO" />
+    <bean id="PubRegisterDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="PubRegisterDAO" />
+	   </property>
+    </bean>    
+    
+ <bean id="PubUserandactorDAO" class="com.smp.userGroup.daoImpl.PubUserandactorDAO" parent="baseDAO" />
+    <bean id="PubUserandactorDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="PubUserandactorDAO" />
+	   </property>
+    </bean>    
+    
+ <bean id="PubUserDAO" class="com.smp.userGroup.daoImpl.PubUserDAO" parent="baseDAO" />
+    <bean id="PubUserDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="PubUserDAO" />
+	   </property>
+    </bean>  
+      
+ <bean id="RecommendhistoryDAO" class="com.smp.sysSet.dalImpl.RecommendhistoryDAO" parent="baseDAO" />
+    <bean id="RecommendhistoryDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="RecommendhistoryDAO" />
+	   </property>
+    </bean>    
+    
+ <bean id="RecommendrecDAO" class="com.smp.sysSet.dalImpl.RecommendrecDAO" parent="baseDAO" />
+    <bean id="RecommendrecDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="RecommendrecDAO" />
+	   </property>
+    </bean>    
+    
+ <bean id="RecommendsigDAO" class="com.smp.sysSet.dalImpl.RecommendsigDAO" parent="baseDAO" />
+    <bean id="RecommendsigDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="RecommendsigDAO" />
+	   </property>
+    </bean>    
+    
+ <bean id="SignaldayplanDAO" class="com.smp.sysSet.dalImpl.SignaldayplanDAO" parent="baseDAO" />
+    <bean id="SignaldayplanDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="SignaldayplanDAO" />
+	   </property>
+    </bean>    
+    
+ <bean id="SignaldayplanitemDAO" class="com.smp.sysSet.dalImpl.SignaldayplanitemDAO" parent="baseDAO" />
+    <bean id="SignaldayplanitemDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="SignaldayplanitemDAO" />
+	   </property>
+    </bean>    
+    
+ <bean id="SignaldayplanlabDAO" class="com.smp.sysSet.dalImpl.SignaldayplanlabDAO" parent="baseDAO" />
+    <bean id="SignaldayplanlabDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="SignaldayplanlabDAO" />
+	   </property>
+    </bean>    
+   
+ <bean id="SignaldayplanperiodDAO" class="com.smp.sysSet.dalImpl.SignaldayplanperiodDAO" parent="baseDAO" />
+    <bean id="SignaldayplanperiodDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="SignaldayplanperiodDAO" />
+	   </property>
+    </bean>   
+    
+ <bean id="SignaldayscheduleDAO" class="com.smp.sysSet.dalImpl.SignaldayscheduleDAO" parent="baseDAO" />
+    <bean id="SignaldayscheduleDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="SignaldayscheduleDAO" />
+	   </property>
+    </bean>   
+    
+ <bean id="SignaldayschedulelabDAO" class="com.smp.sysSet.dalImpl.SignaldayschedulelabDAO" parent="baseDAO" />
+    <bean id="SignaldayschedulelabDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="SignaldayschedulelabDAO" />
+	   </property>
+    </bean>   
+    
+ <bean id="SignaldetectorDAO" class="com.smp.sysSet.dalImpl.SignaldetectorDAO" parent="baseDAO" />
+    <bean id="SignaldetectorDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="SignaldetectorDAO" />
+	   </property>
+    </bean>   
+    
+ <bean id="SignaleventDAO" class="com.smp.sysSet.dalImpl.SignaleventDAO" parent="baseDAO" />
+    <bean id="SignaleventDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="SignaleventDAO" />
+	   </property>
+    </bean>   
+    
+ <bean id="SignalexoutputDAO" class="com.smp.sysSet.dalImpl.SignalexoutputDAO" parent="baseDAO" />
+    <bean id="SignalexoutputDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="SignalexoutputDAO" />
+	   </property>
+    </bean>   
+    
+ <bean id="SignalexoutputtimeDAO" class="com.smp.sysSet.dalImpl.SignalexoutputtimeDAO" parent="baseDAO" />
+    <bean id="SignalexoutputtimeDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="SignalexoutputtimeDAO" />
+	   </property>
+    </bean>  
+    
+ <bean id="SignallightsDAO" class="com.smp.sysSet.dalImpl.SignallightsDAO" parent="baseDAO" />
+    <bean id="SignallightsDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="SignallightsDAO" />
+	   </property>
+    </bean>  
+    
+ <bean id="SignallightsruleDAO" class="com.smp.sysSet.dalImpl.SignallightsruleDAO" parent="baseDAO" />
+    <bean id="SignallightsruleDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="SignallightsruleDAO" />
+	   </property>
+    </bean>  
+    
+ <bean id="SignalperiodscheduleDAO" class="com.smp.sysSet.dalImpl.SignalperiodscheduleDAO" parent="baseDAO" />
+    <bean id="SignalperiodscheduleDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="SignalperiodscheduleDAO" />
+	   </property>
+    </bean>  
+  
+ <bean id="SignalphaseDAO" class="com.smp.sysSet.dalImpl.SignalphaseDAO" parent="baseDAO" />
+    <bean id="SignalphaseDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="SignalphaseDAO" />
+	   </property>
+    </bean>    
+    
+ <bean id="SignalphaselabDAO" class="com.smp.sysSet.dalImpl.SignalphaselabDAO" parent="baseDAO" />
+    <bean id="SignalphaselabDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="SignalphaselabDAO" />
+	   </property>
+    </bean>    
+    
+ <bean id="SignalschemeDAO" class="com.smp.sysSet.dalImpl.SignalschemeDAO" parent="baseDAO" />
+    <bean id="SignalschemeDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="SignalschemeDAO" />
+	   </property>
+    </bean>   
+    
+ <bean id="SignalschemelabDAO" class="com.smp.sysSet.dalImpl.SignalschemelabDAO" parent="baseDAO" />
+    <bean id="SignalschemelabDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="SignalschemelabDAO" />
+	   </property>
+    </bean>   
+    
+ <bean id="SignalstageDAO" class="com.smp.sysSet.dalImpl.SignalstageDAO" parent="baseDAO" />
+    <bean id="SignalstageDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="SignalstageDAO" />
+	   </property>
+    </bean>   
+    
+ <bean id="SignalstagetableDAO" class="com.smp.sysSet.dalImpl.SignalstagetableDAO" parent="baseDAO" />
+    <bean id="SignalstagetableDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="SignalstagetableDAO" />
+	   </property>
+    </bean>   
+    
+ <bean id="SignalstagetableitemDAO" class="com.smp.sysSet.dalImpl.SignalstagetableitemDAO" parent="baseDAO" />
+    <bean id="SignalstagetableitemDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="SignalstagetableitemDAO" />
+	   </property>
+    </bean>   
+ 
+ <bean id="SignalvideoDAO" class="com.smp.sysSet.dalImpl.SignalvideoDAO" parent="baseDAO" />
+    <bean id="SignalvideoDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="SignalvideoDAO" />
+	   </property>
+    </bean>   
+    
+ <bean id="SignalvmscontentDAO" class="com.smp.sysSet.dalImpl.SignalvmscontentDAO" parent="baseDAO" />
+    <bean id="SignalvmscontentDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="SignalvmscontentDAO" />
+	   </property>
+    </bean>   
+    
+	<bean id="SpeciallineDAO" class="com.smp.sysSet.dalImpl.SpeciallineDAO" parent="baseDAO" />
+    <bean id="SpeciallineDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="SpeciallineDAO" />
+	   </property>
+    </bean>   
+    
+	<bean id="SpecialservicecontrolDAO" class="com.smp.sysSet.dalImpl.SpecialservicecontrolDAO" parent="baseDAO" />
+    <bean id="SpecialservicecontrolDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="SpecialservicecontrolDAO" />
+	   </property>
+    </bean>   
+    
+	<bean id="SpecialservicecrossDAO" class="com.smp.sysSet.dalImpl.SpecialservicecrossDAO" parent="baseDAO" />
+    <bean id="SpecialservicecrossDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="SpecialservicecrossDAO" />
+	   </property>
+    </bean>   
+    
+	<bean id="StagetableDAO" class="com.smp.sysSet.dalImpl.StagetableDAO" parent="baseDAO" />
+    <bean id="StagetableDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="StagetableDAO" />
+	   </property>
+    </bean>   
+    
+	<bean id="StagetableitemDAO" class="com.smp.sysSet.dalImpl.StagetableitemDAO" parent="baseDAO" />
+    <bean id="StagetableitemDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="StagetableitemDAO" />
+	   </property>
+    </bean>  
+    
+	<bean id="StagetablelabDAO" class="com.smp.sysSet.dalImpl.StagetablelabDAO" parent="baseDAO" />
+    <bean id="StagetablelabDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="StagetablelabDAO" />
+	   </property>
+    </bean>  
+    
+	<bean id="SysModuleDAO" class="com.smp.userGroup.daoImpl.SysModuleDAO" parent="baseDAO" />
+    <bean id="SysModuleDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="SysModuleDAO" />
+	   </property>
+    </bean>  
+    
+	<bean id="SysModuleeventDAO" class="com.smp.userGroup.daoImpl.SysModuleeventDAO" parent="baseDAO" />
+    <bean id="SysModuleeventDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="SysModuleeventDAO" />
+	   </property>
+    </bean>  
+    
+	<bean id="TroubleDAO" class="com.smp.sysSet.dalImpl.TroubleDAO" parent="baseDAO" />
+    <bean id="TroubleDAOProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="TroubleDAO" />
+	   </property>
+    </bean>   
+    
+    <bean id="PermissionDao" class="com.smp.authority.daoImpl.PermissionDaoImpl" parent="baseDAO" />
+    <bean id="PermissionDaoProxy" parent="transactionBase" >
+       <property name="target">
+	    <ref local="PermissionDao" />
+	   </property>
+    </bean>   
+    
+    <bean  id="myApplicationContextUtils" class="com.smp.common.MyApplicationContextUtil"></bean> 
+    <bean id="SignalService"
+        class="com.smp.sysSet.serviceImpl.SignalService">
+        <property name="SignalDAO" ref="SignalDAO"/>
+    </bean>
+
+    <bean id="CommonService" class="com.smp.sysSet.serviceImpl.CommonService">
+        <property name="CommonDAO" ref="CommonDAO"/>
+    </bean> 
+     <bean id="SignallightsService" class="com.smp.sysSet.serviceImpl.SignallightsService">
+        <property name="SignallightsDAO" ref="SignallightsDAO"/>
+    </bean>
+<!--     <bean id="AlarmTypesService" class="com.smp.sysSet.serviceImpl.AlarmTypesServiceImpl">
+	    <property name="sessionFactory" ref="sessionFactory"/>
+	</bean> -->
+    <!-- zx 2021.6 -->
+    
+    <bean id="websocketserver" class="com.smp2.annuniatorService.toolsZX.WebSocketServerStart">
+    	<property name="Port">
+    		<value>8210</value>
+    	</property>
+    </bean>
+    <bean id="websocketclient" class="com.smp2.annuniatorService.toolsZX.WebSocketClientStart" init-method="afterPropertiesSet">
+    	<property name="WsUri">
+    		<value>ws://127.0.0.1:8211</value>
+    	</property>
+    	<property name="strFromIp">
+    		<value>127.0.0.1</value>
+    	</property>
+    	<property name="strToIp">
+    		<value>127.0.0.1</value>
+    	</property>
+    </bean>
+    <bean id="nettytcpclient" class="com.smp2.annuniatorService.toolsZX.NettyTcpClientCommunicate">
+    	<property name="ServerPort">
+    		<value>8211</value>
+    	</property>
+    </bean>
+  </beans>
+	

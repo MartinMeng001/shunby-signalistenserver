@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE struts PUBLIC
+        "-//Apache Software Foundation//DTD Struts Configuration 2.0//EN"
+        "http://struts.apache.org/dtds/struts-2.5.dtd">
+   <struts> 
+    <package name="route" extends="default" >     
+       	    <action name="route" class="com.smp.sysSet.action.BasRouteAction">
+			 <result name="success">SectionsList.jsp</result>
+			 <result name="jsonloadlist">SectionsList.jsp</result>
+			 <result name="update">SectionsUpdate.jsp</result>
+			 <result name="delete" type="json"><param name="root">resultObj</param></result>
+			 <result name="crossInit">inOutSet.jsp</result>
+			 <result name="jsonloadlist" type="json">
+			         <param name="root">resultObj</param>
+			 </result>
+			<result name="jsonarray" type="json">
+				<param name="root">resultArray</param>
+			</result>
+			<result name="ok" type="json">
+					<param name="root">resultObj</param>
+				</result>
+			</action>			
+    </package>    
+</struts>
+

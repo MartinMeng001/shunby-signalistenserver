@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE struts PUBLIC
+        "-//Apache Software Foundation//DTD Struts Configuration 2.0//EN"
+        "http://struts.apache.org/dtds/struts-2.5.dtd">
+   <struts> 
+    <package name="Signalperiodschedule" extends="default" >     
+       	  		
+			<action name="Signalperiodschedule" class="com.smp.sysSet.action.SignalperiodscheduleAction" >
+				 <result name="listpage">SepcialSchedulingScheme.jsp</result>				 
+				 
+				 <result name="jsonloadlist" type="json" >
+				         <param name="root">resultObj</param>
+				 </result> 	
+				 <result name="update" type="json" >
+				         <param name="root">resultObj</param>
+				 </result>  
+				 <result name="ok" type="json">
+					<param name="root">resultObj</param>
+				</result>
+				 <result name="load">../../Control/SignalControl/HolidaysSchedulingScheme.jsp</result> 	 	
+			</action>
+						
+    </package>    
+</struts>

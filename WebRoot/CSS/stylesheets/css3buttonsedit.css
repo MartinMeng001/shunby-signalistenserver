@@ -1,0 +1,734 @@
+a.button,button {
+	display: inline-block;
+	padding: 5px;
+    font-family:微软雅黑;
+	font-size: 12px;
+	color: #3C3C3D;
+	text-shadow: 1px 1px 0 #FFFFFF;
+	background: #ECECEC url('../images/css3buttons_backgrounds.png') 0 0
+		no-repeat;
+	white-space: nowrap;
+	overflow: visible;
+	cursor: pointer;
+	text-decoration: none;
+	border: 1px solid #CACACA;
+	-webkit-border-radius: 2px;
+	-moz-border-radius: 2px;
+	border-radius: 2px;
+	outline: none;
+	position: relative;
+	zoom: 1;
+	line-height: 1.11;
+	display: inline;
+	vertical-align: middle;	
+}
+
+button {
+	margin-left: 0;
+	margin-right: 0;
+	padding: 5px 5px 3px 5px;
+}
+
+a.button {
+	-moz-user-select: none;
+	-webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+	-webkit-user-select: none;
+	-webkit-touch-callout: none;
+}
+
+button::-moz-focus-inner {
+	border: 0;
+	padding: 0px;
+}
+
+a.button.primary,button.primary {
+	font-weight: bold
+}
+
+button:focus,a.button:hover,button:hover {
+	color: #FFFFFF;
+	border-color: #388AD4;
+	text-decoration: none;
+	text-shadow: -1px -1px 0 rgba(0, 0, 0, 0.3);
+	background-position: 0 -40px;
+	background-color: #2D7DC5;
+}
+
+a.button:active,button:active,a.button.active,button.active {
+	background-position: 0 -81px;
+	border-color: #347BBA;
+	background-color: #0F5EA2;
+	color: #FFFFFF;
+	text-shadow: none;
+}
+
+a.button:active,button:active {
+	top: 1px
+}
+
+a.button.negative:hover,button.negative:hover {
+	color: #FFFFFF;
+	background-position: 0 -121px;
+	background-color: #D84743;
+	border-color: #911D1B;
+}
+
+a.button.negative:active,button.negative:active,a.button.negative.active,button.negative.active
+	{
+	background-position: 0 -161px;
+	background-color: #A5211E;
+	border-color: #911D1B;
+}
+
+a.button.positive:hover,button.positive:hover {
+	background-position: 0 -280px;
+	background-color: #96ED89;
+	border-color: #45BF55;
+}
+
+a.button.positive:active,button.positive:active,a.button.positive.active,button.positive.active
+	{
+	background-position: 0 -320px;
+	background-color: #45BF55;
+}
+
+a.button.pill,button.pill {
+	-webkit-border-radius: 19px;
+	-moz-border-radius: 19px;
+	border-radius: 19px;
+	padding: 5px 10px 4px 10px;
+	padding: 4px 10px;
+}
+
+a.button.left,button.left {
+	-webkit-border-bottom-right-radius: 0px;
+	-webkit-border-top-right-radius: 0px;
+	-moz-border-radius-bottomright: 0px;
+	-moz-border-radius-topright: 0px;
+	border-bottom-right-radius: 0px;
+	border-top-right-radius: 0px;
+	margin-right: 0px;
+	border-right: none;
+}
+
+a.button.middle,button.middle {
+	margin-right: 0px;
+	margin-left: 0px;
+	-webkit-border-radius: 0px;
+	-moz-border-radius: 0px;
+	border-radius: 0px;
+	border-right: none;
+}
+
+a.button.right,button.right {
+	-webkit-border-bottom-left-radius: 0px;
+	-webkit-border-top-left-radius: 0px;
+	-moz-border-radius-bottomleft: 0px;
+	-moz-border-radius-topleft: 0px;
+	border-top-left-radius: 0px;
+	border-bottom-left-radius: 0px;
+	margin-left: 0px;
+}
+
+a.button.left:active,button.left:active,a.button.middle:active,button.middle:active,a.button.right:active,button.right:active
+	{
+	top: 0px
+}
+
+a.button.big,button.big {
+	font-size: 16px;
+	padding-left: 14px;
+	padding-right: 17px;
+}
+
+button.big {
+	padding: 4px 17px 2px 17px;
+}
+
+a.button span.icon,button span.icon {
+	display: inline-block;
+	width: 14px;
+	height: 14px;
+	margin: auto 7px auto auto;
+	position: relative;
+	top: 0;
+	top: 0px;
+	background-image: url('../images/css3buttons_icons.png');
+	background-repeat: no-repeat;
+}
+
+
+a.button span.icon.enable,button span.icon.enable {
+	background: url('../images/enable.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.enable,button:hover span.icon.enable {
+	background: url('../images/enable.png') 0 0 no-repeat;
+}
+a.button span.icon.Select1,button span.icon.Select1 {
+	background: url('../images/Select.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.Select1,button:hover span.icon.Select1 {
+	background: url('../images/Select.png') 0 0 no-repeat;
+}
+a.button span.icon.ConflictRules,button span.icon.ConflictRules {
+	background: url('../images/ConflictRules.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.ConflictRules,button:hover span.icon.ConflictRules {
+	background: url('../images/ConflictRules.png') 0 0 no-repeat;
+}
+a.button span.icon.Query,button span.icon.Query {
+	background: url('../images/Query.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.Query,button:hover span.icon.Query {
+	background: url('../images/Query.png') 0 0 no-repeat;
+}
+a.button span.icon.InOut,button span.icon.InOut {
+	background: url('../images/InOut.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.InOut,button:hover span.icon.InOut {
+	background: url('../images/InOut.png') 0 0 no-repeat;
+}
+a.button span.icon.Register,button span.icon.Register {
+	background: url('../images/Register.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.Register,button:hover span.icon.Register {
+	background: url('../images/Register.png') 0 0 no-repeat;
+}
+a.button span.icon.Simulation,button span.icon.Simulation {
+	background: url('../images/Simulation.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.Simulation,button:hover span.icon.Simulation {
+	background: url('../images/Simulation.png') 0 0 no-repeat;
+}
+a.button span.icon.Configuration,button span.icon.Configuration {
+	background: url('../images/Configuration.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.Configuration,button:hover span.icon.Configuration {
+	background: url('../images/Configuration.png') 0 0 no-repeat;
+}
+a.button span.icon.SignalCopy,button span.icon.SignalCopy {
+	background: url('../images/SignalCopy.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.SignalCopy,button:hover span.icon.SignalCopy {
+	background: url('../images/SignalCopy.png') 0 0 no-repeat;
+}
+a.button span.icon.Tset,button span.icon.Tset {
+	background: url('../images/Tset.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.Tset,button:hover span.icon.Tset {
+	background: url('../images/Tset.png') 0 0 no-repeat;
+}
+a.button span.icon.ExOutputSet,button span.icon.ExOutputSet {
+	background: url('../images/ExOutputSet.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.ExOutputSet,button:hover span.icon.ExOutputSet {
+	background: url('../images/ExOutputSet.png') 0 0 no-repeat;
+}
+a.button span.icon.VideoSet,button span.icon.VideoSet {
+	background: url('../images/VideoSet.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.VideoSet,button:hover span.icon.VideoSet {
+	background: url('../images/VideoSet.png') 0 0 no-repeat;
+}
+a.button span.icon.DetectorSet,button span.icon.DetectorSet {
+	background: url('../images/DetectorSet.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.DetectorSet,button:hover span.icon.DetectorSet {
+	background: url('../images/DetectorSet.png') 0 0 no-repeat;
+}
+a.button span.icon.RulesSet,button span.icon.RulesSet {
+	background: url('../images/RulesSet.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.RulesSet,button:hover span.icon.RulesSet {
+	background: url('../images/RulesSet.png') 0 0 no-repeat;
+}
+a.button span.icon.ChannelSet,button span.icon.ChannelSet {
+	background: url('../images/ChannelSet.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.ChannelSet,button:hover span.icon.ChannelSet {
+	background: url('../images/ChannelSet.png') 0 0 no-repeat;
+}
+a.button span.icon.VmsSet,button span.icon.VmsSet {
+	background: url('../images/VmsSet.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.VmsSet,button:hover span.icon.VmsSet {
+	background: url('../images/VmsSet.png') 0 0 no-repeat;
+}
+a.button span.icon.PhaseSet,button span.icon.PhaseSet {
+	background: url('../images/PhaseSet.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.PhaseSet,button:hover span.icon.PhaseSet {
+	background: url('../images/PhaseSet.png') 0 0 no-repeat;
+}
+a.button span.icon.PrecedenceSet,button span.icon.PrecedenceSet {
+	background: url('../images/PrecedenceSet.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.PrecedenceSet,button:hover span.icon.PrecedenceSet {
+	background: url('../images/PrecedenceSet.png') 0 0 no-repeat;
+}
+a.button span.icon.CallPhasetable,button span.icon.CallPhasetable {
+	background: url('../images/CallPhasetable.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.CallPhasetable,button:hover span.icon.CallPhasetable {
+	background: url('../images/CallPhasetable.png') 0 0 no-repeat;
+}
+a.button span.icon.CallScheme,button span.icon.CallScheme {
+	background: url('../images/CallScheme.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.CallScheme,button:hover span.icon.CallScheme {
+	background: url('../images/CallScheme.png') 0 0 no-repeat;
+}
+a.button span.icon.CallDayplan,button span.icon.CallDayplan {
+	background: url('../images/CallDayplan.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.CallDayplan,button:hover span.icon.CallDayplan {
+	background: url('../images/CallDayplan.png') 0 0 no-repeat;
+}
+a.button span.icon.CallWeekplan,button span.icon.CallWeekplan {
+	background: url('../images/CallWeekplan.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.CallWeekplan,button:hover span.icon.CallWeekplan {
+	background: url('../images/CallWeekplan.png') 0 0 no-repeat;
+}
+a.button span.icon.CallHolidayplan,button span.icon.CallHolidayplan {
+	background: url('../images/CallHolidayplan.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.CallHolidayplan,button:hover span.icon.CallHolidayplan {
+	background: url('../images/CallHolidayplan.png') 0 0 no-repeat;
+}
+a.button span.icon.CallSpecialplan,button span.icon.CallSpecialplan {
+	background: url('../images/CallSpecialplan.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.CallSpecialplan,button:hover span.icon.CallSpecialplan {
+	background: url('../images/CallSpecialplan.png') 0 0 no-repeat;
+}
+a.button span.icon.CallSend,button span.icon.CallSend {
+	background: url('../images/CallSend.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.CallSend,button:hover span.icon.CallSend {
+	background: url('../images/CallSend.png') 0 0 no-repeat;
+}
+a.button span.icon.ReadSignal,button span.icon.ReadSignal {
+	background: url('../images/ReadSignal.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.ReadSignal,button:hover span.icon.ReadSignal {
+	background: url('../images/ReadSignal.png') 0 0 no-repeat;
+}
+a.button span.icon.Add,button span.icon.Add {
+	background: url('../images/Add.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.Add,button:hover span.icon.Add {
+	background: url('../images/Add.png') 0 0 no-repeat;
+}
+a.button span.icon.Edit,button span.icon.Edit {
+	background: url('../images/Edit.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.Edit,button:hover span.icon.Edit {
+	background: url('../images/Edit.png') 0 0 no-repeat;
+}
+a.button span.icon.Del,button span.icon.Del {
+	background: url('../images/Del.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.Del,button:hover span.icon.Del {
+	background: url('../images/Del.png') 0 0 no-repeat;
+}
+a.button span.icon.TrunkLineHarmSet,button span.icon.TrunkLineHarmSet {
+	background: url('../images/TrunkLineHarmSet.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.TrunkLineHarmSet,button:hover span.icon.TrunkLineHarmSet {
+	background: url('../images/TrunkLineHarmSet.png') 0 0 no-repeat;
+}
+a.button span.icon.TrunkLineHarmSheme,button span.icon.TrunkLineHarmSheme {
+	background: url('../images/TrunkLineHarmSheme.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.TrunkLineHarmSheme,button:hover span.icon.TrunkLineHarmSheme {
+	background: url('../images/TrunkLineHarmSheme.png') 0 0 no-repeat;
+}
+a.button span.icon.AreaHarmSet,button span.icon.AreaHarmSet {
+	background: url('../images/AreaHarmSet.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.AreaHarmSet,button:hover span.icon.AreaHarmSet {
+	background: url('../images/AreaHarmSet.png') 0 0 no-repeat;
+}
+a.button span.icon.AreaHarmCreate,button span.icon.AreaHarmCreate {
+	background: url('../images/AreaHarmCreate.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.AreaHarmCreate,button:hover span.icon.AreaHarmCreate {
+	background: url('../images/AreaHarmCreate.png') 0 0 no-repeat;
+}
+a.button span.icon.Hand,button span.icon.Hand {
+	background: url('../images/Hand.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.Hand,button:hover span.icon.Hand {
+	background: url('../images/Hand.png') 0 0 no-repeat;
+}
+a.button span.icon.SepcialScheme,button span.icon.SepcialScheme {
+	background: url('../images/SepcialScheme.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.SepcialScheme,button:hover span.icon.SepcialScheme {
+	background: url('../images/SepcialScheme.png') 0 0 no-repeat;
+}
+a.button span.icon.CarChannelSet,button span.icon.CarChannelSet {
+	background: url('../images/CarChannelSet.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.CarChannelSet,button:hover span.icon.CarChannelSet {
+	background: url('../images/CarChannelSet.png') 0 0 no-repeat;
+}
+
+
+a.button span.icon.Simulation,button span.icon.Simulation {
+	background: url('../images/Simulation.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.Simulation,button:hover span.icon.Simulation {
+	background: url('../images/Simulation.png') 0 0 no-repeat;
+}
+a.button span.icon.SimulationAnalysis,button span.icon.SimulationAnalysis {
+	background: url('../images/SimulationAnalysis.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.SimulationAnalysis,button:hover span.icon.SimulationAnalysis {
+	background: url('../images/SimulationAnalysis.png') 0 0 no-repeat;
+}
+a.button span.icon.StartSimulation,button span.icon.StartSimulation {
+	background: url('../images/StartSimulation.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.StartSimulation,button:hover span.icon.StartSimulation {
+	background: url('../images/StartSimulation.png') 0 0 no-repeat;
+}
+a.button span.icon.StopSimulation,button span.icon.StopSimulation {
+	background: url('../images/StopSimulation.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.StopSimulation,button:hover span.icon.StopSimulation {
+	background: url('../images/StopSimulation.png') 0 0 no-repeat;
+}
+a.button span.icon.BlockSet,button span.icon.BlockSet {
+	background: url('../images/BlockSet.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.BlockSet,button:hover span.icon.BlockSet {
+	background: url('../images/BlockSet.png') 0 0 no-repeat;
+}
+
+a.button span.icon.StartListen,button span.icon.StartListen {
+	background: url('../images/StartListen.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.StartListen,button:hover span.icon.StartListen {
+	background: url('../images/StartListen.png') 0 0 no-repeat;
+}
+a.button span.icon.StopListen,button span.icon.StopListen {
+	background: url('../images/StopListen.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.StopListen,button:hover span.icon.StopListen {
+	background: url('../images/StopListen.png') 0 0 no-repeat;
+}
+
+a.button span.icon.Canalise,button span.icon.Canalise {
+	background: url('../images/Canalise.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.Canalise,button:hover span.icon.Canalise {
+	background: url('../images/Canalise.png') 0 0 no-repeat;
+}
+a.button span.icon.RelateSect,button span.icon.RelateSect {
+	background: url('../images/RelateSect.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.RelateSect,button:hover span.icon.RelateSect {
+	background: url('../images/RelateSect.png') 0 0 no-repeat;
+}
+a.button span.icon.ClearActualSigEvent,button span.icon.ClearActualSigEvent {
+	background: url('../images/ClearActualSigEvent.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.ClearActualSigEvent,button:hover span.icon.ClearActualSigEvent {
+	background: url('../images/ClearActualSigEvent.png') 0 0 no-repeat;
+}
+
+a.button span.icon.Authorization,button span.icon.Authorization {
+	background: url('../images/Authorization.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.Authorization,button:hover span.icon.Authorization {
+	background: url('../images/Authorization.png') 0 0 no-repeat;
+}
+a.button span.icon.ReadScheme,button span.icon.ReadScheme {
+	background: url('../images/ReadScheme.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.ReadScheme,button:hover span.icon.ReadScheme {
+	background: url('../images/ReadScheme.png') 0 0 no-repeat;
+}
+a.button span.icon.WriteScheme,button span.icon.WriteScheme {
+	background: url('../images/WriteScheme.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.WriteScheme,button:hover span.icon.WriteScheme {
+	background: url('../images/WriteScheme.png') 0 0 no-repeat;
+}
+a.button span.icon.ReadAllScheme,button span.icon.ReadAllScheme {
+	background: url('../images/ReadAllScheme.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.ReadAllScheme,button:hover span.icon.ReadAllScheme {
+	background: url('../images/ReadAllScheme.png') 0 0 no-repeat;
+}
+a.button span.icon.WriteAllScheme,button span.icon.WriteAllScheme {
+	background: url('../images/WriteAllScheme.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.WriteAllScheme,button:hover span.icon.WriteAllScheme {
+	background: url('../images/WriteAllScheme.png') 0 0 no-repeat;
+}
+a.button span.icon.Crosswise,button span.icon.Crosswise {
+	background: url('../images/Crosswise.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.Crosswise,button:hover span.icon.Crosswise {
+	background: url('../images/Crosswise.png') 0 0 no-repeat;
+}
+a.button span.icon.Scheme,button span.icon.Scheme {
+	background: url('../images/Scheme.png') 0 0 no-repeat;
+}
+a.button:hover span.icon.Scheme,button:hover span.icon.Scheme {
+	background: url('../images/Scheme.png') 0 0 no-repeat;
+}
+
+
+
+
+a.big.button span.icon,button.big span.icon {
+	top: 0px
+}
+
+a.button span.icon.book,button span.icon.book {
+	background-position: 0 0
+}
+
+a.button:hover span.icon.book,button:hover span.icon.book {
+	background-position: 0 -15px
+}
+
+a.button span.icon.calendar,button span.icon.calendar {
+	background-position: 0 -30px
+}
+
+a.button:hover span.icon.calendar,button:hover span.icon.calendar {
+	background-position: 0 -45px
+}
+
+a.button span.icon.chat,button span.icon.chat {
+	background-position: 0 -60px
+}
+
+a.button:hover span.icon.chat,button:hover span.icon.chat {
+	background-position: 0 -75px
+}
+
+a.button span.icon.check,button span.icon.check {
+	background-position: 0 -90px
+}
+
+a.button:hover span.icon.check,button:hover span.icon.check {
+	background-position: 0 -103px
+}
+
+a.button span.icon.clock,button span.icon.clock {
+	background-position: 0 -116px
+}
+
+a.button:hover span.icon.clock,button:hover span.icon.clock {
+	background-position: 0 -131px
+}
+
+a.button span.icon.cog,button span.icon.cog {
+	background-position: 0 -146px
+}
+
+a.button:hover span.icon.cog,button:hover span.icon.cog {
+	background-position: 0 -161px
+}
+
+a.button span.icon.comment,button span.icon.comment {
+	background-position: 0 -176px
+}
+
+a.button:hover span.icon.comment,button:hover span.icon.comment {
+	background-position: 0 -190px
+}
+
+a.button span.icon.cross,button span.icon.cross {
+	background-position: 0 -204px
+}
+
+a.button:hover span.icon.cross,button:hover span.icon.cross {
+	background-position: 0 -219px
+}
+
+a.button span.icon.downarrow,button span.icon.downarrow {
+	background-position: 0 -234px
+}
+
+a.button:hover span.icon.downarrow,button:hover span.icon.downarrow {
+	background-position: 0 -249px
+}
+
+a.button span.icon.fork,button span.icon.fork {
+	background-position: 0 -264px
+}
+
+a.button:hover span.icon.fork,button:hover span.icon.fork {
+	background-position: 0 -279px
+}
+
+a.button span.icon.heart,button span.icon.heart {
+	background-position: 0 -294px
+}
+
+a.button:hover span.icon.heart,button:hover span.icon.heart {
+	background-position: 0 -308px
+}
+
+a.button span.icon.home,button span.icon.home {
+	background-position: 0 -322px
+}
+
+a.button:hover span.icon.home,button:hover span.icon.home {
+	background-position: 0 -337px
+}
+
+a.button span.icon.key,button span.icon.key {
+	background-position: 0 -352px
+}
+
+a.button:hover span.icon.key,button:hover span.icon.key {
+	background-position: 0 -367px
+}
+
+a.button span.icon.leftarrow,button span.icon.leftarrow {
+	background-position: 0 -382px
+}
+
+a.button:hover span.icon.leftarrow,button:hover span.icon.leftarrow {
+	background-position: 0 -397px
+}
+
+a.button span.icon.lock,button span.icon.lock {
+	background-position: 0 -412px
+}
+
+a.button:hover span.icon.lock,button:hover span.icon.lock {
+	background-position: 0 -427px
+}
+
+a.button span.icon.loop,button span.icon.loop {
+	background-position: 0 -442px
+}
+
+a.button:hover span.icon.loop,button:hover span.icon.loop {
+	background-position: 0 -457px
+}
+
+a.button span.icon.magnifier,button span.icon.magnifier {
+	background-position: 0 -472px
+}
+
+a.button:hover span.icon.magnifier,button:hover span.icon.magnifier {
+	background-position: 0 -487px
+}
+
+a.button span.icon.mail,button span.icon.mail {
+	background-position: 0 -502px
+}
+
+a.button:hover span.icon.mail,button:hover span.icon.mail {
+	background-position: 0 -514px
+}
+
+a.button span.icon.move,button span.icon.move {
+	background-position: 0 -526px
+}
+
+a.button:hover span.icon.move,button:hover span.icon.move {
+	background-position: 0 -541px
+}
+
+a.button span.icon.pen,button span.icon.pen {
+	background-position: 0 -556px
+}
+
+a.button:hover span.icon.pen,button:hover span.icon.pen {
+	background-position: 0 -571px
+}
+
+a.button span.icon.pin,button span.icon.pin {
+	background-position: 0 -586px
+}
+
+a.button:hover span.icon.pin,button:hover span.icon.pin {
+	background-position: 0 -601px
+}
+
+a.button span.icon.plus,button span.icon.plus {
+	background-position: 0 -616px
+}
+
+a.button:hover span.icon.plus,button:hover span.icon.plus {
+	background-position: 0 -631px
+}
+
+a.button span.icon.reload,button span.icon.reload {
+	background-position: 0 -646px
+}
+
+a.button:hover span.icon.reload,button:hover span.icon.reload {
+	background-position: 0 -660px
+}
+
+a.button span.icon.rightarrow,button span.icon.rightarrow {
+	background-position: 0 -674px
+}
+
+a.button:hover span.icon.rightarrow,button:hover span.icon.rightarrow {
+	background-position: 0 -689px
+}
+
+a.button span.icon.rss,button span.icon.rss {
+	background-position: 0 -704px
+}
+
+a.button:hover span.icon.rss,button:hover span.icon.rss {
+	background-position: 0 -719px
+}
+
+a.button span.icon.tag,button span.icon.tag {
+	background-position: 0 -734px
+}
+
+a.button:hover span.icon.tag,button:hover span.icon.tag {
+	background-position: 0 -749px
+}
+
+a.button span.icon.trash,button span.icon.trash {
+	background-position: 0 -764px
+}
+
+a.button:hover span.icon.trash,button:hover span.icon.trash {
+	background-position: 0 -779px
+}
+
+a.button span.icon.unlock,button span.icon.unlock {
+	background-position: 0 -794px
+}
+
+a.button:hover span.icon.unlock,button:hover span.icon.unlock {
+	background-position: 0 -809px
+}
+
+a.button span.icon.uparrow,button span.icon.uparrow {
+	background-position: 0 -824px
+}
+
+a.button:hover span.icon.uparrow,button:hover span.icon.uparrow {
+	background-position: 0 -839px
+}
+
+a.button span.icon.user,button span.icon.user {
+	background-position: 0 -854px
+}
+
+a.button:hover span.icon.user,button:hover span.icon.user {
+	background-position: 0 -869px
+}
+
+a img {
+	border: none;
+}

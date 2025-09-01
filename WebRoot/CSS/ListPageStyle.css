@@ -1,0 +1,31 @@
+.giswindow {
+	font-size: 12px;
+	position: absolute;
+	overflow: hidden;
+	background: #eee
+		url('../jeasyui/thems/gray/images/panel_title.gif') repeat-x;
+	padding: 5px;
+	border: 1px solid #D3D3D3;
+	border-radius: 5px;
+	-moz-border-radius: 5px;
+	-webkit-border-radius: 5px;
+	border-radius: 5px;
+}
+
+.giswindow .alldiv {
+	border: 1px solid #D3D3D3;
+	background-color: #ffffff;
+	width: 998px;
+	margin: 0;
+	padding: 0;
+}
+
+.gisTitle {
+	height: 20px;
+	line-height: 20px;
+	text-align: left;
+	font-size: 12px;
+	font-weight: bold;
+	widht: 300px;
+	float: left;
+}

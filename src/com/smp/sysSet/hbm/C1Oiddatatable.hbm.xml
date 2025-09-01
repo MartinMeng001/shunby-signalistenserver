@@ -1,0 +1,53 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://www.hibernate.org/dtd/hibernate-mapping-3.0.dtd" >
+    
+<hibernate-mapping>
+<!-- 
+    Created by the Middlegen Hibernate plugin 2.1
+
+    http://boss.bekk.no/boss/middlegen/
+    http://www.hibernate.org/
+-->
+
+<class 
+    name="com.smp.sysSet.C1Oiddatatable" 
+    table="C1_OIDDATATABLE"
+>
+
+    <id
+        name="id"
+        type="java.lang.Long"
+        column="ID"
+    >
+    <generator class="sequence">
+        <param name="sequence">C1_OIDDATATABLE_SEQ</param>
+    </generator>
+    </id>
+
+    <property
+        name="oidtype"
+        type="java.lang.String"
+        column="OIDTYPE"
+        not-null="true"
+        length="20"
+    />
+    <property
+        name="company"
+        type="java.lang.String"
+        column="COMPANY"
+        length="10"
+    />
+    <property
+        name="oidname"
+        type="java.lang.String"
+        column="OIDNAME"
+        length="100"
+    />
+
+    <!-- Associations -->
+  
+
+</class>
+</hibernate-mapping>

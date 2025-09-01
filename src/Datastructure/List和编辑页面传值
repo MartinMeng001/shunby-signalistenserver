@@ -1,0 +1,16 @@
+List 页面 调编辑页面
+	openWin("温控设置",600,400,"Signal!Theropage.action?SIGNALID='"+SIGNALID+"'");
+
+编辑页面加载时
+<script type="text/javascript">
+	$(function() {
+		var SIGID = <%=request.getParameter("SIGNALID")%>; //获得list页面的参数
+		
+		$.post("Signal!LoadJsonBusiness.action?SIGNALID=" + SIGID, function(
+				data) {
+			document.getElementById("txtSIGID").value = SIGID;
+			document.getElementById("txtHighT").value = data.hightemperature;
+			document.getElementById("txtLowT").value = data.lowtemperature;
+		});	
+	});
+</script>

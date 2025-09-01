@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<root>
+	<trafficlevel>
+		<level>1</level>
+		<color>#70e207</color>
+	</trafficlevel>
+	<trafficlevel>
+		<level>2</level>
+		<color>#1a8e03</color>
+	</trafficlevel>
+	<trafficlevel>
+		<level>3</level>
+		<color>#f5c04d</color>
+	</trafficlevel>
+	<trafficlevel>
+		<level>4</level>
+		<color>#ffaf09</color>
+	</trafficlevel>
+	<trafficlevel>
+		<level>5</level>
+		<color>#fe0000</color>
+	</trafficlevel>
+</root>

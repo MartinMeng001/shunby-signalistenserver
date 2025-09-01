@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE struts PUBLIC
+	"-//Apache Software Foundation//DTD Struts Configuration 2.3//EN"
+	"http://struts.apache.org/dtds/struts-2.3.dtd">
+
+   <struts> 
+   <constant name="struts.action.extension" value="action" />  
+   <package name="default" extends="json-default">      
+   <!--    
+		<action name="authority" class="com.smp.common.interceptor.AuthorityInterceptor">
+			<interceptor-ref name="execAndWait">
+				<param name="excludeMethods">execute,aa,bb</param>//对过滤掉对execute,aa,bb，不进行拦截
+				<param name="includeMethods">include,cc,dd</param>//对方法include、cc、dd进行拦截
+			</interceptor-ref>
+			<result>index.JSP</result>
+			<result name="error">../error/error.jsp</result>
+			<result name="login">../login/login.jsp</result>
+		</action>
+	-->
+		 
+   <interceptors>
+   	<interceptor name="authority" class="com.smp.common.interceptor.AuthorityInterceptor"/>		
+	 <interceptor name="logInterceptor" class="com.smp.common.interceptor.LogInterceptor"/>			
+			<interceptor-stack name="commonStack"> 
+			    <interceptor-ref name="authority"></interceptor-ref>
+                <interceptor-ref name="logInterceptor"></interceptor-ref>		
+                <interceptor-ref name="defaultStack"></interceptor-ref>     
+            </interceptor-stack>			
+	</interceptors>
+		<default-interceptor-ref name="commonStack"></default-interceptor-ref>	 		
+		  <global-results >
+				<result name="error">../error/error.jsp</result>
+		</global-results>
+		<global-exception-mappings>
+			<exception-mapping result="error" exception="Exception"/>
+		</global-exception-mappings>		 
+	
+	</package>		
+    
+    <!-- 不进拦截器的包 -->
+     <package name="noAuthDdefault" extends="json-default"> 
+     </package>
+    
+	<include file="modules/register.xml"/>	
+	<include file="modules/login.xml"/>
+	<include file="modules/log.xml"/>
+	<include file="modules/loadCSV.xml"/>
+	<include file="modules/syslog.xml"/>
+	<include file="modules/Monitor.xml"/>	
+	<include file="modules/sysSet/cross.xml"/>
+	<include file="modules/sysSet/route.xml"/>
+	<include file="modules/sysSet/region.xml"/>
+	<include file="modules/sysSet/road.xml"/>
+	<include file="modules/sysSet/signal.xml"/>
+	<include file="modules/sysSet/specialLine.xml"/>
+	<include file="modules/sysSet/coordinationline.xml"/>
+	<include file="modules/sysSet/mapGeograph.xml" />		
+    <include file="modules/StructsUserGroup.xml"/>
+    <include file="modules/StructsSimulation.xml"/>
+    
+    <include file="modules/sysSet/specialPeriod.xml"/>
+    <include file="modules/sysSet/diaGhaph.xml"/>
+    <include file="modules/sysSet/crowd.xml"/>
+    
+    <include file="modules/control/Stagetable.xml"/>
+    <include file="modules/control/SignalWeekschedule.xml"/>
+    <include file="modules/control/Signaldayplan.xml"/>
+    <include file="modules/control/Signalscheme.xml"/>
+    <include file="modules/control/SignalControl.xml"/>
+    <include file="modules/control/SignalHolidayschedule.xml"/>
+    <include file="modules/control/SignalControl.xml"/>
+    <include file="modules/control/Signalperiodschdule.xml"/>
+    <include file="modules/control/coordinatiionlinemanage.xml"/>
+    <include file="modules/sysSet.xml"/>
+    <include file="modules/sysSet/signalevent.xml"/>    
+    
+    
+    <include file="modules/sysSet/signaldetector.xml"/>
+    <include file="modules/sysSet/signalexoutput.xml"/>
+    <include file="modules/sysSet/signalcontrolseq.xml"/>
+    <include file="modules/sysSet/signallights.xml"/>
+    <include file="modules/sysSet/signallightsrule.xml"/>
+    <include file="modules/sysSet/signalphase.xml"/>
+    <include file="modules/sysSet/signalvideo.xml"/>
+    <include file="modules/sysSet/signalvmscontent.xml"/>    
+    <include file="modules/control/signallab.xml"/>
+    <include file="modules/control/centercontrol.xml"/>
+    <include file="modules/control/SignalControl.xml"/>
+    
+    <include file="modules/analysis.xml"/>
+    <include file="modules/controlsimulate.xml"/>
+    <include file="modules/communication.xml"/>
+    <include file="modules/video.xml"/>
+    <include file="modules/GreenSimulation.xml"/>
+    
+    
+   </struts>
+	

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE struts PUBLIC
+        "-//Apache Software Foundation//DTD Struts Configuration 2.0//EN"
+        "http://struts.apache.org/dtds/struts-2.5.dtd">
+   <struts> 
+
+    <package name="Monitor" extends="noAuthDdefault" > 
+    
+        <action name="Monitor" class="com.smp.sysSet.action.MonitorAction" >
+			 <result name="success" type="json"><param name="root">resultObj</param>	</result>
+			 <result name="monitortrafficfollowprepare" type="json"><param name="root">resultObj</param></result>
+			 <result name="monitortrafficfollow" type="json">
+			         <param name="root">resultObj</param>
+			 </result>
+			 <result name="monitortrafficfollowsumprepare" type="json"><param name="root">resultObj</param></result>
+			 <result name="monitortrafficfollowsum" type="json">
+			         <param name="root">resultObj</param>
+			 </result>
+			 <result name="monitorlinesignalphase" type="json">
+			         <param name="root">resultObj</param>
+			 </result>
+			 
+			 
+			 <result name="monitorlineprepare" type="json"><param name="root">resultObj</param> </result>
+			 <result name="monitorlinetraffictime" type="json">
+			         <param name="root">resultObj</param>
+			 </result>
+			 
+			 <result name="monitorsignalevent" type="json">
+			         <param name="root">resultObj</param>
+			 </result>
+			 <result name="monitorsignalphase" type="json">
+			         <param name="root">resultObj</param>
+			 </result>
+			 
+			 <result name="monitorregionsignalphase" type="json">
+			         <param name="root">resultObj</param>
+			 </result>
+			 <result name="monitorspecialline" type="json">
+			         <param name="root">resultObj</param>
+			 </result>
+		
+		</action>
+    </package>
+    
+</struts>

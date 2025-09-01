@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE struts PUBLIC
+        "-//Apache Software Foundation//DTD Struts Configuration 2.0//EN"
+        "http://struts.apache.org/dtds/struts-2.5.dtd">
+   <struts> 
+    <package name="road" extends="default" >     
+       	     <action name="road" class="com.smp.sysSet.action.BasRoadAction">
+       	     <result name="insert">RoadList.jsp</result>
+       	     <result name="update">RoadList.jsp</result>
+			 <result name="delete">RoadList.jsp</result>
+       	     <result name="addpage" type="json" >	<param name="root">resultObj</param>			         
+				 </result>   
+			 <result name="editpage" type="json" >	<param name="root">resultObj</param>			         
+				 </result> 
+			 <result name="jsonloadlist" type="json">
+			         <param name="root">resultObj</param>
+			 </result>
+			 <result name="jsonbusiness" type="json">
+			         <param name="root">resultObj</param>
+			 </result>
+			  <result name="preparedata" type="json">
+			         <param name="root">resultObj</param>
+			 </result>
+			 <result name="ok" type="json">
+					<param name="root">resultObj</param>
+				</result>
+			</action>			
+    </package>    
+</struts>
+
+
+
+

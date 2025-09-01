@@ -1,0 +1,280 @@
+.icon-blank{
+	background:url('icons/blank.gif') no-repeat;
+}
+.icon-add{
+	background:url('icons/edit_add.png') no-repeat;
+}
+.icon-edit{
+	background:url('icons/pencil.png') no-repeat;
+}
+.icon-select{
+	background:url('icons/Select.png') no-repeat;
+}
+.icon-remove{
+	background:url('icons/edit_remove.png') no-repeat;
+}
+.icon-save{
+	background:url('icons/filesave.png') no-repeat;
+}
+.icon-cut{
+	background:url('icons/cut.png') no-repeat;
+}
+.icon-ok{
+	background:url('icons/ok.png') no-repeat;
+}
+.icon-no{
+	background:url('icons/no.png') no-repeat;
+}
+.icon-cancel{
+	background:url('icons/cancel.png') no-repeat;
+}
+.icon-reload{
+	background:url('icons/reload.png') no-repeat;
+}
+.icon-search{
+	background:url('icons/search.png') no-repeat;
+}
+.icon-print{
+	background:url('icons/print.png') no-repeat;
+}
+.icon-help{
+	background:url('icons/help.png') no-repeat;
+}
+.icon-undo{
+	background:url('icons/undo.png') no-repeat;
+}
+.icon-redo{
+	background:url('icons/redo.png') no-repeat;
+}
+.icon-back{
+	background:url('icons/back.png') no-repeat;
+}
+.icon-sum{
+	background:url('icons/sum.png') no-repeat;
+}
+.icon-tip{
+	background:url('icons/tip.png') no-repeat;
+}
+
+.icon-mini-add{
+	background:url('icons/mini_add.png') no-repeat 2px 2px;
+}
+.icon-mini-edit{
+	background:url('icons/mini_edit.png') no-repeat 2px 2px;
+}
+.icon-query{
+	background:url('icons/query.png') no-repeat;
+}
+.icon-user{
+	background:url('icons/user.png') no-repeat;
+}
+.icon-sys{
+	background:url('icons/sys.png') no-repeat;
+}
+.icon-look{
+	background:url('icons/look.png') no-repeat;
+}
+.icon-error{
+	background:url('icons/error.png') no-repeat;
+}
+.icon-simulate{
+	background:url('icons/simulate.png') no-repeat;
+}
+.icon-control{
+	background:url('icons/control.png') no-repeat;
+}
+.icon-mini-refresh{
+	background:url('icons/mini_refresh.png') no-repeat 3px 2px;
+}
+
+.icon-simulate-block{
+	background:url('icons/simulate_block.png') no-repeat;
+	                    
+}
+.icon-simulate-green{
+	background:url('icons/simulate_green.png') no-repeat;
+}
+.icon-simulate-over{
+	background:url('icons/simulate_over.png') no-repeat;
+}
+.icon-simulate-region{
+	background:url('icons/simulate_region.png') no-repeat;
+}
+
+.icon-analytic-period{
+	background:url('icons/analytic_period.png') no-repeat;
+}
+.icon-analytic-stream{
+	background:url('icons/analytic_stream.png') no-repeat;
+}
+
+.icon-error-history{
+	background:url('icons/error_history.png') no-repeat;
+}
+
+.icon-error-monitor{
+	background:url('icons/error_monitor.png') no-repeat;
+}
+.icon-error_maintain{
+	background:url('icons/error_maintain.png') no-repeat;
+}
+
+.icon-on-register{
+	background:url('icons/on_register.png') no-repeat;
+}
+.icon-on-sys{
+	background:url('icons/on_sys.png') no-repeat;
+}
+.icon-on-use{
+	background:url('icons/on_use.png') no-repeat ;
+}
+
+.icon-moniter-area{
+	background:url('icons/moniter_area.png') no-repeat;
+}
+.icon-moniter-common{
+	background:url('icons/moniter_common.png') no-repeat;
+}
+.icon-moniter-cross{
+	background:url('icons/moniter_cross.png') no-repeat ;
+}
+.icon-moniter-error{
+	background:url('icons/moniter_error.png') no-repeat;
+}
+.icon-moniter-green{
+	background:url('icons/moniter_green.png') no-repeat;
+}
+.icon-moniter-stream{
+	background:url('icons/moniter_stream.png') no-repeat;
+}
+.icon-moniter-task{
+	background:url('icons/moniter_task.png') no-repeat ;
+}
+
+.icon-control-area{
+	background:url('icons/control_area.png') no-repeat;
+}
+.icon-control-center{
+	background:url('icons/control_center.png') no-repeat;
+}
+.icon-control-day{
+	background:url('icons/control_day.png') no-repeat;
+}
+.icon-control-holi{
+	background:url('icons/control_holi.png') no-repeat;
+}
+.icon-control-lab{
+	background:url('icons/control_lab.png') no-repeat;
+}
+.icon-control-period{
+	background:url('icons/control_period.png') no-repeat;
+}
+.icon-control-phase{
+	background:url('icons/control_phase.png') no-repeat;
+}
+.icon-control-rec{
+	background:url('icons/control_rec.png') no-repeat;
+}
+.icon-control-route{
+	background:url('icons/control_route.png') no-repeat;
+}
+.icon-control-signal{
+	background:url('icons/control_signal.png') no-repeat;
+}
+.icon-control-sun{
+	background:url('icons/control_sun.png') no-repeat;
+}
+.icon-control-table{
+	background:url('icons/control_table.png') no-repeat;
+}
+.icon-control-trunk{
+	background:url('icons/control_trunk.png') no-repeat;
+}
+
+.icon-sys-basic{
+	background:url('icons/sys_basic.png') no-repeat;
+}
+.icon-sys-cross{
+	background:url('icons/sys_cross.png') no-repeat;
+}
+.icon-sys-crowd{
+	background:url('icons/sys_crowd.png') no-repeat;
+}
+.icon-sys-default{
+	background:url('icons/sys_default.png') no-repeat;
+}
+.icon-sys-gis{
+	background:url('icons/sys_gis.png') no-repeat;
+}
+.icon-sys-holiday{
+	background:url('icons/sys_holiday.png') no-repeat;
+}
+.icon-sys-log{
+	background:url('icons/sys_log.png') no-repeat;
+}
+.icon-sys-login{
+	background:url('icons/sys_login.png') no-repeat;
+}
+.icon-sys-road{
+	background:url('icons/sys_road.png') no-repeat;
+}
+.icon-sys-section{
+	background:url('icons/sys_section.png') no-repeat;
+}
+.icon-sys-special{
+	background:url('icons/sys_special.png') no-repeat;
+}
+.icon-sys-traffic{
+	background:url('icons/sys_traffic.png') no-repeat;
+}
+
+.icon-user-authority{
+	background:url('icons/user_authority.png') no-repeat;
+}
+.icon-user-group{
+	background:url('icons/user_group.png') no-repeat;
+}
+.icon-user-manager{
+	background:url('icons/user_manager.png') no-repeat;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

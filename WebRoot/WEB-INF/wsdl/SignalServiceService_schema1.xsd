@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://webservice/" targetNamespace="http://webservice/" version="1.0">
+
+  <xs:element name="GetStatusByIP" type="tns:GetStatusByIP"/>
+
+  <xs:element name="GetStatusByIPResponse" type="tns:GetStatusByIPResponse"/>
+
+  <xs:element name="GetStatusByIPs" type="tns:GetStatusByIPs"/>
+
+  <xs:element name="GetStatusByIPsResponse" type="tns:GetStatusByIPsResponse"/>
+
+  <xs:element name="SayHello" type="tns:SayHello"/>
+
+  <xs:element name="SayHelloResponse" type="tns:SayHelloResponse"/>
+
+  <xs:element name="SayHelloSMP2" type="tns:SayHelloSMP2"></xs:element>
+
+  <xs:element name="SayHelloSMP2Response" type="tns:SayHelloSMP2Response"></xs:element>
+
+  <xs:element name="GetSignalTimeCheckMode" type="tns:GetSignalTimeCheckMode"></xs:element>
+  <xs:element name="GetSignalTimeCheckModeResponse" type="tns:GetSignalTimeCheckModeResponse"></xs:element>
+
+  <xs:element name="SetSignalTimeCheckMode" type="tns:SetSignalTimeCheckMode"></xs:element>
+  <xs:element name="SetSignalTimeCheckModeResponse" type="tns:SetSignalTimeCheckModeResponse"></xs:element>
+
+  <xs:element name="SetSignalScheme" type="tns:SetSignalScheme"></xs:element>
+  <xs:element name="SetSignalSchemeResponse" type="tns:SetSignalSchemeResponse"></xs:element>
+
+  <xs:complexType name="GetStatusByIP">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="arg0" type="xs:string"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetStatusByIPResponse">
+    <xs:sequence>
+      <xs:element maxOccurs="unbounded" minOccurs="0" name="return" nillable="true" type="xs:string"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetStatusByIPs">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="arg0" type="xs:string"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="GetStatusByIPsResponse">
+    <xs:sequence>
+      <xs:element maxOccurs="unbounded" minOccurs="0" name="return" nillable="true" type="xs:string"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="SayHello">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="arg0" type="xs:string"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="SayHelloResponse">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="return" type="xs:string"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="SayHelloSMP2"></xs:complexType>
+
+  <xs:complexType name="SayHelloSMP2Response">
+	<xs:sequence>
+	  <xs:element minOccurs="0" name="return" type="xs:string"></xs:element>
+	</xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="GetSignalTimeCheckMode"></xs:complexType>
+  <xs:complexType name="GetSignalTimeCheckModeResponse">
+	<xs:sequence>
+		<xs:element minOccurs="0" name="return" type="xs:string"></xs:element>
+	</xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="SetSignalTimeCheckMode">
+  	<xs:sequence>
+		<xs:element minOccurs="0" name="arg0" type="xs:string"></xs:element>
+	</xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="SetSignalTimeCheckModeResponse">
+	<xs:sequence>
+		<xs:element minOccurs="0" name="arg0" type="xs:string"></xs:element>
+	</xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="SetSignalScheme">
+	<xs:sequence>
+		<xs:element minOccurs="0" name="arg0" type="xs:string"></xs:element>
+		<xs:element minOccurs="0" name="arg1" type="xs:string"></xs:element>
+	</xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="SetSignalSchemeResponse">
+	<xs:sequence>
+		<xs:element minOccurs="0" name="return" type="xs:string"></xs:element>
+	</xs:sequence>
+  </xs:complexType>
+</xs:schema>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE struts PUBLIC
+        "-//Apache Software Foundation//DTD Struts Configuration 2.0//EN"
+        "http://struts.apache.org/dtds/struts-2.5.dtd">
+<struts>
+	<package name="region" extends="default">
+		<action name="region" class="com.smp.sysSet.action.BasRegionAction">
+			<result name="insert">TrafficAreaList.jsp</result>
+			<result name="update">AreaEnter.jsp</result>
+			<result name="addpage" type="json"><param name="root">resultObj</param></result>
+			<result name="editpage" type="json"><param name="root">resultObj</param></result>
+			<result name="delete" type="json">
+				<param name="root">resultObj</param>
+			</result>
+			<result name="jsonarray" type="json">
+				<param name="root">resultArray</param>
+			</result>
+			<result name="jsonloadlist" type="json">
+				<param name="root">resultObj</param>
+			</result>
+			<result name="loadcross" type="json">
+				<param name="root">resultObj</param>
+			</result>
+			<result name="business" type="json">
+				<param name="root">resultObj</param>
+			</result>
+			<result name="jsonloadtree" type="json">
+				<param name="root">resultArray</param>
+			</result>
+            <result name="ok" type="json">
+					<param name="root">resultObj</param>
+				</result>
+		</action>		
+	</package>
+</struts>
+

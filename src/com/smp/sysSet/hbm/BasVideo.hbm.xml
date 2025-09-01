@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://www.hibernate.org/dtd/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+    <class name="com.smp.sysSet.domain.BasVideo" table="bas_video"  >
+        
+        <id name="itmeid" type="integer">
+            <column name="ITMEID" precision="6" scale="0" />
+            <generator class="sequence">
+             <param name="sequence">BAS_video_SEQ</param>
+            </generator>
+        </id>
+        <many-to-one name="basCross" class="com.smp.sysSet.domain.BasCross" fetch="select">
+             <column name="CROSSID" precision="6" scale="0" />
+        </many-to-one>
+        <property name="videoLocation">
+            <column name="VIDEOLOCATION" precision="22" scale="0"  />
+        </property>
+        <property name="seq" >
+            <column name="SEQ" precision="22" scale="0" />
+        </property>
+    </class>
+</hibernate-mapping>

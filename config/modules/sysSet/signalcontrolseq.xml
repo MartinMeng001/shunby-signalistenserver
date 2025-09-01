@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE struts PUBLIC
+        "-//Apache Software Foundation//DTD Struts Configuration 2.0//EN"
+        "http://struts.apache.org/dtds/struts-2.5.dtd">
+<struts>
+	<package name="signalcontrolseq" extends="default">
+		<action name="signalcontrolseq" class="com.smp.sysSet.action.SignalControlSeqAction">
+			<result name="listpage">XXXX.jsp</result>
+
+			<result name="jsonloadlist" type="json">
+				<param name="root">resultObj</param>
+			</result>
+			<result name="jsonenumcontroltype" type="json">
+				<param name="root">resultObj</param>
+			</result>
+			<result name="ok" type="json">
+				<param name="root">resultObj</param>
+			</result>
+
+			<result name="update"></result>
+			<result name="success">xxxList.jsp</result>
+			
+			<result name="vmssetpage">../../sysSet/AnnunciatorPreSet/SignalVMSContent.jsp</result>
+			<result name="phasesetpage">../../sysSet/AnnunciatorPreSet/prephase.jsp</result>
+			<result name="precedenceset" >../../sysSet/AnnunciatorPreSet/PrecedenceSet.jsp</result>
+		</action>
+	</package>
+</struts>

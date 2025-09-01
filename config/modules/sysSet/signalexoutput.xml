@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE struts PUBLIC
+        "-//Apache Software Foundation//DTD Struts Configuration 2.0//EN"
+        "http://struts.apache.org/dtds/struts-2.5.dtd">
+   <struts> 
+    <package name="signalexoutput" extends="default" >     
+		<action name="signalexoutput" class="com.smp.sysSet.action.SignalExoutputAction">
+ 			<result name="listpage">ExpandedOutput.jsp</result>
+ 			
+ 			<result name="jsonloadlist" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 
+			<result name="jsonbusiness" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 
+			  <result name="update" type="json"><param name="root">resultObj</param></result>			 
+			  
+			<result name="success">ExpandedOutput.jsp</result>
+			<result name="ok" type="json">
+				<param name="root">resultObj</param>
+			</result>
+		</action>			
+    </package>    
+</struts>

@@ -1,0 +1,70 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://www.hibernate.org/dtd/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+
+<class 
+    name="com.smp.sysSet.domain.TrajectoryPoint" 
+    table="TRAJECTORY_POINT"
+>
+    <id
+        name="pointId"
+        type="java.lang.Long"
+        column="POINT_ID"
+    >
+        <generator class="sequence">
+            <param name="sequence">SEQ_TRAJECTORY_POINT</param>
+        </generator>
+    </id>
+
+    <property
+        name="trajectoryId"
+        type="java.lang.Long"
+        column="TRAJECTORY_ID"
+        not-null="true"
+        length="19"
+    />
+    <property
+        name="sequenceNum"
+        type="int"
+        column="SEQUENCE_NUM"
+        not-null="true"
+        length="10"
+    />
+    <property
+        name="latitude"
+        type="big_decimal"
+        column="LATITUDE"
+        not-null="true"
+        precision="22"
+        scale="16"
+    />
+    <property
+        name="longitude"
+        type="big_decimal"
+        column="LONGITUDE"
+        not-null="true"
+        precision="22"
+        scale="16"
+    />
+    <property
+        name="version"
+        type="int"
+        column="VERSION"
+        not-null="true"
+        length="10"
+    />
+
+    <!-- 添加外键关联 -->
+    <many-to-one
+        name="trajectoryMain"
+        class="com.smp.sysSet.domain.TrajectoryMain"
+        column="TRAJECTORY_ID"
+        not-null="true"
+        insert="false"
+        update="false"
+    />
+</class>
+</hibernate-mapping>

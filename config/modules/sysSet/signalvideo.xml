@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE struts PUBLIC
+        "-//Apache Software Foundation//DTD Struts Configuration 2.0//EN"
+        "http://struts.apache.org/dtds/struts-2.5.dtd">
+<struts>
+	<package name="signalvideo" extends="default">
+		<action name="signalvideo" class="com.smp.sysSet.action.SignalVideoAction">
+			<result name="listpage">VideoSettings.jsp</result>
+			<result name="jsonloadlist" type="json">
+				<param name="root">resultObj</param>
+			</result>
+			<result name="update"></result>
+			<result name="success">VideoSettings.jsp</result>
+
+			<result name="loadjsonlist" type="json">
+				<param name="root">resultObj</param>
+			</result>
+			<result name="loadjsoninit" type="json">
+				<param name="root">resultObj</param>
+			</result>
+			<result name="loadjsonbusiness" type="json">
+				<param name="root">resultObj</param>
+			</result>
+			<result name="ok" type="json">
+				<param name="root">resultObj</param>
+			</result>
+		</action>
+	</package>
+</struts>

@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE struts PUBLIC
+        "-//Apache Software Foundation//DTD Struts Configuration 2.0//EN"
+        "http://struts.apache.org/dtds/struts-2.5.dtd">
+   <struts> 
+    <package name="coordinationlinemanage" extends="default" >     
+		<action name="coordinationlinemanage" class="com.smp.sysSet.action.CoordinationLineManageAction">
+ 			<result name="listpage">mainLineList.jsp</result>
+ 			<result name="addpage"> addMainLine.jsp</result>
+ 			<result name="editpage">addMainLine.jsp</result>
+ 			
+ 			<result name="jsonloadlist" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 
+			<result name="jsonbusiness" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 
+			<result name="loadlist" ></result>		
+			<result name="business" ></result>		
+			
+			<result name="insert">mainLineList.jsp</result>			
+			<result name="update">mainLineList.jsp</result>			
+			<result name="delete" type="json"><param name="root"></param></result>			
+			<result name="repaint" type="json"><param name="root"></param></result>			 
+			      
+			<result name="success">mainLineList.jsp</result>
+			
+			<result name="loadroute" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 
+			 <result name="preparedata" type="json">
+			         <param name="root">resultObj</param>
+			 </result>
+		</action>			
+		
+			
+		
+		<action name="coorregionmanager" class="com.smp.sysSet.action.CoorregionManageAction">
+ 			<result name="listpage">areaList.jsp</result>
+ 			<result name="addpage">areaEdit.jsp</result>
+ 			<result name="editpage">areaEdit.jsp</result>
+ 			
+ 			<result name="jsonloadlist" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 
+			<result name="jsonbusiness" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 
+			<result name="loadlist" ></result>		
+			<result name="business" ></result>		
+			
+			<result name="insert">areaList.jsp</result>			
+			<result name="update">areaList.jsp</result>			
+			<result name="delete"  type="json"><param name="root"></param></result>			
+			<result name="repaint"  type="json"><param name="root"></param></result>			 
+			      
+			<result name="success">areaList.jsp</result>
+		</action>	
+		
+		<action name="speciallinemanage" class="com.smp.sysSet.action.SpecialLineManageAction">
+ 			<result name="listpage">guardLineList.jsp</result>
+ 			<result name="addpage">guardEdit.jsp</result>
+ 			<result name="editpage">guardEdit.jsp</result>
+ 			<result name="handpage">HandguardEdit.jsp</result>
+ 			<result name="jsonloadlist" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 
+			<result name="jsonbusiness" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 
+			<result name="loadlist" ></result>		
+			<result name="business" ></result>		
+			
+			<result name="insert">guardLineList.jsp</result>			
+			<result name="update">guardLineList.jsp</result>			
+			<result name="delete" type="json"><param name="root"></param></result>			
+			<result name="repaint" type="json"><param name="root"></param></result>			 
+			      
+			<result name="success">guardLineList.jsp</result>
+		    <result name="preparedata" type="json">
+			         <param name="root">resultObj</param>
+			 </result>
+		</action>
+		
+		<action name="coordinationlineperiod" class="com.smp.sysSet.action.CoordinationLinePeriodAction">
+ 			<result name="listpage">TrunkLineHarmonize.jsp</result>
+ 		    <result name="jsonloadlist" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 
+ 			
+ 			<result name="editpage">TrunkLineHarmonize.jsp</result>
+ 			<result name="jsoninit" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 
+			<result name="jsonloadinitholiday" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 
+			<result name="jsonperiodbyweek" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 
+			<result name="jsonperiodbyspecial" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 
+			<result name="jsonperiodbyholiday" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 			
+	        <result name="jsonarray" type="json">
+				<param name="root">resultArray</param>
+			</result>
+			
+			<result name="saveholidayperiod" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 					
+			<result name="savespecialperiod" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 				
+			<result name="saveweekperiod" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 			
+			 
+			      
+			<result name="success">TrunkLineHarmonize.jsp</result>
+		</action>
+		
+		<action name="coordinationlineperiodcontrol" class="com.smp.sysSet.action.CoordinationLinePeriodControlAction">
+ 			<result name="listpage">TrunkLineHarmonizeScheme.jsp</result>
+ 		    <result name="jsonloadlist" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 
+ 			
+ 			<result name="editpage">TrunkLineHarmonizeScheme.jsp</result>
+ 			<result name="jsoninit" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 
+			<result name="jsonloadinitholiday" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 
+			<result name="jsonperiodbyweek" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 
+			<result name="jsonperiodbyspecial" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 
+			<result name="jsonperiodbyholiday" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 			
+			<result name="jsonbusiness" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 
+			<result name="ok" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 
+			<result name="insert"></result>		
+			 
+			      
+			<result name="success"></result>
+		</action>
+		
+		<action name="coordinationLinesim" class="com.smp.sysSet.action.CoordinationLinesimAction">
+ 			<result name="listpage">TrunkLineSimulationShow.jsp</result>
+ 		    <result name="jsonloadlist" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 
+ 			<result name="jsoninit" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 
+			<result name="jsonloadspeed" type="json" >
+			         <param name="root">resultArray</param>
+			</result> 
+			<result name="jsonloadcontrol" type="json" >
+			         <param name="root">resultObj</param>
+			</result>					
+			<result name="insert"></result>			
+				
+			<result name="simanalysis">TrunkLineSimulation.jsp</result>	
+			<result name="jsonloadsim" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 			
+			 
+			      
+			<result name="success">TrunkLineSimulationShow.jsp</result>
+		</action>
+		
+		<action name="coorregionperiod" class="com.smp.sysSet.action.CoorregionPeriodAction">
+ 			<result name="listpage">RegionHarmonizeSet.jsp</result>
+ 		    <result name="jsonloadlist" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 
+ 			
+ 			<result name="editpage">RegionHarmonizeSet.jsp</result>
+ 			<result name="jsoninit" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 
+			<result name="jsonloadinitholiday" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 
+			<result name="jsonperiodbyweek" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 
+			<result name="jsonperiodbyspecial" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 
+			<result name="jsonperiodbyholiday" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 			
+	
+			
+			<result name="saveholidayperiod"></result>			
+			<result name="savespecialperiod"></result>			
+			<result name="saveweekperiod"></result>			
+			 
+			      
+			<result name="success">TrunkLineHarmonize.jsp</result>
+		</action>
+		
+		<action name="coorregionperiodcontrol" class="com.smp.sysSet.action.CoorregionPeriodControlAction">
+ 			<result name="listpage">RegionHarmonizeScheme.jsp</result>
+ 		    <result name="jsonloadlist" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 
+ 			
+ 			<result name="editpage">RegionHarmonizeScheme.jsp</result>
+ 			<result name="jsoninit" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 
+			<result name="jsonloadinitholiday" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 
+			<result name="jsonperiodbyweek" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 
+			<result name="jsonperiodbyspecial" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 
+			<result name="jsonperiodbyholiday" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 			
+			<result name="jsonbusiness" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 
+			<result name="ok" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 
+			
+			<result name="insert"></result>		
+			 
+			      
+			<result name="success"></result>
+		</action>
+		
+		<action name="coorregionsim" class="com.smp.sysSet.action.CoorregionsimAction">
+ 			<result name="listpage">xxxx.jsp</result>
+ 		    <result name="jsonloadlist" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 
+ 			<result name="jsoninit" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 
+			<result name="jsonloadspeed" type="json" >
+			         <param name="root">resultArray</param>
+			</result> 
+			<result name="jsonloadcontrol" type="json" >
+			         <param name="root">resultObj</param>
+			</result>					
+			<result name="insert"></result>			
+				
+			<result name="simanalysis">xxxxxxx.jsp</result>	
+			<result name="jsonloadsim" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 			
+			 
+			      
+			<result name="success">TrunkLineSimulationShow.jsp</result>
+		</action>
+					
+		<action name="speciallinecontrol" class="com.smp.sysSet.action.SpecialLineControlAction">
+ 			
+			<result name="jsonbusiness" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 			
+			<result name="business" ></result>		
+			
+			<result name="insert">xxxList.jsp</result>			
+			<result name="update">xxxList.jsp</result>		
+			<result name="jsoninit" type="json" >
+			         <param name="root">resultObj</param>
+			</result> 	 
+			      
+			<result name="success">xxxList.jsp</result>
+		</action>				
+    </package>    
+</struts>

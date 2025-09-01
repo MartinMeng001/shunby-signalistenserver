@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE struts PUBLIC
+        "-//Apache Software Foundation//DTD Struts Configuration 2.0//EN"
+        "http://struts.apache.org/dtds/struts-2.5.dtd">
+   <struts> 
+    <package name="mapgeo" extends="default" >     
+       	     <action name="mapgeo" class="com.smp.sysSet.action.BasMapgeographAction">
+       	    	 <result name="listpage">gisDiagramList.jsp</result>
+				 <result name="addpage" type="json" ><param name="root">resultObj</param></result>          
+				 <result name="editpage" type="json"><param name="root">resultObj</param></result>				 
+				 <result name="success">gisDiagramList.jsp</result>
+				 <result name="insert">gisDiagramList.jsp</result>
+				 <result name="update">gisDiagramList.jsp</result>	
+				 <result name="delete"></result>				 
+				 <result name="jsonloadlist" type="json" >
+				 <param name="root">resultObj</param>
+				 </result>        
+				 <result name="business">gisDiagramEdit.jsp</result>	
+				  <result name="ok" type="json">
+					<param name="root">resultObj</param>
+				</result>
+			</action>
+    </package>    
+</struts>
+
+
+
+

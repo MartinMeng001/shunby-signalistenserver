@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE struts PUBLIC
+        "-//Apache Software Foundation//DTD Struts Configuration 2.0//EN"
+        "http://struts.apache.org/dtds/struts-2.5.dtd">
+   <struts> 
+    <package name="speriod" extends="default" >     
+       	    <action name="speriod" class="com.smp.sysSet.action.BasSpecialperiodAction" >
+				 <result name="listpage">specialIntervalList.jsp</result>
+				 <result name="addpage" type="json" >	<param name="root">resultObj</param>			         
+				 </result>          
+				 <result name="editpage" type="json"><param name="root">resultObj</param></result>
+				 
+				 <result name="success">specialIntervalList.jsp</result>
+				 <result name="insert" type="json"><param name="root">resultObj</param></result>	
+				  <result name="update" type="json"><param name="root">resultObj</param></result>	
+				 <result name="delete" type="json"><param name="root">resultObj</param></result>
+				 
+				 <result name="jsonloadlist" type="json" >
+				         <param name="root">resultObj</param>
+				 </result>     
+				  <result name="ok" type="json" >
+				         <param name="root">resultObj</param>
+				 </result>    
+				 <result name="business" >
+				 specilIntervalEdit.jsp
+				 </result>	
+			 	
+			</action>
+    </package>    
+</struts>
+

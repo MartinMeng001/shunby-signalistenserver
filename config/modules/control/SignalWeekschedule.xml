@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE struts PUBLIC
+        "-//Apache Software Foundation//DTD Struts Configuration 2.0//EN"
+        "http://struts.apache.org/dtds/struts-2.5.dtd">
+   <struts> 
+    <package name="SignalWeekschedule" extends="default" >     
+       	   	<action name="SignalWeekschedule" class="com.smp.sysSet.action.SignalWeekscheduleAction" >
+				 <result name="listpage">DaySchedulingScheme.jsp</result>				 
+				 
+				 <result name="jsonloadlist" type="json" >
+				         <param name="root">resultObj</param>
+				 </result> 	
+				 <result name="update" type="json" >
+				         <param name="root">resultObj</param>
+				 </result>  
+				 <result name="success"></result>
+				 <result name="ok" type="json">
+					<param name="root">resultObj</param>
+				 </result>
+				 <result name="load">../../Control/SignalControl/DaySchedulingScheme.jsp</result>  		 	
+			</action>	
+    </package>    
+</struts>
+

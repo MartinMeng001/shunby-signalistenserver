@@ -1,0 +1,35 @@
+ .showTable {  
+            border: 1px solid #B1CDE3;  
+            padding:0;   
+            border-collapse: collapse;  
+        }  
+          
+.showTable  td {  
+            border: 1px solid #B1CDE3;  
+            background: #fff;  
+            font-size:12px;  
+            padding: 3px 3px 3px 8px;  
+            color: #4f6b72;  
+      }  
+      
+ .showArea {
+	width: 100%;
+	margin: 0;
+	padding: 0;
+	border: 1px solid #869DAB;
+}
+
+.headerTitle
+{
+	line-height: 21px;
+	font-size: 14px;
+	font-weight: bold;
+	color: #000000;
+}
+.botomTable
+{
+	position: absolute;
+     bottom: 20px;
+}
+
+

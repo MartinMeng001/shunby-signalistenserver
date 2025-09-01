@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE struts PUBLIC
+        "-//Apache Software Foundation//DTD Struts Configuration 2.0//EN"
+        "http://struts.apache.org/dtds/struts-2.5.dtd">
+   <struts> 
+
+    <package name="sysSet" extends="default">    
+			<action name="*Holiday" class="com.smp.sysSet.action.holidayAction" method="{1}">
+				 <result name="listpage">holidayList.jsp</result>
+				<result name="insert">holidayList.jsp</result>
+				 <result name="addpage" type="json" >
+				 <param name="root"></param>
+				 </result>          
+				 <result name="editpage" type="json"><param name="root"></param></result>
+				 
+				 <result name="success">holidayList.jsp</result>
+				 <result name="update">holidayList.jsp</result>
+				 
+				 <result name="jsonloadlist" type="json" >
+				         <param name="root">resultObj</param>
+				 </result>  
+				 <result name="ok" type="json" >
+				         <param name="root">resultObj</param>
+				 </result>       
+				 <result name="business">holidayUpdate.jsp</result> 
+			 	
+			</action>
+			<action name="SignalVideo" class="com.smp.sysSet.action.SignalVideoAction" >
+				 <result name="listpage">xxxList.jsp</result>
+				<result name="insert">xxxList.jsp</result>
+				 <result name="addpage" type="json" >	<param name="root"></param>			         
+				 </result>          
+				 <result name="editpage" type="json"><param name="root"></param>	</result>
+				 
+				 <result name="success">xxxList.jsp</result>
+				 <result name="update">xxxList.jsp</result>
+				 
+				 <result name="jsonloadlist" type="json" >
+				         <param name="root">resultObj</param>
+				 </result>        
+				 <result name="business">xxxEdit.jsp</result> 
+			 	
+			</action>
+   		   <action name="Signalevent1" class="com.smp.sysSet.action.SignaleventAction" >
+				 <result name="alertpage">xxxList.jsp</result>
+				 <result name="historypage">xxxList.jsp</result>
+				 <result name="signalpage">Liststoppage.jsp</result>				 
+				 <result name="alljsonlist" type="json" >
+				         <param name="root">resultObj</param>
+				 </result>        
+				 <result name="dayjsonlist" type="json" >
+				         <param name="root">resultObj</param>
+				 </result> 				 
+				 <result name="conditionjsonlist" type="json" >
+				         <param name="root">resultObj</param>
+				 </result>        
+				 <result name="sigjsonlist" type="json" >
+				         <param name="root">resultObj</param>
+				 </result> 
+				 <result name="typejsonlist" type="json" >
+				         <param name="root">resultObj</param>
+				 </result> 
+				 <result name="actualsigjsonlist" type="json" >
+				         <param name="root">resultObj</param>
+				 </result> 
+				 <result name="actualsigclear" type="json" >
+				         <param name="root">resultObj</param>
+				 </result> 
+			</action>
+			
+			
+			<action name="MapList" class="com.smp.sysSet.action.diagramMapAction">
+			 <result name="routeSuccess">SectionsList.jsp</result>
+			 <result name="success" type="json">
+			         <param name="root">resultArray</param>
+			 </result> 
+
+			 </action>	
+		    <action name="*Cross" class="com.smp.sysSet.action.BasCrossAction" method="{1}">
+			   <result name="success"></result>
+			 </action>
+			 <action name="findById" class="com.smp.sysSet.action.BasCrossAction" method="findById">
+			 <result name="success" type="json">
+			      <param name="root">resultObj</param>
+			 </result> 
+			 </action>
+			 <action name="GetCrosslist" class="com.smp.sysSet.action.BasCrossAction" method="findAll">
+			 <result name="success" type="json">
+			         <param name="root">resultObj</param>
+			 </result> 
+			 </action>
+			  <action name="ModelListee" class="com.smp.sysSet.action.BasCrossAction" method="ModelList">
+			  <result name="updatesuccess">IntersectionList.jsp</result>
+			 <result name="success" type="json">
+			         <param name="root">resultObj</param>
+			 </result> 
+			 </action>
+			 
+			 
+			 <action name="trafficlevel" class="com.smp.sysSet.action.TrafficLevelAction">
+				 <result name="success" type="json">
+				         <param name="root">resultObj</param>
+				 </result> 
+
+			 </action>	
+		
+
+    </package>
+    
+</struts>

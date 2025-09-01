@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE struts PUBLIC
+        "-//Apache Software Foundation//DTD Struts Configuration 2.0//EN"
+        "http://struts.apache.org/dtds/struts-2.5.dtd">
+   <struts> 
+    <package name="Signalscheme" extends="default" > 
+			<action name="Signalscheme" class="com.smp.sysSet.action.SignalschemeAction" >
+				 <result name="listpage">xxxList.jsp</result>				 
+				 
+				 <result name="jsonloadlist" type="json" >
+				         <param name="root">resultObj</param>
+				 </result> 				 
+				 <result name="jsonbusiness" type="json" >
+				         <param name="root">resultObj</param>
+				 </result> 				 
+				 
+				 <result name="update" type="json" >
+				         <param name="root">resultObj</param>
+				 </result>  
+				 
+				 <result name="delete" type="json" >
+				         <param name="root">resultObj</param>
+				 </result>  
+				 
+				 <result name="select" type="json" >
+				         <param name="root">resultObj</param>
+				 </result>  	
+				 <result name="ok" type="json">
+					<param name="root">resultObj</param>
+				 </result>		 	
+			</action>
+						
+    </package>    
+</struts>
+

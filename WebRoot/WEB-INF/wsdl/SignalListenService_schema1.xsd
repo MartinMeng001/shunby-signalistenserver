@@ -1,0 +1,4862 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+	xmlns:tns="http://webservice/" targetNamespace="http://webservice/"
+	version="1.0">
+
+<!-- Common interface Start -->
+	<xs:element name="UpdateOneCross" type="tns:UpdateOneCross" />
+	<xs:element name="UpdateOneCrossResponse" type="tns:UpdateOneCrossResponse" />	
+	<xs:complexType name="UpdateOneCross">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="UpdateOneCrossResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+<!-- Common interface End -->
+<!-- ExtendUnit interface Start -->
+	<xs:element name="AutoGuardLineAction" type="tns:AutoGuardLineAction" />
+	<xs:element name="AutoGuardLineActionResponse" type="tns:AutoGuardLineActionResponse" />	
+	<xs:complexType name="AutoGuardLineAction">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="AutoGuardLineActionResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+<!-- ExtendUnit interface End -->
+<!-- Jari interface Start -->
+	<xs:element name="QueryLaneParamsJari" type="tns:QueryLaneParamsJari" />
+	<xs:element name="QueryLaneParamsJariResponse" type="tns:QueryLaneParamsJariResponse" />	
+	<xs:complexType name="QueryLaneParamsJari">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="QueryLaneParamsJariResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+
+	<xs:element name="SetLaneParamsJari" type="tns:SetLaneParamsJari" />
+	<xs:element name="SetLaneParamsJariResponse" type="tns:SetLaneParamsJariResponse" />	
+	<xs:complexType name="SetLaneParamsJari">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SetLaneParamsJariResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+    <xs:element name="QueryPhaseCrashJari" type="tns:QueryPhaseCrashJari" />
+	<xs:element name="QueryPhaseCrashJariResponse" type="tns:QueryPhaseCrashJariResponse" />	
+	<xs:complexType name="QueryPhaseCrashJari">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="QueryPhaseCrashJariResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+    <xs:element name="SetPhaseCrashJari" type="tns:SetPhaseCrashJari" />
+	<xs:element name="SetPhaseCrashJariResponse" type="tns:SetPhaseCrashJariResponse" />	
+	<xs:complexType name="SetPhaseCrashJari">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SetPhaseCrashJariResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+    <xs:element name="QueryPhaseParamsJari" type="tns:QueryPhaseParamsJari" />
+	<xs:element name="QueryPhaseParamsJariResponse" type="tns:QueryPhaseParamsJariResponse" />	
+	<xs:complexType name="QueryPhaseParamsJari">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="QueryPhaseParamsJariResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+    <xs:element name="SetPhaseParamsJari" type="tns:SetPhaseParamsJari" />
+	<xs:element name="SetPhaseParamsJariResponse" type="tns:SetPhaseParamsJariResponse" />	
+	<xs:complexType name="SetPhaseParamsJari">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SetPhaseParamsJariResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+    <xs:element name="QueryScheduleJari" type="tns:QueryScheduleJari" />
+	<xs:element name="QueryScheduleJariResponse" type="tns:QueryScheduleJariResponse" />	
+	<xs:complexType name="QueryScheduleJari">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="QueryScheduleJariResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+    <xs:element name="SetScheduleJari" type="tns:SetScheduleJari" />
+	<xs:element name="SetScheduleJariResponse" type="tns:SetScheduleJariResponse" />	
+	<xs:complexType name="SetScheduleJari">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SetScheduleJariResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	
+    <xs:element name="ClearScheduleJari" type="tns:ClearScheduleJari" />
+	<xs:element name="ClearScheduleJariResponse" type="tns:ClearScheduleJariResponse" />	
+	<xs:complexType name="ClearScheduleJari">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="ClearScheduleJariResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+
+    <xs:element name="QuerySchemeParamJari" type="tns:QuerySchemeParamJari" />
+	<xs:element name="QuerySchemeParamJariResponse" type="tns:QuerySchemeParamJariResponse" />	
+	<xs:complexType name="QuerySchemeParamJari">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="QuerySchemeParamJariResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+    <xs:element name="SetSchemeParamJari" type="tns:SetSchemeParamJari" />
+	<xs:element name="SetSchemeParamJariResponse" type="tns:SetSchemeParamJariResponse" />	
+	<xs:complexType name="SetSchemeParamJari">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SetSchemeParamJariResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+    <xs:element name="QuerySchemeTableJari" type="tns:QuerySchemeTableJari" />
+	<xs:element name="QuerySchemeTableJariResponse" type="tns:QuerySchemeTableJariResponse" />	
+	<xs:complexType name="QuerySchemeTableJari">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="QuerySchemeTableJariResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+    <xs:element name="SetSchemeTableJari" type="tns:SetSchemeTableJari" />
+	<xs:element name="SetSchemeTableJariResponse" type="tns:SetSchemeTableJariResponse" />	
+	<xs:complexType name="SetSchemeTableJari">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SetSchemeTableJariResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+    <xs:element name="QuerySignalTimeJari" type="tns:QuerySignalTimeJari" />
+	<xs:element name="QuerySignalTimeJariResponse" type="tns:QuerySignalTimeJariResponse" />	
+	<xs:complexType name="QuerySignalTimeJari">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="QuerySignalTimeJariResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+    <xs:element name="SetSignalTimeJari" type="tns:SetSignalTimeJari" />
+	<xs:element name="SetSignalTimeJariResponse" type="tns:SetSignalTimeJariResponse" />	
+	<xs:complexType name="SetSignalTimeJari">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SetSignalTimeJariResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	
+    <xs:element name="QueryCommonParamJari" type="tns:QueryCommonParamJari" />
+	<xs:element name="QueryCommonParamJariResponse" type="tns:QueryCommonParamJariResponse" />	
+	<xs:complexType name="QueryCommonParamJari">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="QueryCommonParamJariResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+    <xs:element name="SetCommonParamJari" type="tns:SetCommonParamJari" />
+	<xs:element name="SetCommonParamJariResponse" type="tns:SetCommonParamJariResponse" />	
+	<xs:complexType name="SetCommonParamJari">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SetCommonParamJariResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>		
+
+    <xs:element name="QueryStageJari" type="tns:QueryStageJari" />
+	<xs:element name="QueryStageJariResponse" type="tns:QueryStageJariResponse" />	
+	<xs:complexType name="QueryStageJari">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="QueryStageJariResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+    <xs:element name="SetStageJari" type="tns:SetStageJari" />
+	<xs:element name="SetStageJariResponse" type="tns:SetStageJariResponse" />	
+	<xs:complexType name="SetStageJari">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SetStageJariResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+    <xs:element name="QueryDayplanJari" type="tns:QueryDayplanJari" />
+	<xs:element name="QueryDayplanJariResponse" type="tns:QueryDayplanJariResponse" />	
+	<xs:complexType name="QueryDayplanJari">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="QueryDayplanJariResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+    <xs:element name="SetDayplanJari" type="tns:SetDayplanJari" />
+	<xs:element name="SetDayplanJariResponse" type="tns:SetDayplanJariResponse" />	
+	<xs:complexType name="SetDayplanJari">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SetDayplanJariResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+<!-- Jari interface End -->
+
+<!-- Hisense interface Start-->
+    <xs:element name="queryAllConfigHisense" type="tns:queryAllConfigHisense" />
+	<xs:element name="queryAllConfigHisenseResponse" type="tns:queryAllConfigHisenseResponse" />	
+	<xs:complexType name="queryAllConfigHisense">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="queryAllConfigHisenseResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	
+    <xs:element name="queryDayPlanHisense" type="tns:queryDayPlanHisense" />
+	<xs:element name="queryDayPlanHisenseResponse" type="tns:queryDayPlanHisenseResponse" />	
+	<xs:complexType name="queryDayPlanHisense">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="queryDayPlanHisenseResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+    <xs:element name="setDayPlanHisense" type="tns:setDayPlanHisense" />
+	<xs:element name="setDayPlanHisenseResponse" type="tns:setDayPlanHisenseResponse" />	
+	<xs:complexType name="setDayPlanHisense">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="setDayPlanHisenseResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+    <xs:element name="queryScheduleHisense" type="tns:queryScheduleHisense" />
+	<xs:element name="queryScheduleHisenseResponse" type="tns:queryScheduleHisenseResponse" />	
+	<xs:complexType name="queryScheduleHisense">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="queryScheduleHisenseResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+    <xs:element name="setScheduleHisense" type="tns:setScheduleHisense" />
+	<xs:element name="setScheduleHisenseResponse" type="tns:setScheduleHisenseResponse" />	
+	<xs:complexType name="setScheduleHisense">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="setScheduleHisenseResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+    <xs:element name="actionStopPhaseHisense" type="tns:actionStopPhaseHisense" />
+	<xs:element name="actionStopPhaseHisenseResponse" type="tns:actionStopPhaseHisenseResponse" />	
+	<xs:complexType name="actionStopPhaseHisense">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="actionStopPhaseHisenseResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+    <xs:element name="queryStrategyConfigHisense" type="tns:queryStrategyConfigHisense" />
+	<xs:element name="queryStrategyConfigHisenseResponse" type="tns:queryStrategyConfigHisenseResponse" />	
+	<xs:complexType name="queryStrategyConfigHisense">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="queryStrategyConfigHisenseResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+    <xs:element name="setStrategyConfigHisense" type="tns:setStrategyConfigHisense" />
+	<xs:element name="setStrategyConfigHisenseResponse" type="tns:setStrategyConfigHisenseResponse" />	
+	<xs:complexType name="setStrategyConfigHisense">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="setStrategyConfigHisenseResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+    <xs:element name="queryUnitParamsHisense" type="tns:queryUnitParamsHisense" />
+	<xs:element name="queryUnitParamsHisenseResponse" type="tns:queryUnitParamsHisenseResponse" />	
+	<xs:complexType name="queryUnitParamsHisense">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="queryUnitParamsHisenseResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+    <xs:element name="setUnitParamsHisense" type="tns:setUnitParamsHisense" />
+	<xs:element name="setUnitParamsHisenseResponse" type="tns:setUnitParamsHisenseResponse" />	
+	<xs:complexType name="setUnitParamsHisense">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="setUnitParamsHisenseResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	
+    <xs:element name="queryChannelInfoHisense" type="tns:queryChannelInfoHisense" />
+	<xs:element name="queryChannelInfoHisenseResponse" type="tns:queryChannelInfoHisenseResponse" />	
+	<xs:complexType name="queryChannelInfoHisense">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="queryChannelInfoHisenseResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>							
+<!-- Hisense interface End -->
+
+<!-- Hk interface Start-->
+    <xs:element name="getControlModeHK" type="tns:getControlModeHK" />
+	<xs:element name="getControlModeHKResponse" type="tns:getControlModeHKResponse" />	
+	<xs:complexType name="getControlModeHK">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getControlModeHKResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+    <xs:element name="setControlModeHK" type="tns:setControlModeHK" />
+	<xs:element name="setControlModeHKResponse" type="tns:setControlModeHKResponse" />	
+	<xs:complexType name="setControlModeHK">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="setControlModeHKResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+    <xs:element name="getCurPhaseNameHK" type="tns:getCurPhaseNameHK" />
+	<xs:element name="getCurPhaseNameHKResponse" type="tns:getCurPhaseNameHKResponse" />	
+	<xs:complexType name="getCurPhaseNameHK">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getCurPhaseNameHKResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	
+    <xs:element name="getCurSchemeNameHK" type="tns:getCurSchemeNameHK" />
+	<xs:element name="getCurSchemeNameHKResponse" type="tns:getCurSchemeNameHKResponse" />	
+	<xs:complexType name="getCurSchemeNameHK">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getCurSchemeNameHKResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+    <xs:element name="guardControlHK" type="tns:guardControlHK" />
+	<xs:element name="guardControlHKResponse" type="tns:guardControlHKResponse" />	
+	<xs:complexType name="guardControlHK">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="guardControlHKResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>		
+
+    <xs:element name="rebootHkDeviceHK" type="tns:rebootHkDeviceHK" />
+	<xs:element name="rebootHkDeviceHKResponse" type="tns:rebootHkDeviceHKResponse" />	
+	<xs:complexType name="rebootHkDeviceHK">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="rebootHkDeviceHKResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+	<xs:element name="resetHkDeviceHK" type="tns:resetHkDeviceHK" />
+	<xs:element name="resetHkDeviceHKResponse" type="tns:resetHkDeviceHKResponse" />	
+	<xs:complexType name="resetHkDeviceHK">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="resetHkDeviceHKResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+    <xs:element name="readyConfigFileHK" type="tns:readyConfigFileHK" />
+	<xs:element name="readyConfigFileHKResponse" type="tns:readyConfigFileHKResponse" />	
+	<xs:complexType name="readyConfigFileHK">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="readyConfigFileHKResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+    <xs:element name="writeConfigFileHK" type="tns:writeConfigFileHK" />
+	<xs:element name="writeConfigFileHKResponse" type="tns:writeConfigFileHKResponse" />	
+	<xs:complexType name="writeConfigFileHK">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="writeConfigFileHKResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+    <xs:element name="stopConfigFileHK" type="tns:stopConfigFileHK" />
+	<xs:element name="stopConfigFileHKResponse" type="tns:stopConfigFileHKResponse" />	
+	<xs:complexType name="stopConfigFileHK">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="stopConfigFileHKResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="updateAccessPermitHK" type="tns:updateAccessPermitHK" />
+	<xs:element name="updateAccessPermitHKResponse" type="tns:updateAccessPermitHKResponse" />	
+	<xs:complexType name="updateAccessPermitHK">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="updateAccessPermitHKResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+    <xs:element name="setChannelNameHK" type="tns:setChannelNameHK" />
+	<xs:element name="setChannelNameHKResponse" type="tns:setChannelNameHKResponse" />	
+	<xs:complexType name="setChannelNameHK">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="setChannelNameHKResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+    <xs:element name="setChannelTableHK" type="tns:setChannelTableHK" />
+	<xs:element name="setChannelTableHKResponse" type="tns:setChannelTableHKResponse" />	
+	<xs:complexType name="setChannelTableHK">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="setChannelTableHKResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+    <xs:element name="setCountdownParamHK" type="tns:setCountdownParamHK" />
+	<xs:element name="setCountdownParamHKResponse" type="tns:setCountdownParamHKResponse" />	
+	<xs:complexType name="setCountdownParamHK">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="setCountdownParamHKResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+    <xs:element name="setDayPlanHK" type="tns:setDayPlanHK" />
+	<xs:element name="setDayPlanHKResponse" type="tns:setDayPlanHKResponse" />	
+	<xs:complexType name="setDayPlanHK">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="setDayPlanHKResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+    <xs:element name="setDetectParamHK" type="tns:setDetectParamHK" />
+	<xs:element name="setDetectParamHKResponse" type="tns:setDetectParamHKResponse" />	
+	<xs:complexType name="setDetectParamHK">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="setDetectParamHKResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+    <xs:element name="setFollowPhaseTableHK" type="tns:setFollowPhaseTableHK" />
+	<xs:element name="setFollowPhaseTableHKResponse" type="tns:setFollowPhaseTableHKResponse" />	
+	<xs:complexType name="setFollowPhaseTableHK">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="setFollowPhaseTableHKResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+    <xs:element name="setPhaseTableHK" type="tns:setPhaseTableHK" />
+	<xs:element name="setPhaseTableHKResponse" type="tns:setPhaseTableHKResponse" />	
+	<xs:complexType name="setPhaseTableHK">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="setPhaseTableHKResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+    <xs:element name="setScheduleHK" type="tns:setScheduleHK" />
+	<xs:element name="setScheduleHKResponse" type="tns:setScheduleHKResponse" />	
+	<xs:complexType name="setScheduleHK">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="setScheduleHKResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+    <xs:element name="setSchemeHK" type="tns:setSchemeHK" />
+	<xs:element name="setSchemeHKResponse" type="tns:setSchemeHKResponse" />	
+	<xs:complexType name="setSchemeHK">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="setSchemeHKResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+    <xs:element name="setSystemParamHK" type="tns:setSystemParamHK" />
+	<xs:element name="setSystemParamHKResponse" type="tns:setSystemParamHKResponse" />	
+	<xs:complexType name="setSystemParamHK">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="setSystemParamHKResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="setVehicleDetectorHK" type="tns:setVehicleDetectorHK" />
+	<xs:element name="setVehicleDetectorHKResponse" type="tns:setVehicleDetectorHKResponse" />	
+	<xs:complexType name="setVehicleDetectorHK">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="setVehicleDetectorHKResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	
+    <xs:element name="getChannelNameHK" type="tns:getChannelNameHK" />
+	<xs:element name="getChannelNameHKResponse" type="tns:getChannelNameHKResponse" />	
+	<xs:complexType name="getChannelNameHK">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getChannelNameHKResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+    <xs:element name="getChannelTableHK" type="tns:getChannelTableHK" />
+	<xs:element name="getChannelTableHKResponse" type="tns:getChannelTableHKResponse" />	
+	<xs:complexType name="getChannelTableHK">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getChannelTableHKResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+    <xs:element name="getCountdownParamHK" type="tns:getCountdownParamHK" />
+	<xs:element name="getCountdownParamHKResponse" type="tns:getCountdownParamHKResponse" />	
+	<xs:complexType name="getCountdownParamHK">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getCountdownParamHKResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+    <xs:element name="getDayPlanHK" type="tns:getDayPlanHK" />
+	<xs:element name="getDayPlanHKResponse" type="tns:getDayPlanHKResponse" />	
+	<xs:complexType name="getDayPlanHK">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getDayPlanHKResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+    <xs:element name="getDetectParamHK" type="tns:getDetectParamHK" />
+	<xs:element name="getDetectParamHKResponse" type="tns:getDetectParamHKResponse" />	
+	<xs:complexType name="getDetectParamHK">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getDetectParamHKResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+    <xs:element name="getFollowPhaseTableHK" type="tns:getFollowPhaseTableHK" />
+	<xs:element name="getFollowPhaseTableHKResponse" type="tns:getFollowPhaseTableHKResponse" />	
+	<xs:complexType name="getFollowPhaseTableHK">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getFollowPhaseTableHKResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+    <xs:element name="getPhaseTableHK" type="tns:getPhaseTableHK" />
+	<xs:element name="getPhaseTableHKResponse" type="tns:getPhaseTableHKResponse" />	
+	<xs:complexType name="getPhaseTableHK">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getPhaseTableHKResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+    <xs:element name="getScheduleHK" type="tns:getScheduleHK" />
+	<xs:element name="getScheduleHKResponse" type="tns:getScheduleHKResponse" />	
+	<xs:complexType name="getScheduleHK">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getScheduleHKResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+    <xs:element name="getSchemeHK" type="tns:getSchemeHK" />
+	<xs:element name="getSchemeHKResponse" type="tns:getSchemeHKResponse" />	
+	<xs:complexType name="getSchemeHK">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getSchemeHKResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+    <xs:element name="getSystemParamHK" type="tns:getSystemParamHK" />
+	<xs:element name="getSystemParamHKResponse" type="tns:getSystemParamHKResponse" />	
+	<xs:complexType name="getSystemParamHK">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getSystemParamHKResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+    <xs:element name="getVehicleDetectorHK" type="tns:getVehicleDetectorHK" />
+	<xs:element name="getVehicleDetectorHKResponse" type="tns:getVehicleDetectorHKResponse" />	
+	<xs:complexType name="getVehicleDetectorHK">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getVehicleDetectorHKResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	
+    <xs:element name="guardControlHK2020" type="tns:guardControlHK2020" />
+	<xs:element name="guardControlHK2020Response" type="tns:guardControlHK2020Response" />	
+	<xs:complexType name="guardControlHK2020">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="guardControlHK2020Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+    <xs:element name="queryAllConfigHK2020" type="tns:queryAllConfigHK2020" />
+	<xs:element name="queryAllConfigHK2020Response" type="tns:queryAllConfigHK2020Response" />	
+	<xs:complexType name="queryAllConfigHK2020">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="queryAllConfigHK2020Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>		
+<!-- Hk interface End-->
+<!-- GB2017 interface Begin-->
+    <xs:element name="getDeviceInfoGB2017" type="tns:getDeviceInfoGB2017" />
+	<xs:element name="getDeviceInfoGB2017Response" type="tns:getDeviceInfoGB2017Response" />	
+	<xs:complexType name="getDeviceInfoGB2017">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getDeviceInfoGB2017Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+    <xs:element name="getBasicInfoGB2017" type="tns:getBasicInfoGB2017" />
+	<xs:element name="getBasicInfoGB2017Response" type="tns:getBasicInfoGB2017Response" />	
+	<xs:complexType name="getBasicInfoGB2017">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getBasicInfoGB2017Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+    <xs:element name="getLightGroupInfoGB2017" type="tns:getLightGroupInfoGB2017" />
+	<xs:element name="getLightGroupInfoGB2017Response" type="tns:getLightGroupInfoGB2017Response" />	
+	<xs:complexType name="getLightGroupInfoGB2017">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getLightGroupInfoGB2017Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+    <xs:element name="getPhaseInfoGB2017" type="tns:getPhaseInfoGB2017" />
+	<xs:element name="getPhaseInfoGB2017Response" type="tns:getPhaseInfoGB2017Response" />	
+	<xs:complexType name="getPhaseInfoGB2017">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getPhaseInfoGB2017Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+    <xs:element name="getDetectorInfoGB2017" type="tns:getDetectorInfoGB2017" />
+	<xs:element name="getDetectorInfoGB2017Response" type="tns:getDetectorInfoGB2017Response" />	
+	<xs:complexType name="getDetectorInfoGB2017">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getDetectorInfoGB2017Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+
+    <xs:element name="getPhaseStageInfoGB2017" type="tns:getPhaseStageInfoGB2017" />
+	<xs:element name="getPhaseStageInfoGB2017Response" type="tns:getPhaseStageInfoGB2017Response" />	
+	<xs:complexType name="getPhaseStageInfoGB2017">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getPhaseStageInfoGB2017Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>		
+
+    <xs:element name="getPhaseSecurityGB2017" type="tns:getPhaseSecurityGB2017" />
+	<xs:element name="getPhaseSecurityGB2017Response" type="tns:getPhaseSecurityGB2017Response" />	
+	<xs:complexType name="getPhaseSecurityGB2017">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getPhaseSecurityGB2017Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+    <xs:element name="getPriorityInfoGB2017" type="tns:getPriorityInfoGB2017" />
+	<xs:element name="getPriorityInfoGB2017Response" type="tns:getPriorityInfoGB2017Response" />	
+	<xs:complexType name="getPriorityInfoGB2017">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getPriorityInfoGB2017Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	
+    <xs:element name="getSchemeInfoGB2017" type="tns:getSchemeInfoGB2017" />
+	<xs:element name="getSchemeInfoGB2017Response" type="tns:getSchemeInfoGB2017Response" />	
+	<xs:complexType name="getSchemeInfoGB2017">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getSchemeInfoGB2017Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+    <xs:element name="getTransitionLimitationGB2017" type="tns:getTransitionLimitationGB2017" />
+	<xs:element name="getTransitionLimitationGB2017Response" type="tns:getTransitionLimitationGB2017Response" />	
+	<xs:complexType name="getTransitionLimitationGB2017">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getTransitionLimitationGB2017Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	
+    <xs:element name="getDayplanInfoGB2017" type="tns:getDayplanInfoGB2017" />
+	<xs:element name="getDayplanInfoGB2017Response" type="tns:getDayplanInfoGB2017Response" />	
+	<xs:complexType name="getDayplanInfoGB2017">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getDayplanInfoGB2017Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+    <xs:element name="getScheduleInfoGB2017" type="tns:getScheduleInfoGB2017" />
+	<xs:element name="getScheduleInfoGB2017Response" type="tns:getScheduleInfoGB2017Response" />	
+	<xs:complexType name="getScheduleInfoGB2017">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getScheduleInfoGB2017Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	
+    <xs:element name="getRunningStatusGB2017" type="tns:getRunningStatusGB2017" />
+	<xs:element name="getRunningStatusGB2017Response" type="tns:getRunningStatusGB2017Response" />	
+	<xs:complexType name="getRunningStatusGB2017">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getRunningStatusGB2017Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+    <xs:element name="getTrafficDataGB2017" type="tns:getTrafficDataGB2017" />
+	<xs:element name="getTrafficDataGB2017Response" type="tns:getTrafficDataGB2017Response" />	
+	<xs:complexType name="getTrafficDataGB2017">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getTrafficDataGB2017Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	
+    <xs:element name="getAlarmDataGB2017" type="tns:getAlarmDataGB2017" />
+	<xs:element name="getAlarmDataGB2017Response" type="tns:getAlarmDataGB2017Response" />	
+	<xs:complexType name="getAlarmDataGB2017">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getAlarmDataGB2017Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+    <xs:element name="getTroubleInfoGB2017" type="tns:getTroubleInfoGB2017" />
+	<xs:element name="getTroubleInfoGB2017Response" type="tns:getTroubleInfoGB2017Response" />	
+	<xs:complexType name="getTroubleInfoGB2017">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getTroubleInfoGB2017Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	
+	<xs:element name="getOperatorLogGB2017" type="tns:getOperatorLogGB2017" />
+	<xs:element name="getOperatorLogGB2017Response" type="tns:getOperatorLogGB2017Response" />	
+	<xs:complexType name="getOperatorLogGB2017">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getOperatorLogGB2017Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	
+    <xs:element name="getCenterControlGB2017" type="tns:getCenterControlGB2017" />
+	<xs:element name="getCenterControlGB2017Response" type="tns:getCenterControlGB2017Response" />	
+	<xs:complexType name="getCenterControlGB2017">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getCenterControlGB2017Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	
+    <xs:element name="getCommandPipeGB2017" type="tns:getCommandPipeGB2017" />
+	<xs:element name="getCommandPipeGB2017Response" type="tns:getCommandPipeGB2017Response" />	
+	<xs:complexType name="getCommandPipeGB2017">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getCommandPipeGB2017Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+    <xs:element name="getLaneInfoGB2017" type="tns:getLaneInfoGB2017" />
+	<xs:element name="getLaneInfoGB2017Response" type="tns:getLaneInfoGB2017Response" />	
+	<xs:complexType name="getLaneInfoGB2017">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getLaneInfoGB2017Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+    <xs:element name="getDetectorExInfoGB2017" type="tns:getDetectorExInfoGB2017" />
+	<xs:element name="getDetectorExInfoGB2017Response" type="tns:getDetectorExInfoGB2017Response" />	
+	<xs:complexType name="getDetectorExInfoGB2017">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getDetectorExInfoGB2017Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="getPhaseListInfoGB2017" type="tns:getPhaseListInfoGB2017" />
+	<xs:element name="getPhaseListInfoGB2017Response" type="tns:getPhaseListInfoGB2017Response" />	
+	<xs:complexType name="getPhaseListInfoGB2017">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getPhaseListInfoGB2017Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+
+	<xs:element name="getOverlapPhaseInfoGB2017" type="tns:getOverlapPhaseInfoGB2017" />
+	<xs:element name="getOverlapPhaseInfoGB2017Response" type="tns:getOverlapPhaseInfoGB2017Response" />	
+	<xs:complexType name="getOverlapPhaseInfoGB2017">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getOverlapPhaseInfoGB2017Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="getG4InfoGB2017" type="tns:getG4InfoGB2017" />
+	<xs:element name="getG4InfoGB2017Response" type="tns:getG4InfoGB2017Response" />	
+	<xs:complexType name="getG4InfoGB2017">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getG4InfoGB2017Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="getLightnessGB2017" type="tns:getLightnessGB2017" />
+	<xs:element name="getLightnessGB2017Response" type="tns:getLightnessGB2017Response" />	
+	<xs:complexType name="getLightnessGB2017">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getLightnessGB2017Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+
+	<xs:element name="getVMSInfoGB2017" type="tns:getVMSInfoGB2017" />
+	<xs:element name="getVMSInfoGB2017Response" type="tns:getVMSInfoGB2017Response" />	
+	<xs:complexType name="getVMSInfoGB2017">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getVMSInfoGB2017Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+
+	<xs:element name="getBRTInfoGB2017" type="tns:getBRTInfoGB2017" />
+	<xs:element name="getBRTInfoGB2017Response" type="tns:getBRTInfoGB2017Response" />	
+	<xs:complexType name="getBRTInfoGB2017">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getBRTInfoGB2017Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+
+	<xs:element name="getPhaseExtendGB2017" type="tns:getPhaseExtendGB2017" />
+	<xs:element name="getPhaseExtendGB2017Response" type="tns:getPhaseExtendGB2017Response" />	
+	<xs:complexType name="getPhaseExtendGB2017">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getPhaseExtendGB2017Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+
+	<xs:element name="getStrategyInfoGB2017" type="tns:getStrategyInfoGB2017" />
+	<xs:element name="getStrategyInfoGB2017Response" type="tns:getStrategyInfoGB2017Response" />	
+	<xs:complexType name="getStrategyInfoGB2017">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getStrategyInfoGB2017Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+
+	<xs:element name="getPriorityExGB2017" type="tns:getPriorityExGB2017" />
+	<xs:element name="getPriorityExGB2017Response" type="tns:getPriorityExGB2017Response" />	
+	<xs:complexType name="getPriorityExGB2017">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getPriorityExGB2017Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+	<xs:element name="getDataTableActionGB2017" type="tns:getDataTableActionGB2017" />
+	<xs:element name="getDataTableActionGB2017Response" type="tns:getDataTableActionGB2017Response" />	
+	<xs:complexType name="getDataTableActionGB2017">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getDataTableActionGB2017Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+	<xs:element name="getGreenRatioGB2017" type="tns:getGreenRatioGB2017" />
+	<xs:element name="getGreenRatioGB2017Response" type="tns:getGreenRatioGB2017Response" />	
+	<xs:complexType name="getGreenRatioGB2017">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getGreenRatioGB2017Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+	<xs:element name="getUnitInfoGB2017" type="tns:getUnitInfoGB2017" />
+	<xs:element name="getUnitInfoGB2017Response" type="tns:getUnitInfoGB2017Response" />	
+	<xs:complexType name="getUnitInfoGB2017">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getUnitInfoGB2017Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	
+	<xs:element name="getLTEDevInfoGB2017" type="tns:getLTEDevInfoGB2017" />
+	<xs:element name="getLTEDevInfoGB2017Response" type="tns:getLTEDevInfoGB2017Response" />	
+	<xs:complexType name="getLTEDevInfoGB2017">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getLTEDevInfoGB2017Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+		
+	<xs:element name="getSpecialTaskGB2017" type="tns:getSpecialTaskGB2017" />
+	<xs:element name="getSpecialTaskGB2017Response" type="tns:getSpecialTaskGB2017Response" />	
+	<xs:complexType name="getSpecialTaskGB2017">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getSpecialTaskGB2017Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+	<xs:element name="getControlPanelInfoGB2017" type="tns:getControlPanelInfoGB2017" />
+	<xs:element name="getControlPanelInfoGB2017Response" type="tns:getControlPanelInfoGB2017Response" />	
+	<xs:complexType name="getControlPanelInfoGB2017">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getControlPanelInfoGB2017Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+	<xs:element name="getControlPanelMapGB2017" type="tns:getControlPanelMapGB2017" />
+	<xs:element name="getControlPanelMapGB2017Response" type="tns:getControlPanelMapGB2017Response" />	
+	<xs:complexType name="getControlPanelMapGB2017">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getControlPanelMapGB2017Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+	<xs:element name="getParallelActionGB2017" type="tns:getParallelActionGB2017" />
+	<xs:element name="getParallelActionGB2017Response" type="tns:getParallelActionGB2017Response" />	
+	<xs:complexType name="getParallelActionGB2017">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getParallelActionGB2017Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+	<xs:element name="getQueueLenDetectorGB2017" type="tns:getQueueLenDetectorGB2017" />
+	<xs:element name="getQueueLenDetectorGB2017Response" type="tns:getQueueLenDetectorGB2017Response" />	
+	<xs:complexType name="getQueueLenDetectorGB2017">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getQueueLenDetectorGB2017Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+	<xs:element name="getVariableLaneGB2017" type="tns:getVariableLaneGB2017" />
+	<xs:element name="getVariableLaneGB2017Response" type="tns:getVariableLaneGB2017Response" />	
+	<xs:complexType name="getVariableLaneGB2017">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getVariableLaneGB2017Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+	<xs:element name="getPedstrainPreemptActionGB2017" type="tns:getPedstrainPreemptActionGB2017" />
+	<xs:element name="getPedstrainPreemptActionGB2017Response" type="tns:getPedstrainPreemptActionGB2017Response" />	
+	<xs:complexType name="getPedstrainPreemptActionGB2017">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getPedstrainPreemptActionGB2017Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	
+	<xs:element name="getTrainPreemptActionGB2017" type="tns:getTrainPreemptActionGB2017" />
+	<xs:element name="getTrainPreemptActionGB2017Response" type="tns:getTrainPreemptActionGB2017Response" />	
+	<xs:complexType name="getTrainPreemptActionGB2017">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getTrainPreemptActionGB2017Response">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+<!-- GB2017 interface End -->
+<!-- NTCIP interface Begin -->
+	<xs:element name="getNtcIPDataAction" type="tns:getNtcIPDataAction" />
+	<xs:element name="getNtcIPDataActionResponse" type="tns:getNtcIPDataActionResponse" />	
+	<xs:complexType name="getNtcIPDataAction">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getNtcIPDataActionResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	
+	<xs:element name="setNtcIPDataAction" type="tns:setNtcIPDataAction" />
+	<xs:element name="setNtcIPDataActionResponse" type="tns:setNtcIPDataActionResponse" />	
+	<xs:complexType name="setNtcIPDataAction">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="setNtcIPDataActionResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+<!-- NTCIP interface End -->
+	<xs:element name="QueryRealtimeInfo4U" type="tns:QueryRealtimeInfo4U" />
+	<xs:element name="QueryRealtimeInfo4UResponse" type="tns:QueryRealtimeInfo4UResponse" />
+	
+	<xs:complexType name="QueryRealtimeInfo4U">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="QueryRealtimeInfo4UResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	
+	<xs:element name="SetSensingParam4U" type="tns:SetSensingParam4U" />
+	<xs:element name="SetSensingParam4UResponse" type="tns:SetSensingParam4UResponse" />
+	
+	<xs:complexType name="SetSensingParam4U">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SetSensingParam4UResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+	<xs:element name="GetSensingParam4U" type="tns:GetSensingParam4U" />
+	<xs:element name="GetSensingParam4UResponse" type="tns:GetSensingParam4UResponse" />
+	
+	<xs:complexType name="GetSensingParam4U">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="GetSensingParam4UResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>		
+
+	<xs:element name="SetCommonCmd" type="tns:SetCommonCmd" />
+	<xs:element name="SetCommonCmdResponse" type="tns:SetCommonCmdResponse" />
+	
+	<xs:complexType name="SetCommonCmd">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SetCommonCmdResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+
+	<xs:element name="SetGuardControl" type="tns:SetGuardControl" />
+	<xs:element name="SetGuardControlResponse" type="tns:SetGuardControlResponse" />
+	
+	<xs:complexType name="SetGuardControl">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SetGuardControlResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+	<xs:element name="SetGuardControl_Linkong" type="tns:SetGuardControl_Linkong" />
+	<xs:element name="SetGuardControl_LinkongResponse" type="tns:SetGuardControl_LinkongResponse" />
+	
+	<xs:complexType name="SetGuardControl_Linkong">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SetGuardControl_LinkongResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+	<xs:element name="SetGuardControlWithAthority" type="tns:SetGuardControlWithAthority" />
+	<xs:element name="SetGuardControlWithAthorityResponse" type="tns:SetGuardControlWithAthorityResponse" />
+	
+	<xs:complexType name="SetGuardControlWithAthority">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SetGuardControlWithAthorityResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+	<xs:element name="getGuardLinesToken" type="tns:getGuardLinesToken" />
+	<xs:element name="getGuardLinesTokenResponse" type="tns:getGuardLinesTokenResponse" />
+	<xs:complexType name="getGuardLinesToken">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getGuardLinesTokenResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+	<xs:element name="getGuardLinesCrosses" type="tns:getGuardLinesCrosses" />
+	<xs:element name="getGuardLinesCrossesResponse" type="tns:getGuardLinesCrossesResponse" />
+	<xs:complexType name="getGuardLinesCrosses">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getGuardLinesCrossesResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>				
+	
+	<xs:element name="SetCustomGuardControl" type="tns:SetCustomGuardControl" />
+	<xs:element name="SetCustomGuardControlResponse" type="tns:SetCustomGuardControlResponse" />
+	
+	<xs:complexType name="SetCustomGuardControl">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SetCustomGuardControlResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+	<xs:element name="SetChannelGuardControl" type="tns:SetChannelGuardControl" />
+	<xs:element name="SetChannelGuardControlResponse" type="tns:SetChannelGuardControlResponse" />
+	
+	<xs:complexType name="SetChannelGuardControl">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SetChannelGuardControlResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>		
+	
+	<xs:element name="SetSignalSubScription" type="tns:SetSignalSubScription" />
+	<xs:element name="SetSignalSubScriptionResponse" type="tns:SetSignalSubScriptionResponse" />
+	
+	<xs:complexType name="SetSignalSubScription">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SetSignalSubScriptionResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>		
+
+	<xs:element name="SignalOnlineGet" type="tns:SignalOnlineGet" />
+	<xs:element name="SignalOnlineGetResponse" type="tns:SignalOnlineGetResponse" />
+	
+	<xs:complexType name="SignalOnlineGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SignalOnlineGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+	<xs:element name="basicGuardDefTbAction" type="tns:basicGuardDefTbAction" />
+	<xs:element name="basicGuardDefTbActionResponse" type="tns:basicGuardDefTbActionResponse" />
+	
+	<xs:complexType name="basicGuardDefTbAction">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="basicGuardDefTbActionResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>		
+	
+	<xs:element name="GetCarFlowDataDB" type="tns:GetCarFlowDataDB" />
+	<xs:element name="GetCarFlowDataDBResponse" type="tns:GetCarFlowDataDBResponse" />
+	
+	<xs:complexType name="GetCarFlowDataDB">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="GetCarFlowDataDBResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+	<xs:element name="getTrajectoryPoints" type="tns:getTrajectoryPoints" />
+	<xs:element name="getTrajectoryPointsResponse" type="tns:getTrajectoryPointsResponse" />
+	
+	<xs:complexType name="getTrajectoryPoints">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getTrajectoryPointsResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	
+	<xs:element name="setTrajectoryPoints" type="tns:setTrajectoryPoints" />
+	<xs:element name="setTrajectoryPointsResponse" type="tns:setTrajectoryPointsResponse" />
+	
+	<xs:complexType name="setTrajectoryPoints">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="setTrajectoryPointsResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>		
+	
+	<xs:element name="getBasicDataLanesDB" type="tns:getBasicDataLanesDB" />
+	<xs:element name="getBasicDataLanesDBResponse" type="tns:getBasicDataLanesDBResponse" />
+	
+	<xs:complexType name="getBasicDataLanesDB">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getBasicDataLanesDBResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+	<xs:element name="getBasicDataPhasesDB" type="tns:getBasicDataPhasesDB" />
+	<xs:element name="getBasicDataPhasesDBResponse" type="tns:getBasicDataPhasesDBResponse" />
+	
+	<xs:complexType name="getBasicDataPhasesDB">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="getBasicDataPhasesDBResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+	<xs:element name="CrossingChannelizationInfoGet" type="tns:CrossingChannelizationInfoGet" />
+	<xs:element name="CrossingChannelizationInfoGetResponse" type="tns:CrossingChannelizationInfoGetResponse" />
+	
+	<xs:complexType name="CrossingChannelizationInfoGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="CrossingChannelizationInfoGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+	<xs:element name="CrossingChannelizationInfo2DB" type="tns:CrossingChannelizationInfo2DB" />
+	<xs:element name="CrossingChannelizationInfo2DBResponse" type="tns:CrossingChannelizationInfo2DBResponse" />
+	
+	<xs:complexType name="CrossingChannelizationInfo2DB">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="CrossingChannelizationInfo2DBResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>			
+
+	<xs:element name="CrossingChannelizationInfoSet" type="tns:CrossingChannelizationInfoSet" />
+	<xs:element name="CrossingChannelizationInfoSetResponse" type="tns:CrossingChannelizationInfoSetResponse" />
+	
+	<xs:complexType name="CrossingChannelizationInfoSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="CrossingChannelizationInfoSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+
+	<xs:element name="OutputConfigurationGet" type="tns:OutputConfigurationGet" />
+	<xs:element name="OutputConfigurationGetResponse" type="tns:OutputConfigurationGetResponse" />
+	
+	<xs:complexType name="OutputConfigurationGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="OutputConfigurationGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="OutputConfigurationSet" type="tns:OutputConfigurationSet" />
+	<xs:element name="OutputConfigurationSetResponse" type="tns:OutputConfigurationSetResponse" />
+	
+	<xs:complexType name="OutputConfigurationSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="OutputConfigurationSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="DetectorConfigurationGet" type="tns:DetectorConfigurationGet" />
+	<xs:element name="DetectorConfigurationGetResponse" type="tns:DetectorConfigurationGetResponse" />
+	
+	<xs:complexType name="DetectorConfigurationGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="DetectorConfigurationGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="DetectorConfigurationSet" type="tns:DetectorConfigurationSet" />
+	<xs:element name="DetectorConfigurationSetResponse" type="tns:DetectorConfigurationSetResponse" />
+	
+	<xs:complexType name="DetectorConfigurationSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="DetectorConfigurationSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="CurrentControlSchemeGet" type="tns:CurrentControlSchemeGet" />
+	<xs:element name="CurrentControlSchemeGetResponse" type="tns:CurrentControlSchemeGetResponse" />
+	
+	<xs:complexType name="CurrentControlSchemeGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="CurrentControlSchemeGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	
+	<xs:element name="CurrentControlSchemeSet" type="tns:CurrentControlSchemeSet" />
+	<xs:element name="CurrentControlSchemeSetResponse" type="tns:CurrentControlSchemeSetResponse" />
+	
+	<xs:complexType name="CurrentControlSchemeSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="CurrentControlSchemeSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="CenterManualControlSet" type="tns:CenterManualControlSet" />
+	<xs:element name="CenterManualControlSetResponse" type="tns:CenterManualControlSetResponse" />
+	
+	<xs:complexType name="CenterManualControlSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="CenterManualControlSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="PresetGreenLightPhaseDel" type="tns:PresetGreenLightPhaseDel" />
+	<xs:element name="PresetGreenLightPhaseDelResponse" type="tns:PresetGreenLightPhaseDelResponse" />
+	
+	<xs:complexType name="PresetGreenLightPhaseDel">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="PresetGreenLightPhaseDelResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="PresetGreenLightPhaseGet" type="tns:PresetGreenLightPhaseGet" />
+	<xs:element name="PresetGreenLightPhaseGetResponse" type="tns:PresetGreenLightPhaseGetResponse" />
+	
+	<xs:complexType name="PresetGreenLightPhaseGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="PresetGreenLightPhaseGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="PresetGreenLightPhaseSet" type="tns:PresetGreenLightPhaseSet" />
+	<xs:element name="PresetGreenLightPhaseSetResponse" type="tns:PresetGreenLightPhaseSetResponse" />
+	
+	<xs:complexType name="PresetGreenLightPhaseSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="PresetGreenLightPhaseSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="CenterSecretControlDel" type="tns:CenterSecretControlDel" />
+	<xs:element name="CenterSecretControlDelResponse" type="tns:CenterSecretControlDelResponse" />
+	
+	<xs:complexType name="CenterSecretControlDel">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="CenterSecretControlDelResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="CenterSecretControlGet" type="tns:CenterSecretControlGet" />
+	<xs:element name="CenterSecretControlGetResponse" type="tns:CenterSecretControlGetResponse" />
+	
+	<xs:complexType name="CenterSecretControlGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="CenterSecretControlGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="CenterSecretControlSet" type="tns:CenterSecretControlSet" />
+	<xs:element name="CenterSecretControlSetResponse" type="tns:CenterSecretControlSetResponse" />
+	
+	<xs:complexType name="CenterSecretControlSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="CenterSecretControlSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+
+	<xs:element name="DailyScheduleForWeeklyGet" type="tns:DailyScheduleForWeeklyGet" />
+	<xs:element name="DailyScheduleForWeeklyGetResponse" type="tns:DailyScheduleForWeeklyGetResponse" />
+	
+	<xs:complexType name="DailyScheduleForWeeklyGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="DailyScheduleForWeeklyGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	
+	<xs:element name="DailyScheduleForWeeklySet" type="tns:DailyScheduleForWeeklySet" />
+	<xs:element name="DailyScheduleForWeeklySetResponse" type="tns:DailyScheduleForWeeklySetResponse" />
+	
+	<xs:complexType name="DailyScheduleForWeeklySet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="DailyScheduleForWeeklySetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+
+	<xs:element name="TimeIntervalScheduleDel" type="tns:TimeIntervalScheduleDel" />
+	<xs:element name="TimeIntervalScheduleDelResponse" type="tns:TimeIntervalScheduleDelResponse" />
+	
+	<xs:complexType name="TimeIntervalScheduleDel">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="TimeIntervalScheduleDelResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="TimeIntervalScheduleGet" type="tns:TimeIntervalScheduleGet" />
+	<xs:element name="TimeIntervalScheduleGetResponse" type="tns:TimeIntervalScheduleGetResponse" />
+	
+	<xs:complexType name="TimeIntervalScheduleGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="TimeIntervalScheduleGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="TimeIntervalScheduleSet" type="tns:TimeIntervalScheduleSet" />
+	<xs:element name="TimeIntervalScheduleSetResponse" type="tns:TimeIntervalScheduleSetResponse" />
+	
+	<xs:complexType name="TimeIntervalScheduleSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="TimeIntervalScheduleSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="DailyPlanDel" type="tns:DailyPlanDel" />
+	<xs:element name="DailyPlanDelResponse" type="tns:DailyPlanDelResponse" />
+	
+	<xs:complexType name="DailyPlanDel">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="DailyPlanDelResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+
+	<xs:element name="DailyPlanGet" type="tns:DailyPlanGet" />
+	<xs:element name="DailyPlanGetResponse" type="tns:DailyPlanGetResponse" />
+	
+	<xs:complexType name="DailyPlanGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="DailyPlanGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="DailyPlanSet" type="tns:DailyPlanSet" />
+	<xs:element name="DailyPlanSetResponse" type="tns:DailyPlanSetResponse" />
+	
+	<xs:complexType name="DailyPlanSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="DailyPlanSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+
+	<xs:element name="SignalTimeGet" type="tns:SignalTimeGet" />
+	<xs:element name="SignalTimeGetResponse" type="tns:SignalTimeGetResponse" />
+	
+	<xs:complexType name="SignalTimeGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SignalTimeGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="SignalTimeSet" type="tns:SignalTimeSet" />
+	<xs:element name="SignalTimeSetResponse" type="tns:SignalTimeSetResponse" />
+	
+	<xs:complexType name="SignalTimeSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SignalTimeSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="SignalTimeNew_Get" type="tns:SignalTimeNew_Get" />
+	<xs:element name="SignalTimeNew_GetResponse" type="tns:SignalTimeNew_GetResponse" />
+	
+	<xs:complexType name="SignalTimeNew_Get">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SignalTimeNew_GetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	
+	<xs:element name="SignalTimeNewSet" type="tns:SignalTimeNewSet" />
+	<xs:element name="SignalTimeNewSetResponse" type="tns:SignalTimeNewSetResponse" />
+	
+	<xs:complexType name="SignalTimeNewSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SignalTimeNewSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+	<xs:element name="FaultInfoDel" type="tns:FaultInfoDel" />
+	<xs:element name="FaultInfoDelResponse" type="tns:FaultInfoDelResponse" />
+	
+	<xs:complexType name="FaultInfoDel">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="FaultInfoDelResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	
+	<xs:element name="FaultInfoGet" type="tns:FaultInfoGet" />
+	<xs:element name="FaultInfoGetResponse" type="tns:FaultInfoGetResponse" />
+	
+	<xs:complexType name="FaultInfoGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="FaultInfoGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+
+	<xs:element name="DetectionPeriodGet" type="tns:DetectionPeriodGet" />
+	<xs:element name="DetectionPeriodGetResponse" type="tns:DetectionPeriodGetResponse" />
+	
+	<xs:complexType name="DetectionPeriodGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="DetectionPeriodGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+
+	<xs:element name="DetectionPeriodSet" type="tns:DetectionPeriodSet" />
+	<xs:element name="DetectionPeriodSetResponse" type="tns:DetectionPeriodSetResponse" />
+	
+	<xs:complexType name="DetectionPeriodSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="DetectionPeriodSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="ControlSchemeListGet" type="tns:ControlSchemeListGet" />
+	<xs:element name="ControlSchemeListGetResponse" type="tns:ControlSchemeListGetResponse" />
+	
+	<xs:complexType name="ControlSchemeListGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="ControlSchemeListGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="RestartNewsSet" type="tns:RestartNewsSet" />
+	<xs:element name="RestartNewsSetResponse" type="tns:RestartNewsSetResponse" />
+	
+	<xs:complexType name="RestartNewsSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="RestartNewsSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="ConflictRulesGet" type="tns:ConflictRulesGet" />
+	<xs:element name="ConflictRulesGetResponse" type="tns:ConflictRulesGetResponse" />
+	
+	<xs:complexType name="ConflictRulesGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="ConflictRulesGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="ConflictRulesSet" type="tns:ConflictRulesSet" />
+	<xs:element name="ConflictRulesSetResponse" type="tns:ConflictRulesSetResponse" />
+	
+	<xs:complexType name="ConflictRulesSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="ConflictRulesSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="IPAddressAndPortGet" type="tns:IPAddressAndPortGet" />
+	<xs:element name="IPAddressAndPortGetResponse" type="tns:IPAddressAndPortGetResponse" />
+	
+	<xs:complexType name="IPAddressAndPortGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="IPAddressAndPortGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="IPAddressAndPortSet" type="tns:IPAddressAndPortSet" />
+	<xs:element name="IPAddressAndPortSetResponse" type="tns:IPAddressAndPortSetResponse" />
+	
+	<xs:complexType name="IPAddressAndPortSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="IPAddressAndPortSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="PedestrianLightsGet" type="tns:PedestrianLightsGet" />
+	<xs:element name="PedestrianLightsGetResponse" type="tns:PedestrianLightsGetResponse" />
+	
+	<xs:complexType name="PedestrianLightsGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="PedestrianLightsGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="PedestrianLightsSet" type="tns:PedestrianLightsSet" />
+	<xs:element name="PedestrianLightsSetResponse" type="tns:PedestrianLightsSetResponse" />
+	
+	<xs:complexType name="PedestrianLightsSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="PedestrianLightsSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+
+	<xs:element name="DiagnosticDebugModeGet" type="tns:DiagnosticDebugModeGet" />
+	<xs:element name="DiagnosticDebugModeGetResponse" type="tns:DiagnosticDebugModeGetResponse" />
+	
+	<xs:complexType name="DiagnosticDebugModeGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="DiagnosticDebugModeGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+
+	<xs:element name="DiagnosticDebugModeSet" type="tns:DiagnosticDebugModeSet" />
+	<xs:element name="DiagnosticDebugModeSetResponse" type="tns:DiagnosticDebugModeSetResponse" />
+	
+	<xs:complexType name="DiagnosticDebugModeSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="DiagnosticDebugModeSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+
+	<xs:element name="DeviceInformationGet" type="tns:DeviceInformationGet" />
+	<xs:element name="DeviceInformationGetResponse" type="tns:DeviceInformationGetResponse" />
+	
+	<xs:complexType name="DeviceInformationGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="DeviceInformationGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="DeviceInformationSet" type="tns:DeviceInformationSet" />
+	<xs:element name="DeviceInformationSetResponse" type="tns:DeviceInformationSetResponse" />
+	
+	<xs:complexType name="DeviceInformationSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="DeviceInformationSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+
+	<xs:element name="BasicParameterSettingsGet" type="tns:BasicParameterSettingsGet" />
+	<xs:element name="BasicParameterSettingsGetResponse" type="tns:BasicParameterSettingsGetResponse" />
+	
+	<xs:complexType name="BasicParameterSettingsGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="BasicParameterSettingsGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="BasicParameterSettingsSet" type="tns:BasicParameterSettingsSet" />
+	<xs:element name="BasicParameterSettingsSetResponse" type="tns:BasicParameterSettingsSetResponse" />
+	
+	<xs:complexType name="BasicParameterSettingsSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="BasicParameterSettingsSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+
+	<xs:element name="ExpirationPeriodGet" type="tns:ExpirationPeriodGet" />
+	<xs:element name="ExpirationPeriodGetResponse" type="tns:ExpirationPeriodGetResponse" />
+	
+	<xs:complexType name="ExpirationPeriodGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="ExpirationPeriodGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="ExpirationPeriodSet" type="tns:ExpirationPeriodSet" />
+	<xs:element name="ExpirationPeriodSetResponse" type="tns:ExpirationPeriodSetResponse" />
+	
+	<xs:complexType name="ExpirationPeriodSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="ExpirationPeriodSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+
+	<xs:element name="TrafficSignsDayplanDel" type="tns:TrafficSignsDayplanDel" />
+	<xs:element name="TrafficSignsDayplanDelResponse" type="tns:TrafficSignsDayplanDelResponse" />
+	
+	<xs:complexType name="TrafficSignsDayplanDel">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="TrafficSignsDayplanDelResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="TrafficSignsDayplanGet" type="tns:TrafficSignsDayplanGet" />
+	<xs:element name="TrafficSignsDayplanGetResponse" type="tns:TrafficSignsDayplanGetResponse" />
+	
+	<xs:complexType name="TrafficSignsDayplanGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="TrafficSignsDayplanGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+
+	<xs:element name="TrafficSignsDayplanSet" type="tns:TrafficSignsDayplanSet" />
+	<xs:element name="TrafficSignsDayplanSetResponse" type="tns:TrafficSignsDayplanSetResponse" />
+	
+	<xs:complexType name="TrafficSignsDayplanSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="TrafficSignsDayplanSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="TrafficSignsDel" type="tns:TrafficSignsDel" />
+	<xs:element name="TrafficSignsDelResponse" type="tns:TrafficSignsDelResponse" />
+	
+	<xs:complexType name="TrafficSignsDel">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="TrafficSignsDelResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="TrafficSignsGet" type="tns:TrafficSignsGet" />
+	<xs:element name="TrafficSignsGetResponse" type="tns:TrafficSignsGetResponse" />
+	
+	<xs:complexType name="TrafficSignsGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="TrafficSignsGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="TrafficSignsSet" type="tns:TrafficSignsSet" />
+	<xs:element name="TrafficSignsSetResponse" type="tns:TrafficSignsSetResponse" />
+	
+	<xs:complexType name="TrafficSignsSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="TrafficSignsSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+
+	<xs:element name="InPhaseControlSet" type="tns:InPhaseControlSet" />
+	<xs:element name="InPhaseControlSetResponse" type="tns:InPhaseControlSetResponse" />
+	
+	<xs:complexType name="InPhaseControlSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="InPhaseControlSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+	<xs:element name="AssignationPhaseControlSet" type="tns:AssignationPhaseControlSet" />
+	<xs:element name="AssignationPhaseControlSetResponse" type="tns:AssignationPhaseControlSetResponse" />
+	
+	<xs:complexType name="AssignationPhaseControlSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="AssignationPhaseControlSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="CenterManualSecretControlSet" type="tns:CenterManualSecretControlSet" />
+	<xs:element name="CenterManualSecretControlSetResponse" type="tns:CenterManualSecretControlSetResponse" />
+	
+	<xs:complexType name="CenterManualSecretControlSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="CenterManualSecretControlSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="AdjacentOverflowControlSet" type="tns:AdjacentOverflowControlSet" />
+	<xs:element name="AdjacentOverflowControlSetResponse" type="tns:AdjacentOverflowControlSetResponse" />
+	
+	<xs:complexType name="AdjacentOverflowControlSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="AdjacentOverflowControlSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+
+	<xs:element name="TrainPriorityControlGet" type="tns:TrainPriorityControlGet" />
+	<xs:element name="TrainPriorityControlGetResponse" type="tns:TrainPriorityControlGetResponse" />
+	
+	<xs:complexType name="TrainPriorityControlGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="TrainPriorityControlGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="TrainPriorityControlSet" type="tns:TrainPriorityControlSet" />
+	<xs:element name="TrainPriorityControlSetResponse" type="tns:TrainPriorityControlSetResponse" />
+	
+	<xs:complexType name="TrainPriorityControlSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="TrainPriorityControlSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="BusPriorityControlDel" type="tns:BusPriorityControlDel" />
+	<xs:element name="BusPriorityControlDelResponse" type="tns:BusPriorityControlDelResponse" />
+	
+	<xs:complexType name="BusPriorityControlDel">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="BusPriorityControlDelResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="BusPriorityControlGet" type="tns:BusPriorityControlGet" />
+	<xs:element name="BusPriorityControlGetResponse" type="tns:BusPriorityControlGetResponse" />
+	
+	<xs:complexType name="BusPriorityControlGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="BusPriorityControlGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="BusPriorityControlSet" type="tns:BusPriorityControlSet" />
+	<xs:element name="BusPriorityControlSetResponse" type="tns:BusPriorityControlSetResponse" />
+	
+	<xs:complexType name="BusPriorityControlSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="BusPriorityControlSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+
+	<xs:element name="SerialNumberGet" type="tns:SerialNumberGet" />
+	<xs:element name="SerialNumberGetResponse" type="tns:SerialNumberGetResponse" />
+	
+	<xs:complexType name="SerialNumberGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SerialNumberGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="TouchScreenManualControlSet" type="tns:TouchScreenManualControlSet" />
+	<xs:element name="TouchScreenManualControlSetResponse" type="tns:TouchScreenManualControlSetResponse" />
+	
+	<xs:complexType name="TouchScreenManualControlSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="TouchScreenManualControlSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="SpecialHoursDel" type="tns:SpecialHoursDel" />
+	<xs:element name="SpecialHoursDelResponse" type="tns:SpecialHoursDelResponse" />
+	
+	<xs:complexType name="SpecialHoursDel">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SpecialHoursDelResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+
+	<xs:element name="SpecialHoursGet" type="tns:SpecialHoursGet" />
+	<xs:element name="SpecialHoursGetResponse" type="tns:SpecialHoursGetResponse" />
+	
+	<xs:complexType name="SpecialHoursGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SpecialHoursGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	
+	<xs:element name="SpecialHoursSet" type="tns:SpecialHoursSet" />
+	<xs:element name="SpecialHoursSetResponse" type="tns:SpecialHoursSetResponse" />
+	
+	<xs:complexType name="SpecialHoursSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SpecialHoursSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="CurrentScheduleGet" type="tns:CurrentScheduleGet" />
+	<xs:element name="CurrentScheduleGetResponse" type="tns:CurrentScheduleGetResponse" />
+	
+	<xs:complexType name="CurrentScheduleGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="CurrentScheduleGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+
+	<xs:element name="CheckTimeGet" type="tns:CheckTimeGet" />
+	<xs:element name="CheckTimeGetResponse" type="tns:CheckTimeGetResponse" />
+	
+	<xs:complexType name="CheckTimeGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="CheckTimeGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="CheckTimeSet" type="tns:CheckTimeSet" />
+	<xs:element name="CheckTimeSetResponse" type="tns:CheckTimeSetResponse" />
+	
+	<xs:complexType name="CheckTimeSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="CheckTimeSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="LightGroupBrightnessGet" type="tns:LightGroupBrightnessGet" />
+	<xs:element name="LightGroupBrightnessGetResponse" type="tns:LightGroupBrightnessGetResponse" />
+	
+	<xs:complexType name="LightGroupBrightnessGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="LightGroupBrightnessGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	
+	<xs:element name="LightGroupBrightnessSet" type="tns:LightGroupBrightnessSet" />
+	<xs:element name="LightGroupBrightnessSetResponse" type="tns:LightGroupBrightnessSetResponse" />
+	
+	<xs:complexType name="LightGroupBrightnessSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="LightGroupBrightnessSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+
+	<xs:element name="PedestrianCrossingGet" type="tns:PedestrianCrossingGet" />
+	<xs:element name="PedestrianCrossingGetResponse" type="tns:PedestrianCrossingGetResponse" />
+	
+	<xs:complexType name="PedestrianCrossingGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="PedestrianCrossingGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="PedestrianCrossingSet" type="tns:PedestrianCrossingSet" />
+	<xs:element name="PedestrianCrossingSetResponse" type="tns:PedestrianCrossingSetResponse" />
+	
+	<xs:complexType name="PedestrianCrossingSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="PedestrianCrossingSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+
+	<xs:element name="ControlPriorityGet" type="tns:ControlPriorityGet" />
+	<xs:element name="ControlPriorityGetResponse" type="tns:ControlPriorityGetResponse" />
+	
+	<xs:complexType name="ControlPriorityGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="ControlPriorityGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="ControlPrioritySet" type="tns:ControlPrioritySet" />
+	<xs:element name="ControlPrioritySetResponse" type="tns:ControlPrioritySetResponse" />
+	
+	<xs:complexType name="ControlPrioritySet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="ControlPrioritySetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="InductionInfoDel" type="tns:InductionInfoDel" />
+	<xs:element name="InductionInfoDelResponse" type="tns:InductionInfoDelResponse" />
+	
+	<xs:complexType name="InductionInfoDel">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="InductionInfoDelResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="InductionInfoGet" type="tns:InductionInfoGet" />
+	<xs:element name="InductionInfoGetResponse" type="tns:InductionInfoGetResponse" />
+	
+	<xs:complexType name="InductionInfoGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="InductionInfoGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	
+	<xs:element name="InductionInfoSet" type="tns:InductionInfoSet" />
+	<xs:element name="InductionInfoSetResponse" type="tns:InductionInfoSetResponse" />
+	
+	<xs:complexType name="InductionInfoSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="InductionInfoSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="TemperatureGet" type="tns:TemperatureGet" />
+	<xs:element name="TemperatureGetResponse" type="tns:TemperatureGetResponse" />
+	
+	<xs:complexType name="TemperatureGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="TemperatureGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+
+	<xs:element name="InductionInfoControlGet" type="tns:InductionInfoControlGet" />
+	<xs:element name="InductionInfoControlGetResponse" type="tns:InductionInfoControlGetResponse" />
+	
+	<xs:complexType name="InductionInfoControlGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="InductionInfoControlGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="InductionInfoControlSet" type="tns:InductionInfoControlSet" />
+	<xs:element name="InductionInfoControlSetResponse" type="tns:InductionInfoControlSetResponse" />
+	
+	<xs:complexType name="InductionInfoControlSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="InductionInfoControlSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="MobilePhoneAlarmDel" type="tns:MobilePhoneAlarmDel" />
+	<xs:element name="MobilePhoneAlarmDelResponse" type="tns:MobilePhoneAlarmDelResponse" />
+	
+	<xs:complexType name="MobilePhoneAlarmDel">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="MobilePhoneAlarmDelResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+
+	<xs:element name="MobilePhoneAlarmGet" type="tns:MobilePhoneAlarmGet" />
+	<xs:element name="MobilePhoneAlarmGetResponse" type="tns:MobilePhoneAlarmGetResponse" />
+	
+	<xs:complexType name="MobilePhoneAlarmGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="MobilePhoneAlarmGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="MobilePhoneAlarmSet" type="tns:MobilePhoneAlarmSet" />
+	<xs:element name="MobilePhoneAlarmSetResponse" type="tns:MobilePhoneAlarmSetResponse" />
+	
+	<xs:complexType name="MobilePhoneAlarmSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="MobilePhoneAlarmSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="TrafficGudiceScreenDel" type="tns:TrafficGudiceScreenDel" />
+	<xs:element name="TrafficGudiceScreenDelResponse" type="tns:TrafficGudiceScreenDelResponse" />
+	
+	<xs:complexType name="TrafficGudiceScreenDel">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="TrafficGudiceScreenDelResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="TrafficGudiceScreenGet" type="tns:TrafficGudiceScreenGet" />
+	<xs:element name="TrafficGudiceScreenGetResponse" type="tns:TrafficGudiceScreenGetResponse" />
+	
+	<xs:complexType name="TrafficGudiceScreenGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="TrafficGudiceScreenGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="TrafficGudiceScreenSet" type="tns:TrafficGudiceScreenSet" />
+	<xs:element name="TrafficGudiceScreenSetResponse" type="tns:TrafficGudiceScreenSetResponse" />
+	
+	<xs:complexType name="TrafficGudiceScreenSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="TrafficGudiceScreenSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+	<xs:element name="DegradedModeConfigGet" type="tns:DegradedModeConfigGet" />
+	<xs:element name="DegradedModeConfigGetResponse" type="tns:DegradedModeConfigGetResponse" />
+	
+	<xs:complexType name="DegradedModeConfigGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="DegradedModeConfigGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="DegradedModeConfigSet" type="tns:DegradedModeConfigSet" />
+	<xs:element name="DegradedModeConfigSetResponse" type="tns:DegradedModeConfigSetResponse" />
+	
+	<xs:complexType name="DegradedModeConfigSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="DegradedModeConfigSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="CommunicationPortSettingsGet" type="tns:CommunicationPortSettingsGet" />
+	<xs:element name="CommunicationPortSettingsGetResponse" type="tns:CommunicationPortSettingsGetResponse" />
+	
+	<xs:complexType name="CommunicationPortSettingsGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="CommunicationPortSettingsGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="CommunicationPortSettingsSet" type="tns:CommunicationPortSettingsSet" />
+	<xs:element name="CommunicationPortSettingsSetResponse" type="tns:CommunicationPortSettingsSetResponse" />
+	
+	<xs:complexType name="CommunicationPortSettingsSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="CommunicationPortSettingsSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+
+	<xs:element name="SystemComponentsGet" type="tns:SystemComponentsGet" />
+	<xs:element name="SystemComponentsGetResponse" type="tns:SystemComponentsGetResponse" />
+	
+	<xs:complexType name="SystemComponentsGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SystemComponentsGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	
+	<xs:element name="SystemComponentsSet" type="tns:SystemComponentsSet" />
+	<xs:element name="SystemComponentsSetResponse" type="tns:SystemComponentsSetResponse" />
+	
+	<xs:complexType name="SystemComponentsSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SystemComponentsSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="CrossingInformationGet" type="tns:CrossingInformationGet" />
+	<xs:element name="CrossingInformationGetResponse" type="tns:CrossingInformationGetResponse" />
+	
+	<xs:complexType name="CrossingInformationGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="CrossingInformationGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="CrossingInformationSet" type="tns:CrossingInformationSet" />
+	<xs:element name="CrossingInformationSetResponse" type="tns:CrossingInformationSetResponse" />
+	
+	<xs:complexType name="CrossingInformationSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="CrossingInformationSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	
+	<xs:element name="OperationalRecordsDel" type="tns:OperationalRecordsDel" />
+	<xs:element name="OperationalRecordsDelResponse" type="tns:OperationalRecordsDelResponse" />
+	
+	<xs:complexType name="OperationalRecordsDel">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="OperationalRecordsDelResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="OperationalRecordsGet" type="tns:OperationalRecordsGet" />
+	<xs:element name="OperationalRecordsGetResponse" type="tns:OperationalRecordsGetResponse" />
+	
+	<xs:complexType name="OperationalRecordsGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="OperationalRecordsGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+
+	<xs:element name="CopySignalSet" type="tns:CopySignalSet" />
+	<xs:element name="CopySignalSetResponse" type="tns:CopySignalSetResponse" />
+	
+	<xs:complexType name="CopySignalSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="CopySignalSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+
+	<xs:element name="ChannelDetectionConfigurationGet" type="tns:ChannelDetectionConfigurationGet" />
+	<xs:element name="ChannelDetectionConfigurationGetResponse" type="tns:ChannelDetectionConfigurationGetResponse" />
+	
+	<xs:complexType name="ChannelDetectionConfigurationGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="ChannelDetectionConfigurationGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="ChannelDetectionConfigurationSet" type="tns:ChannelDetectionConfigurationSet" />
+	<xs:element name="ChannelDetectionConfigurationSetResponse" type="tns:ChannelDetectionConfigurationSetResponse" />
+	
+	<xs:complexType name="ChannelDetectionConfigurationSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="ChannelDetectionConfigurationSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+	<xs:element name="ChannelConfigurationGet" type="tns:ChannelConfigurationGet" />
+	<xs:element name="ChannelConfigurationGetResponse" type="tns:ChannelConfigurationGetResponse" />
+	
+	<xs:complexType name="ChannelConfigurationGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="ChannelConfigurationGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="ChannelConfigurationSet" type="tns:ChannelConfigurationSet" />
+	<xs:element name="ChannelConfigurationSetResponse" type="tns:ChannelConfigurationSetResponse" />
+	
+	<xs:complexType name="ChannelConfigurationSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="ChannelConfigurationSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+
+	<xs:element name="TGuidanceTemplateDel" type="tns:TGuidanceTemplateDel" />
+	<xs:element name="TGuidanceTemplateDelResponse" type="tns:TGuidanceTemplateDelResponse" />
+	
+	<xs:complexType name="TGuidanceTemplateDel">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="TGuidanceTemplateDelResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="TGuidanceTemplateGet" type="tns:TGuidanceTemplateGet" />
+	<xs:element name="TGuidanceTemplateGetResponse" type="tns:TGuidanceTemplateGetResponse" />
+	
+	<xs:complexType name="TGuidanceTemplateGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="TGuidanceTemplateGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="TGuidanceTemplateSet" type="tns:TGuidanceTemplateSet" />
+	<xs:element name="TGuidanceTemplateSetResponse" type="tns:TGuidanceTemplateSetResponse" />
+	
+	<xs:complexType name="TGuidanceTemplateSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="TGuidanceTemplateSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="TGuidanceRuleDel" type="tns:TGuidanceRuleDel" />
+	<xs:element name="TGuidanceRuleDelResponse" type="tns:TGuidanceRuleDelResponse" />
+	
+	<xs:complexType name="TGuidanceRuleDel">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="TGuidanceRuleDelResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+
+	<xs:element name="TGuidanceRuleGet" type="tns:TGuidanceRuleGet" />
+	<xs:element name="TGuidanceRuleGetResponse" type="tns:TGuidanceRuleGetResponse" />
+	
+	<xs:complexType name="TGuidanceRuleGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="TGuidanceRuleGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	<xs:element name="TGuidanceRuleSet" type="tns:TGuidanceRuleSet" />
+	<xs:element name="TGuidanceRuleSetResponse" type="tns:TGuidanceRuleSetResponse" />
+	
+	<xs:complexType name="TGuidanceRuleSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="TGuidanceRuleSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:element name="GuardSwitchGet" type="tns:GuardSwitchGet" />
+	<xs:element name="GuardSwitchGetResponse" type="tns:GuardSwitchGetResponse" />
+	
+	<xs:complexType name="GuardSwitchGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="GuardSwitchGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	
+	<xs:element name="GuardSwitchSet" type="tns:GuardSwitchSet" />
+	<xs:element name="GuardSwitchSetResponse" type="tns:GuardSwitchSetResponse" />
+	
+	<xs:complexType name="GuardSwitchSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="GuardSwitchSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+
+	<xs:element name="AutomaticSwitchGet" type="tns:AutomaticSwitchGet" />
+	<xs:element name="AutomaticSwitchGetResponse" type="tns:AutomaticSwitchGetResponse" />
+	
+	<xs:complexType name="AutomaticSwitchGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="AutomaticSwitchGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+
+	<xs:element name="AutomaticSwitchSet" type="tns:AutomaticSwitchSet" />
+	<xs:element name="AutomaticSwitchSetResponse" type="tns:AutomaticSwitchSetResponse" />
+	
+	<xs:complexType name="AutomaticSwitchSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="AutomaticSwitchSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+
+	<xs:element name="ConfigExtensionAGet" type="tns:ConfigExtensionAGet" />
+	<xs:element name="ConfigExtensionAGetResponse" type="tns:ConfigExtensionAGetResponse" />
+	
+	<xs:complexType name="ConfigExtensionAGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="ConfigExtensionAGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+
+	<xs:element name="ConfigExtensionASet" type="tns:ConfigExtensionASet" />
+	<xs:element name="ConfigExtensionASetResponse" type="tns:ConfigExtensionASetResponse" />
+	
+	<xs:complexType name="ConfigExtensionASet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="ConfigExtensionASetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+
+
+	<xs:element name="VoltageCurrentValueGet" type="tns:VoltageCurrentValueGet" />
+	<xs:element name="VoltageCurrentValueGetResponse" type="tns:VoltageCurrentValueGetResponse" />
+	
+	<xs:complexType name="VoltageCurrentValueGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="VoltageCurrentValueGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	
+	<xs:element name="BRTPhaseSettingDel" type="tns:BRTPhaseSettingDel" />
+	<xs:element name="BRTPhaseSettingDelResponse" type="tns:BRTPhaseSettingDelResponse" />
+	
+	<xs:complexType name="BRTPhaseSettingDel">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="BRTPhaseSettingDelResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+
+	<xs:element name="BRTPhaseSettingGet" type="tns:BRTPhaseSettingGet" />
+	<xs:element name="BRTPhaseSettingGetResponse" type="tns:BRTPhaseSettingGetResponse" />
+	
+	<xs:complexType name="BRTPhaseSettingGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="BRTPhaseSettingGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	
+	<xs:element name="BRTPhaseSettingSet" type="tns:BRTPhaseSettingSet" />
+	<xs:element name="BRTPhaseSettingSetResponse" type="tns:BRTPhaseSettingSetResponse" />
+	
+	<xs:complexType name="BRTPhaseSettingSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="BRTPhaseSettingSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+
+	<xs:element name="ConventionalCountdownGet" type="tns:ConventionalCountdownGet" />
+	<xs:element name="ConventionalCountdownGetResponse" type="tns:ConventionalCountdownGetResponse" />
+	
+	<xs:complexType name="ConventionalCountdownGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="ConventionalCountdownGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+
+	<xs:element name="ConventionalCountdownSet" type="tns:ConventionalCountdownSet" />
+	<xs:element name="ConventionalCountdownSetResponse" type="tns:ConventionalCountdownSetResponse" />
+	
+	<xs:complexType name="ConventionalCountdownSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="ConventionalCountdownSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+
+
+	<xs:element name="VoltageDetectionThresholdGet" type="tns:VoltageDetectionThresholdGet" />
+	<xs:element name="VoltageDetectionThresholdGetResponse" type="tns:VoltageDetectionThresholdGetResponse" />
+	
+	<xs:complexType name="VoltageDetectionThresholdGet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="VoltageDetectionThresholdGetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	
+	<xs:element name="VoltageDetectionThresholdSet" type="tns:VoltageDetectionThresholdSet" />
+	<xs:element name="VoltageDetectionThresholdSetResponse" type="tns:VoltageDetectionThresholdSetResponse" />
+	
+	<xs:complexType name="VoltageDetectionThresholdSet">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="VoltageDetectionThresholdSetResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:complexType name="LadarInfoUpdate">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="LadarInfoUpdateResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	
+	<xs:complexType name="SetSignalTime4U">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SetSignalTime4UResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:complexType name="GetSignalTime4U">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="GetSignalTime4UResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	
+	<xs:complexType name="SetCoilParam4U">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SetCoilParam4UResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+	<xs:complexType name="GetCoilParam4U">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="GetCoilParam4UResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+
+	<xs:complexType name="GetPrdListCur4U">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="GetPrdListCur4UResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:complexType name="GetPrdList4U">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="GetPrdList4UResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:complexType name="SetPrdList4U">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SetPrdList4UResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:complexType name="GetTrouble4U">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="GetTrouble4UResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:complexType name="ClearAllTrouble4U">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="ClearAllTrouble4UResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:complexType name="ForceChangeState4U">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="ForceChangeState4UResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:complexType name="SetCtrlMode4U">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SetCtrlMode4UResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:complexType name="GetCtrlMode4U">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="GetCtrlMode4UResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:complexType name="StepAcion4U">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="StepAcion4UResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:complexType name="GetPrjCur4U">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="GetPrjCur4UResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:complexType name="GetGLedTimeCurPhrase4U">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="GetGLedTimeCurPhrase4UResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:complexType name="GetProject4U">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="GetProject4UResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:complexType name="GetBRT4U">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="GetBRT4UResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:complexType name="GetGreenConflict4U">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="GetGreenConflict4UResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:complexType name="SetGreenConflict4U">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SetGreenConflict4UResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:complexType name="GetOutDetect4U">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="GetOutDetect4UResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:complexType name="SetOutDetect4U">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SetOutDetect4UResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:complexType name="CancelCtrl4U">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="CancelCtrl4UResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:complexType name="ResetAction4U">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="ResetAction4UResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:complexType name="SetLedRTClr4U">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SetLedRTClr4UResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:complexType name="SetProject4U">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SetProject4UResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:complexType name="SetGreenBand4U">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SetGreenBand4UResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:complexType name="GetGreenBand4U">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="GetGreenBand4UResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:complexType name="SetBRT4U">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SetBRT4UResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:complexType name="QueryFlow4U">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="QueryFlow4UResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+
+	<xs:element name="GetStatusByIP" type="tns:GetStatusByIP" />
+	<xs:element name="GetStatusByIPResponse"
+		type="tns:GetStatusByIPResponse" />
+
+	<xs:element name="GetStatusByIPs" type="tns:GetStatusByIPs" />
+	<xs:element name="GetStatusByIPsResponse"
+		type="tns:GetStatusByIPsResponse" />
+
+	<xs:element name="GetSignalScheme"
+		type="tns:GetSignalScheme" />
+	<xs:element name="GetSignalSchemeResponse"
+		type="tns:GetSignalSchemeResponse" />
+
+	<xs:element name="GetBrtPhaseSetting"
+		type="tns:GetBrtPhaseSetting" />
+	<xs:element name="GetBrtPhaseSettingResponse"
+		type="tns:GetBrtPhaseSettingResponse" />
+
+	<xs:element name="GetSignalBrt" type="tns:GetSignalBrt" />
+	<xs:element name="GetSignalBrtResponse"
+		type="tns:GetSignalBrtResponse" />
+
+	<xs:element name="GetLightsChannel"
+		type="tns:GetLightsChannel" />
+	<xs:element name="GetLightsChannelResponse"
+		type="tns:GetLightsChannelResponse" />
+
+	<xs:element name="GetSignalBaseInfo"
+		type="tns:GetSignalBaseInfo" />
+	<xs:element name="GetSignalBaseInfoResponse"
+		type="tns:GetSignalBaseInfoResponse" />
+
+	<xs:element name="GetSignalTimeCheckMode"
+		type="tns:GetSignalTimeCheckMode"></xs:element>
+	<xs:element name="GetSignalTimeCheckModeResponse"
+		type="tns:GetSignalTimeCheckModeResponse"></xs:element>
+		
+	<xs:element name="GetSignalDailyPlan"
+		type="tns:GetSignalDailyPlan"></xs:element>
+	<xs:element name="GetSignalDailyPlanResponse"
+		type="tns:GetSignalDailyPlanResponse"></xs:element>		
+
+	<xs:element name="GetSignalDailyPlan2"
+		type="tns:GetSignalDailyPlan2"></xs:element>
+	<xs:element name="GetSignalDailyPlan2Response"
+		type="tns:GetSignalDailyPlan2Response"></xs:element>	
+
+	<xs:element name="GetSignalWeekSchedule"
+		type="tns:GetSignalWeekSchedule"></xs:element>
+	<xs:element name="GetSignalWeekScheduleResponse"
+		type="tns:GetSignalWeekScheduleResponse"></xs:element>	
+		
+	<xs:element name="GetSignalHolidaySchedule"
+		type="tns:GetSignalHolidaySchedule"></xs:element>
+	<xs:element name="GetSignalHolidayScheduleResponse"
+		type="tns:GetSignalHolidayScheduleResponse"></xs:element>			
+
+	<xs:element name="GetSignalSpecialSchedule"
+		type="tns:GetSignalSpecialSchedule"></xs:element>
+	<xs:element name="GetSignalSpecialScheduleResponse"
+		type="tns:GetSignalSpecialScheduleResponse"></xs:element>	
+
+	<xs:element name="SetSignalTimeCheckMode"
+		type="tns:SetSignalTimeCheckMode"></xs:element>
+	<xs:element name="SetSignalTimeCheckModeResponse"
+		type="tns:SetSignalTimeCheckModeResponse"></xs:element>
+
+	<xs:element name="SetSignalScheme"
+		type="tns:SetSignalScheme"></xs:element>
+	<xs:element name="SetSignalSchemeResponse"
+		type="tns:SetSignalSchemeResponse"></xs:element>
+
+	<xs:element name="SetSignalSchemeNew"
+		type="tns:SetSignalSchemeNew"></xs:element>
+	<xs:element name="SetSignalSchemeNewResponse"
+		type="tns:SetSignalSchemeNewResponse"></xs:element>
+
+	<xs:element name="DelDayplan" type="tns:DelDayplan" />
+	<xs:element name="DelDayplanResponse" type="tns:DelDayplanResponse" />
+
+	<xs:element name="UpdateAnnuniatorServer" type="tns:UpdateAnnuniatorServer" />
+	<xs:element name="UpdateAnnuniatorServerResponse" type="tns:UpdateAnnuniatorServerResponse" />
+
+	<xs:element name="SayHello" type="tns:SayHello" />
+	<xs:element name="SayHelloResponse"
+		type="tns:SayHelloResponse" />
+	<xs:element name="SayHelloSMP2" type="tns:SayHelloSMP2"></xs:element>
+	<xs:element name="SayHelloSMP2Response"
+		type="tns:SayHelloSMP2Response"></xs:element>
+
+	<xs:element name="SetSignalTime4U"
+		type="tns:SetSignalTime4U"></xs:element>
+	<xs:element name="SetSignalTime4UResponse"
+		type="tns:SetSignalTime4UResponse"></xs:element>
+		
+	<xs:element name="LadarInfoUpdate"
+		type="tns:LadarInfoUpdate"></xs:element>
+	<xs:element name="LadarInfoUpdateResponse"
+		type="tns:LadarInfoUpdateResponse"></xs:element>
+
+	<xs:element name="GetSignalTime4U"
+		type="tns:GetSignalTime4U"></xs:element>
+	<xs:element name="GetSignalTime4UResponse"
+		type="tns:GetSignalTime4UResponse"></xs:element>
+		
+	<xs:element name="SetCoilParam4U"
+		type="tns:SetCoilParam4U"></xs:element>
+	<xs:element name="SetCoilParam4UResponse"
+		type="tns:SetCoilParam4UResponse"></xs:element>		
+		
+	<xs:element name="GetCoilParam4U"
+		type="tns:GetCoilParam4U"></xs:element>
+	<xs:element name="GetCoilParam4UResponse"
+		type="tns:GetCoilParam4UResponse"></xs:element>				
+
+	<xs:element name="GetPrdListCur4U"
+		type="tns:GetPrdListCur4U"></xs:element>
+	<xs:element name="GetPrdListCur4UResponse"
+		type="tns:GetPrdListCur4UResponse"></xs:element>
+
+	<xs:element name="GetPrdList4U"
+		type="tns:GetPrdList4U"></xs:element>
+	<xs:element name="GetPrdList4UResponse"
+		type="tns:GetPrdList4UResponse"></xs:element>
+
+	<xs:element name="SetPrdList4U"
+		type="tns:SetPrdList4U"></xs:element>
+	<xs:element name="SetPrdList4UResponse"
+		type="tns:SetPrdList4UResponse"></xs:element>
+
+	<xs:element name="GetTrouble4U"
+		type="tns:GetTrouble4U"></xs:element>
+	<xs:element name="GetTrouble4UResponse"
+		type="tns:GetTrouble4UResponse"></xs:element>
+
+	<xs:element name="ClearAllTrouble4U"
+		type="tns:ClearAllTrouble4U"></xs:element>
+	<xs:element name="ClearAllTrouble4UResponse"
+		type="tns:ClearAllTrouble4UResponse"></xs:element>
+
+	<xs:element name="ForceChangeState4U"
+		type="tns:ForceChangeState4U"></xs:element>
+	<xs:element name="ForceChangeState4UResponse"
+		type="tns:ForceChangeState4UResponse"></xs:element>
+
+	<xs:element name="SetCtrlMode4U"
+		type="tns:SetCtrlMode4U"></xs:element>
+	<xs:element name="SetCtrlMode4UResponse"
+		type="tns:SetCtrlMode4UResponse"></xs:element>
+
+	<xs:element name="GetCtrlMode4U"
+		type="tns:GetCtrlMode4U"></xs:element>
+	<xs:element name="GetCtrlMode4UResponse"
+		type="tns:GetCtrlMode4UResponse"></xs:element>
+
+	<xs:element name="StepAcion4U"
+		type="tns:StepAcion4U"></xs:element>
+	<xs:element name="StepAcion4UResponse"
+		type="tns:StepAcion4UResponse"></xs:element>
+
+	<xs:element name="GetPrjCur4U"
+		type="tns:GetPrjCur4U"></xs:element>
+	<xs:element name="GetPrjCur4UResponse"
+		type="tns:GetPrjCur4UResponse"></xs:element>
+
+	<xs:element name="GetGLedTimeCurPhrase4U"
+		type="tns:GetGLedTimeCurPhrase4U"></xs:element>
+	<xs:element name="GetGLedTimeCurPhrase4UResponse"
+		type="tns:GetGLedTimeCurPhrase4UResponse"></xs:element>
+
+	<xs:element name="GetProject4U"
+		type="tns:GetProject4U"></xs:element>
+	<xs:element name="GetProject4UResponse"
+		type="tns:GetProject4UResponse"></xs:element>
+
+	<xs:element name="GetBRT4U"
+		type="tns:GetBRT4U"></xs:element>
+	<xs:element name="GetBRT4UResponse"
+		type="tns:GetBRT4UResponse"></xs:element>
+
+	<xs:element name="GetGreenConflict4U"
+		type="tns:GetGreenConflict4U"></xs:element>
+	<xs:element name="GetGreenConflict4UResponse"
+		type="tns:GetGreenConflict4UResponse"></xs:element>
+
+	<xs:element name="SetGreenConflict4U"
+		type="tns:SetGreenConflict4U"></xs:element>
+	<xs:element name="SetGreenConflict4UResponse"
+		type="tns:SetGreenConflict4UResponse"></xs:element>
+
+	<xs:element name="GetOutDetect4U"
+		type="tns:GetOutDetect4U"></xs:element>
+	<xs:element name="GetOutDetect4UResponse"
+		type="tns:GetOutDetect4UResponse"></xs:element>
+
+	<xs:element name="SetOutDetect4U"
+		type="tns:SetOutDetect4U"></xs:element>
+	<xs:element name="SetOutDetect4UResponse"
+		type="tns:SetOutDetect4UResponse"></xs:element>
+
+	<xs:element name="CancelCtrl4U"
+		type="tns:CancelCtrl4U"></xs:element>
+	<xs:element name="CancelCtrl4UResponse"
+		type="tns:CancelCtrl4UResponse"></xs:element>
+
+	<xs:element name="ResetAction4U"
+		type="tns:ResetAction4U"></xs:element>
+	<xs:element name="ResetAction4UResponse"
+		type="tns:ResetAction4UResponse"></xs:element>
+
+	<xs:element name="SetLedRTClr4U"
+		type="tns:SetLedRTClr4U"></xs:element>
+	<xs:element name="SetLedRTClr4UResponse"
+		type="tns:SetLedRTClr4UResponse"></xs:element>
+
+	<xs:element name="SetProject4U"
+		type="tns:SetProject4U"></xs:element>
+	<xs:element name="SetProject4UResponse"
+		type="tns:SetProject4UResponse"></xs:element>
+
+	<xs:element name="SetGreenBand4U"
+		type="tns:SetGreenBand4U"></xs:element>
+	<xs:element name="SetGreenBand4UResponse"
+		type="tns:SetGreenBand4UResponse"></xs:element>
+
+	<xs:element name="GetGreenBand4U"
+		type="tns:GetGreenBand4U"></xs:element>
+	<xs:element name="GetGreenBand4UResponse"
+		type="tns:GetGreenBand4UResponse"></xs:element>
+
+	<xs:element name="SetBRT4U"
+		type="tns:SetBRT4U"></xs:element>
+	<xs:element name="SetBRT4UResponse"
+		type="tns:SetBRT4UResponse"></xs:element>
+
+	<xs:element name="QueryFlow4U"
+		type="tns:QueryFlow4U"></xs:element>
+	<xs:element name="QueryFlow4UResponse"
+		type="tns:QueryFlow4UResponse"></xs:element>
+
+
+	<xs:complexType name="GetStatusByIP">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:complexType name="GetStatusByIPResponse">
+		<xs:sequence>
+			<xs:element maxOccurs="unbounded" minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:complexType name="GetStatusByIPs">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:complexType name="GetStatusByIPsResponse">
+		<xs:sequence>
+			<xs:element maxOccurs="unbounded" minOccurs="0"
+				name="return" nillable="true" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:complexType name="GetSignalScheme">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="GetSignalSchemeResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="return" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	
+	<xs:complexType name="GetBrtPhaseSetting">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="GetBrtPhaseSettingResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="return" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	
+	<xs:complexType name="GetSignalBrt">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="GetSignalBrtResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="return" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	
+	<xs:complexType name="GetLightsChannel">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="GetLightsChannelResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="return" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	
+	<xs:complexType name="GetSignalBaseInfo">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="GetSignalBaseInfoResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="return" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	
+	<xs:complexType name="GetSignalDailyPlan">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="GetSignalDailyPlanResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="return" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>	
+	
+	<xs:complexType name="GetSignalDailyPlan2">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="GetSignalDailyPlan2Response">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="return" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>		
+
+	<xs:complexType name="GetSignalWeekSchedule">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="GetSignalWeekScheduleResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="return" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	
+	<xs:complexType name="GetSignalHolidaySchedule">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="GetSignalHolidayScheduleResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="return" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	
+	<xs:complexType name="GetSignalSpecialSchedule">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="GetSignalSpecialScheduleResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="return" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	
+	<xs:complexType name="DelDayplan">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+			<xs:element minOccurs="0" name="arg1" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="DelDayplanResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="return" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	
+	<xs:complexType name="UpdateAnnuniatorServer">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="UpdateAnnuniatorServerResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="return" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+	
+	<xs:complexType name="SayHello">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:complexType name="SayHelloResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="return" type="xs:string" />
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:complexType name="SayHelloSMP2"></xs:complexType>
+	<xs:complexType name="SayHelloSMP2Response">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="return" type="xs:string"></xs:element>
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:complexType name="GetSignalTimeCheckMode"></xs:complexType>
+	<xs:complexType name="GetSignalTimeCheckModeResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="return" type="xs:string"></xs:element>
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:complexType name="SetSignalTimeCheckMode">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string"></xs:element>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SetSignalTimeCheckModeResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="return" type="xs:string"></xs:element>
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:complexType name="SetSignalScheme">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string"></xs:element>
+			<xs:element minOccurs="0" name="arg1" type="xs:string"></xs:element>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SetSignalSchemeNew">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="arg0" type="xs:string"></xs:element>
+			<xs:element minOccurs="0" name="arg1" type="xs:string"></xs:element>
+		</xs:sequence>
+	</xs:complexType>	
+	<xs:complexType name="SetSignalSchemeResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="return" type="xs:string"></xs:element>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="SetSignalSchemeNewResponse">
+		<xs:sequence>
+			<xs:element minOccurs="0" name="return" type="xs:string"></xs:element>
+		</xs:sequence>
+	</xs:complexType>
+</xs:schema>

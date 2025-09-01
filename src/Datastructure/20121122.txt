@@ -1,0 +1,9 @@
+检测器车道方向  
+NorthEntrance( 1 ), NorthExit( 2 ), 
+EastEntrance( 3 ), EastExit( 4 ), 
+SouthEntrance( 5 ), SouthExit( 6 ), 
+WestEntrance( 7 ), WestExit( 8 ); 
+
+检测器类别
+Undeploy ( 1 ), Video( 2 ), Sensing( 3 ), Geomagnetic( 4 );
+未配置  视频 感应 地磁

@@ -1,0 +1,415 @@
+body,html {
+	font-size: 12px;
+	margin: 0;
+	padding: 0;
+	
+}
+
+.emptyRowHeight {
+	height: 8px;
+}
+
+.textArea {
+	width: 100%;
+	height: 60px;
+}
+
+#all {
+	width: 100%;
+}
+
+#left {
+	float: left;
+	width: 800px;
+}
+
+#right {
+	float: right;
+	width: 160px;
+	border-left: 3px solid #9fb8ca;
+	height: 480px;
+}
+
+#rightTable {
+	width: 100%;
+	text-align: center;
+}
+
+/*#operateTitle {
+	height: 21px;
+	background: url(../Image/tabback.gif);
+}*/
+.infobgSingle {
+	height: 80px;
+	width:80px;
+	background: url(../Image/mapico/infobg.png) no-repeat;
+}
+.editInput {
+	border: none;
+}
+
+.bottomButton {
+	position: absolute;
+	bottom: 10px;
+	padding: 10px 10px;
+}
+
+.selSelect {
+	width: 140px;
+}
+
+.esriScalebar {
+	padding: 20px 20px;
+}
+
+.quick_button {
+	width: 30px;
+	height: 23px;
+	border: 0;
+	cursor: pointer;
+}
+
+#map {
+	width: 100%;
+	padding: 0;
+	background: white;
+}
+
+.edittable {
+	padding: 0;
+	margin-left: 20px;
+	margin-top: 20px;
+}
+
+.edittable td {
+	border: 1px solid #CCCCCC;
+	font-size: 12px;
+	height: 20px;
+	line-height: 20px;
+}
+
+/*����̨��ʽ*/
+#bean_left {
+	float: left;
+	width: 600px;
+	height: 370px;
+	margin-top: 8px;
+	margin-left: 8px;
+}
+
+#bean_leftbot {
+	float: left;
+	width: 730px;
+	height: 43px;
+}
+
+#bean_leftbot span {
+	display: block;
+	float: left;
+	padding-left: 3px;
+	margin-top: 5px;
+}
+
+.bot1 {
+	background: url(../Image/beanButton/xiangwei.png) no-repeat;
+}
+
+.bot2 {
+	background: url(../Image/beanButton/fangan.png) no-repeat;
+}
+
+.bot3 {
+	background: url(../Image/beanButton/liangdu.png) no-repeat;
+}
+
+.xiangweiImg {
+	width: 300px;
+	height: 300px;
+}
+
+.rangImg {
+	position: absolute;
+	top: 50px;
+	left: 15px;
+}
+
+#bean_right {
+	float: right;
+	width: 120px;
+	height: 370px;
+	padding-left: 10px;
+	margin-top: 5px;
+}
+
+.bean_rbutton {
+	width: 110px;
+	height: 43px;
+	border: 0;
+	cursor: pointer;
+}
+
+.Cred {
+	background: red;
+	display: block;
+	float: left;
+	width: 100%;
+}
+
+.Cgreen {
+	background: green;
+	display: block;
+	float: left;
+	width: 100%;
+}
+
+.Cyellow {
+	background: yellow;
+	display: block;
+	float: left;
+	width: 100%;
+}
+
+.xiangweiTable th {
+	background: #91c9fc;
+}
+
+.xiangweiTable td {
+	background: #bcdefa;
+}
+
+.botSel {
+	margin-left: 84px; 
+	width: 80px;
+	height: 23px;
+	border: 1px solid #2882c0;
+}
+
+#bean_left_righttop {
+	width: 220px;
+	height: 210px;
+}
+
+#bean_top {
+	width: 592px;
+}
+
+.labelText {
+	width: 220px;
+	height: 16px;
+}
+
+.labelText span {
+	width: 60px;
+}
+
+#table_right_top {
+	margin-top: 2px;
+}
+
+#table_right_top td {
+	background: url(../Image/light/back.png) no-repeat;
+	width: 19px;
+	height: 44px;
+}
+
+.light_red {
+	background: url(../Image/light/red.png) no-repeat;
+	width: 11px;
+	height: 11px;
+	margin-left: 4px;
+	margin-top: 3px;
+	display: block;
+}
+
+.light_green {
+	background: url(../Image/light/green.png) no-repeat;
+	width: 11px;
+	height: 11px;
+	margin-left: 4px;
+	margin-top: 2px;
+}
+
+.light_yellow {
+	background: url(../Image/light/yellow.png) no-repeat;
+	width: 11px;
+	height: 11px;
+	margin-left: 4px;
+	margin-top: 2px;
+}
+
+.light_error {
+	background: url(../Image/light/error.png) no-repeat;
+	width: 19px;
+	height: 44px;
+	margin-left: 0px;
+	margin-top: -2px;
+}
+
+#light {
+	width: 100px;
+	float: right;
+	margin-top: 10px;
+}
+
+.mainTrafficTittle {
+	color: black;
+	font-size: 14px;
+	font-weight: bold;
+}
+
+.greenCrossTittle {
+	color: black;
+	font-size: 12px;
+	font-weight: bold;
+}
+
+.greenCrossTittleRed {
+	color: red;
+	font-size: 12px;
+	font-weight: bold;
+}
+
+.greenWave {
+	width: 8px;
+	height: 30px;
+	display: block;
+	padding: 3px;
+	background-color: #48b156;
+}
+
+.greenCross {
+	width: 60px;
+	height: 60px;
+	display: block;
+	border: 1px solid #cb0000;
+}
+.unblocked {
+	width: 40px;
+	height: 20px;
+	line-height:20px;
+	overflow:hidden;
+	float: left;
+	background-color: #70ee07;
+	color: #FFF;
+	font-size: 12px;
+	font-weight: bold;
+	padding-left: 15px;
+	vertical-align:middle
+}
+.unblockedtxt {
+	color: #70ee07;
+}
+
+.baseunblocked {
+	width: 60px;
+	height: 20px;
+	line-height:20px;
+	overflow:hidden;
+	float: left;
+	background-color: #1a8e03;
+	color: #FFF;
+	font-size: 12px;
+	font-weight: bold;
+	padding-left: 15px
+}
+.baseunblockedtxt {
+	color: #1a8e03;
+}
+
+.lesscrowded {
+	width: 60px;
+	height: 20px;
+	line-height:20px;
+	overflow:hidden;
+	float: left;
+	background-color: #f5c04d;
+	color: #FFF;
+	font-size: 12px;
+	font-weight: bold;
+	padding-left: 15px
+}
+.lesscrowdedtxt {
+	color: #f5c04d;
+}
+
+.basecrowded {
+	width: 60px;
+	height: 20px;
+	line-height:20px;
+	overflow:hidden;
+	float: left;
+	background-color: #ffaf09;
+	color: #FFF;
+	font-size: 12px;
+	font-weight: bold;
+	padding-left: 15px
+}
+
+.basecrowdedtxt {
+	color: #ffaf09;
+}
+
+.crowded {
+	width: 60px;
+	height: 20px;
+	line-height:20px;
+	overflow:hidden;
+	float: left;
+	background-color: #fe0000;
+	color: #FFF;
+	font-size: 12px;
+	font-weight: bold;
+	padding-left: 15px
+}
+
+
+.crowdedtxt {
+	color: #fe0000;
+}
+
+.nodata {
+	width: 60px;
+	height: 20px;
+	line-height:20px;
+	overflow:hidden;
+	float: left;
+	background-color: #dfdfdf;
+	color: #FFF;
+	font-size: 12px;
+	font-weight: bold;
+	padding-left: 15px
+}
+
+.nodatatxt {
+	color: #dfdfdf;
+}
+
+.mapStateSelected
+	{
+		 font-size: 12px;
+		 text-shadow: 1px 1px 0 #FFFFFF;
+		 padding-left:25px;
+		 padding-top:5px;
+		 cursor: pointer;
+		 line-height: 1.11;
+		 display:block;
+		 background: url('../Image/viewSelected.png') 0 0 no-repeat;
+		 width:86px;
+         height:25px;
+         float:left;
+	}
+.mapStateUnSelected
+	{
+		 font-size: 12px;
+		 text-shadow: 1px 1px 0 #FFFFFF;
+		 padding-left:25px;
+		 padding-top:5px;
+		 cursor: pointer;
+		 line-height: 1.11;
+		 display:block;
+		 background: url('../Image/viewUnSelected.png') 0 0 no-repeat;
+		 width:86px;
+         height:25px;
+         float:left;
+	}
+

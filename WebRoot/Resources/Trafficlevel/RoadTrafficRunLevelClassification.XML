@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="GBK"?>
+<Root name="运行等级" id="RunLevel"><!--修改时间：2012-11-24 12:31:37-->
+	<RunLevel id="0" name="快速路">
+		<LevelClassification id="1">
+			<Minimum>65</Minimum>
+			<Maximum>200</Maximum>
+		</LevelClassification>
+		<LevelClassification id="2">
+			<Minimum>50</Minimum>
+			<Maximum>65</Maximum>
+		</LevelClassification>
+		<LevelClassification id="3">
+			<Minimum>35</Minimum>
+			<Maximum>50</Maximum>
+		</LevelClassification>
+		<LevelClassification id="4">
+			<Minimum>20</Minimum>
+			<Maximum>35</Maximum>
+		</LevelClassification>
+		<LevelClassification id="5">
+			<Minimum>0</Minimum>
+			<Maximum>20</Maximum>
+		</LevelClassification>
+	</RunLevel>
+	<RunLevel id="1" name="主干路">
+		<LevelClassification id="1">
+			<Minimum>40</Minimum>
+			<Maximum>200</Maximum>
+		</LevelClassification>
+		<LevelClassification id="2">
+			<Minimum>30</Minimum>
+			<Maximum>40</Maximum>
+		</LevelClassification>
+		<LevelClassification id="3">
+			<Minimum>20</Minimum>
+			<Maximum>30</Maximum>
+		</LevelClassification>
+		<LevelClassification id="4">
+			<Minimum>15</Minimum>
+			<Maximum>20</Maximum>
+		</LevelClassification>
+		<LevelClassification id="5">
+			<Minimum>0</Minimum>
+			<Maximum>15</Maximum>
+		</LevelClassification>
+	</RunLevel>
+	<RunLevel id="2" name="次干路、支路">
+		<LevelClassification id="1">
+			<Minimum>35</Minimum>
+			<Maximum>200</Maximum>
+		</LevelClassification>
+		<LevelClassification id="2">
+			<Minimum>25</Minimum>
+			<Maximum>35</Maximum>
+		</LevelClassification>
+		<LevelClassification id="3">
+			<Minimum>15</Minimum>
+			<Maximum>25</Maximum>
+		</LevelClassification>
+		<LevelClassification id="4">
+			<Minimum>10</Minimum>
+			<Maximum>15</Maximum>
+		</LevelClassification>
+		<LevelClassification id="5">
+			<Minimum>0</Minimum>
+			<Maximum>10</Maximum>
+		</LevelClassification>
+	</RunLevel>
+</Root>

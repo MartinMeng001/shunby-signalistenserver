@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<root>
+	<ServerIP>127.0.0.1</ServerIP>
+	<ServerPort>162</ServerPort>
+	<ServerNTCIPPort>161</ServerNTCIPPort>
+	<ServerListenPort>2223</ServerListenPort>
+	
+	<ServerBsatchPortMin>7000</ServerBsatchPortMin>
+	<ServerBsatchPortMax>8000</ServerBsatchPortMax>
+	
+	<SignalPort>1111</SignalPort>
+	<SignalNTCIPPort>161</SignalNTCIPPort>
+	
+	<StatusServerIP>127.0.0.1</StatusServerIP>
+	<StatusServerPort>5889</StatusServerPort>
+        <ServerChkTime>1</ServerChkTime>
+        <TimeoutMs>10000</TimeoutMs>
+        
+        <!-- mode: 0-不使用短信，1-短信猫模式，2-阿里云模式 -->
+        <SmsMode>0</SmsMode>
+        <SmsServerIP>192.168.1.165</SmsServerIP>
+        <SmsAccountName>shb</SmsAccountName>
+        <SmsAccountPassword>123456</SmsAccountPassword>
+        <SameSmsInterval>5</SameSmsInterval>
+        <SmsIntervalFilter>1</SmsIntervalFilter>
+        <SmsReceiversList>13864423327;13287883171;</SmsReceiversList>  
+        <SmsAqTempPowerOff>0</SmsAqTempPowerOff>   
+        <MqttServerIP>127.0.0.1:1883</MqttServerIP>
+        <MqttServerIP2></MqttServerIP2>
+        <SmsDisableTime begin="00:50" end="03:00">1</SmsDisableTime>
+	<!-- WebSocketParams -->
+	<AnnuniatorUDPListenPort>9211</AnnuniatorUDPListenPort>
+	<WebSocketListenPort>8210</WebSocketListenPort>
+	<WebSocketServerAddressEx>127.0.0.1</WebSocketServerAddressEx>
+	<WebSocketServerPortEx>8211</WebSocketServerPortEx>
+	<!-- Extend Mode -->
+	<Mode4GVideo>0</Mode4GVideo>
+	
+	<BaiduYun>
+		<Enable>0</Enable>
+		<AllowBaidu>0</AllowBaidu>
+		<AllowAMap>0</AllowAMap>
+		<TestAccessKey>gL3H4KjCI7oqaLEp4mtkgUE0ArxGaOP9</TestAccessKey>
+		<AccessKey>gL3H4KjCI7oqaLEp4mtkgUE0ArxGaOP9</AccessKey>
+		<TrafficLampUrlTest>http://61.135.162.8:8507/trafficLamp/openapi/v1/lamp/push</TrafficLampUrlTest>
+		<TrafficLampUrl>https://jiaotong.baidu.com/trafficLamp/openapi/v1/lamp/push</TrafficLampUrl>
+		<TrafficLampUrlAmap>http://tds-bus.amap.com/report/tsl/standard/lamp</TrafficLampUrlAmap>
+		<CloudMqttServerIP>127.0.0.1:1883</CloudMqttServerIP>
+		<!-- Amap 昌乐-->
+		<SourceName>tsl_weifang_changle</SourceName>
+		<DataADCode>370700</DataADCode>
+		<DataKey>bjL1SZy2bw</DataKey>
+		<!-- Amap 平原-->
+<!-- 		<SourceName>tsl_dezhou_pingyuan</SourceName>
+		<DataADCode>371400</DataADCode>
+		<DataKey>MtrGr3kin7</DataKey> -->
+	</BaiduYun>
+</root>

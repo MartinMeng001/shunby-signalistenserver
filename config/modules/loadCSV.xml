@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE struts PUBLIC
+        "-//Apache Software Foundation//DTD Struts Configuration 2.0//EN"
+        "http://struts.apache.org/dtds/struts-2.5.dtd">
+   <struts> 
+
+    <package name="loadcsv" extends="default" > 
+    
+       <action name="downloadCSV" method="writeCSVFile" class="com.smp.test.uploadAction">   
+           <result name="success" type="stream">   
+               <param name="contentType">text/plain</param>   
+               <param name="inputname">inputStream</param>   
+               <param name="contentDisposition">attachment;filename="export.csv"</param>   
+               <param name="bufferSize">4096</param>   
+           </result>   
+       </action>   
+       <action name="downloadExcel" method="WriteExcelFile" class="com.smp.test.uploadAction"> 
+            <result name="success" type="stream">   
+              <param name="contentType">text/plain</param>   
+              <param name="inputname">inputStream</param>   
+              <param name="contentDisposition">attachment;filename="export.xls"</param>   
+              <param name="bufferSize">4096</param>   
+            </result>   
+       </action> 
+       <action name="exportsignalevent"  class="com.smp.test.uploadAction">   
+           <result name="success" type="stream">   
+               <param name="contentType">text/plain</param>   
+               <param name="inputname">inputStream</param>   
+               <param name="contentDisposition">attachment;filename="export.xls"</param>   
+               <param name="bufferSize">4096</param>   
+           </result>   
+       </action>  
+         <action name="exportTrifficFlowCSVFile"  method="ExportTrifficFlowCSVFile"  class="com.smp.test.uploadAction">   
+           <result name="success" type="stream">   
+               <param name="contentType">text/plain</param>   
+               <param name="inputname">inputStream</param>   
+               <param name="contentDisposition">attachment;filename="export.xls"</param>   
+               <param name="bufferSize">4096</param>   
+           </result>   
+       </action>  
+       	<action name="test" class="com.smp.test.uploadAction" method="DelLog">
+			 <result name="success" type="json">
+			 <param name="root">resultObj</param>
+			 </result> 	
+		</action>
+       
+    </package>
+    
+</struts>
